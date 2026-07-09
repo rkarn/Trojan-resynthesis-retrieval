@@ -1,0 +1,33 @@
+{
+  "active_hard_csv": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/resynthesized_netlists/active_hard_protocol_tasks.csv",
+  "active_heldout_csv": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/resynthesized_netlists/active_heldout_tasks.csv",
+  "active_tasks_csv": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/resynthesized_netlists/active_resynthesis_tasks.csv",
+  "area_genlib_path": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/resynthesized_netlists/_libs/area_oriented.genlib",
+  "clean_output_root": true,
+  "compute_canonical_hashes": true,
+  "delay_genlib_path": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/resynthesized_netlists/_libs/delay_oriented.genlib",
+  "include_benchmarks": null,
+  "include_tasks": null,
+  "include_templates": null,
+  "lib_delay_target_ps": 800,
+  "max_inputs": null,
+  "normalization_manifest": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/normalization_manifest.csv",
+  "normalized_root": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists",
+  "output_root": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/resynthesized_netlists",
+  "project_root": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis",
+  "run_base_tasks_01_to_12": true,
+  "run_clean_inputs": true,
+  "run_hard_protocol_tasks_13_to_24": true,
+  "run_trojan_inputs": true,
+  "skip_benchmarks": [
+    "log2",
+    "multiplier"
+  ],
+  "timestamp": "2026-06-08T17:08:50",
+  "trojan_manifest": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/trojan_injection_manifest.csv",
+  "trojan_root": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists",
+  "write_verilog_flags": "-noattr",
+  "yosys_bin": "/home/rrk307/yosys/yosys",
+  "yosys_timeout_sec": 900,
+  "yosys_version": "Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)"
+}

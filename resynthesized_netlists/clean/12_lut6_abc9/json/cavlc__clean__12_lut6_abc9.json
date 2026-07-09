@@ -1,0 +1,3942 @@
+{
+  "creator": "Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)",
+  "modules": {
+    "$__ABC9_DELAY": {
+      "attributes": {
+        "blackbox": "00000000000000000000000000000001",
+        "cells_not_processed": "00000000000000000000000000000001",
+        "src": "/home/rrk307/yosys/share/abc9_model.v:2.1-7.10"
+      },
+      "parameter_default_values": {
+        "DELAY": "00000000000000000000000000000000"
+      },
+      "ports": {
+        "I": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "O": {
+          "direction": "output",
+          "bits": [ 3 ]
+        }
+      },
+      "cells": {
+        "$specify$787": {
+          "hide_name": 1,
+          "type": "$specify2",
+          "parameters": {
+            "DST_WIDTH": "00000000000000000000000000000001",
+            "FULL": "0",
+            "SRC_DST_PEN": "0",
+            "SRC_DST_POL": "0",
+            "SRC_WIDTH": "00000000000000000000000000000001",
+            "T_FALL_MAX": "00000000000000000000000000000000",
+            "T_FALL_MIN": "00000000000000000000000000000000",
+            "T_FALL_TYP": "00000000000000000000000000000000",
+            "T_RISE_MAX": "00000000000000000000000000000000",
+            "T_RISE_MIN": "00000000000000000000000000000000",
+            "T_RISE_TYP": "00000000000000000000000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/rrk307/yosys/share/abc9_model.v:5.5-5.22"
+          },
+          "port_directions": {
+            "DST": "input",
+            "EN": "input",
+            "SRC": "input"
+          },
+          "connections": {
+            "DST": [ 3 ],
+            "EN": [ "1" ],
+            "SRC": [ 2 ]
+          }
+        }
+      },
+      "netnames": {
+        "I": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:2.29-2.30"
+          }
+        },
+        "O": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:2.39-2.40"
+          }
+        }
+      }
+    },
+    "$__ABC9_SCC_BREAKER": {
+      "attributes": {
+        "dynports": "00000000000000000000000000000001",
+        "blackbox": "00000000000000000000000000000001",
+        "cells_not_processed": "00000000000000000000000000000001",
+        "src": "/home/rrk307/yosys/share/abc9_model.v:9.1-11.10"
+      },
+      "parameter_default_values": {
+        "WIDTH": "00000000000000000000000000000000"
+      },
+      "ports": {
+        "I": {
+          "direction": "input",
+          "offset": -1,
+          "upto": 1,
+          "bits": [ 2, 3 ]
+        },
+        "O": {
+          "direction": "output",
+          "offset": -1,
+          "upto": 1,
+          "bits": [ 4, 5 ]
+        }
+      },
+      "cells": {
+      },
+      "netnames": {
+        "I": {
+          "hide_name": 0,
+          "bits": [ 2, 3 ],
+          "offset": -1,
+          "upto": 1,
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:9.47-9.48"
+          }
+        },
+        "O": {
+          "hide_name": 0,
+          "bits": [ 4, 5 ],
+          "offset": -1,
+          "upto": 1,
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:9.69-9.70"
+          }
+        }
+      }
+    },
+    "$__DFF_N__$abc9_flop": {
+      "attributes": {
+        "abc9_flop": "00000000000000000000000000000001",
+        "whitebox": "00000000000000000000000000000001",
+        "cells_not_processed": "00000000000000000000000000000001",
+        "src": "/home/rrk307/yosys/share/abc9_model.v:14.1-20.10"
+      },
+      "ports": {
+        "C": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "D": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "Q": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "n1": {
+          "direction": "output",
+          "bits": [ 3 ]
+        }
+      },
+      "cells": {
+        "$specify$788": {
+          "hide_name": 1,
+          "type": "$specrule",
+          "parameters": {
+            "DST_PEN": "1",
+            "DST_POL": "1",
+            "DST_WIDTH": "00000000000000000000000000000001",
+            "SRC_PEN": "0",
+            "SRC_POL": "0",
+            "SRC_WIDTH": "00000000000000000000000000000001",
+            "TYPE": "$setup",
+            "T_LIMIT2_MAX": "00000000000000000000000000000000",
+            "T_LIMIT2_MIN": "00000000000000000000000000000000",
+            "T_LIMIT2_TYP": "00000000000000000000000000000000",
+            "T_LIMIT_MAX": "00000000000000000000000000000000",
+            "T_LIMIT_MIN": "00000000000000000000000000000000",
+            "T_LIMIT_TYP": "00000000000000000000000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/rrk307/yosys/share/abc9_model.v:17.5-17.29"
+          },
+          "port_directions": {
+            "DST": "input",
+            "DST_EN": "output",
+            "SRC": "input",
+            "SRC_EN": "output"
+          },
+          "connections": {
+            "DST": [ 2 ],
+            "DST_EN": [ "1" ],
+            "SRC": [ 3 ],
+            "SRC_EN": [ "1" ]
+          }
+        },
+        "$specify$789": {
+          "hide_name": 1,
+          "type": "$specify3",
+          "parameters": {
+            "DAT_DST_PEN": "0",
+            "DAT_DST_POL": "0",
+            "DST_WIDTH": "00000000000000000000000000000001",
+            "EDGE_EN": "1",
+            "EDGE_POL": "1",
+            "FULL": "0",
+            "SRC_DST_PEN": "0",
+            "SRC_DST_POL": "0",
+            "SRC_WIDTH": "00000000000000000000000000000001",
+            "T_FALL_MAX": "00000000000000000000000000000000",
+            "T_FALL_MIN": "00000000000000000000000000000000",
+            "T_FALL_TYP": "00000000000000000000000000000000",
+            "T_RISE_MAX": "00000000000000000000000000000000",
+            "T_RISE_MIN": "00000000000000000000000000000000",
+            "T_RISE_TYP": "00000000000000000000000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/rrk307/yosys/share/abc9_model.v:18.5-18.31"
+          },
+          "port_directions": {
+            "DAT": "input",
+            "DST": "input",
+            "EN": "input",
+            "SRC": "input"
+          },
+          "connections": {
+            "DAT": [ 3 ],
+            "DST": [ 3 ],
+            "EN": [ "1" ],
+            "SRC": [ 2 ]
+          }
+        }
+      },
+      "netnames": {
+        "C": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:14.36-14.37"
+          }
+        },
+        "D": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:14.39-14.40"
+          }
+        },
+        "Q": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:14.42-14.43"
+          }
+        },
+        "n1": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:14.52-14.54"
+          }
+        }
+      }
+    },
+    "$__DFF_P__$abc9_flop": {
+      "attributes": {
+        "abc9_flop": "00000000000000000000000000000001",
+        "whitebox": "00000000000000000000000000000001",
+        "cells_not_processed": "00000000000000000000000000000001",
+        "src": "/home/rrk307/yosys/share/abc9_model.v:23.1-29.10"
+      },
+      "ports": {
+        "C": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "D": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "Q": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "n1": {
+          "direction": "output",
+          "bits": [ 3 ]
+        }
+      },
+      "cells": {
+        "$specify$790": {
+          "hide_name": 1,
+          "type": "$specrule",
+          "parameters": {
+            "DST_PEN": "1",
+            "DST_POL": "1",
+            "DST_WIDTH": "00000000000000000000000000000001",
+            "SRC_PEN": "0",
+            "SRC_POL": "0",
+            "SRC_WIDTH": "00000000000000000000000000000001",
+            "TYPE": "$setup",
+            "T_LIMIT2_MAX": "00000000000000000000000000000000",
+            "T_LIMIT2_MIN": "00000000000000000000000000000000",
+            "T_LIMIT2_TYP": "00000000000000000000000000000000",
+            "T_LIMIT_MAX": "00000000000000000000000000000000",
+            "T_LIMIT_MIN": "00000000000000000000000000000000",
+            "T_LIMIT_TYP": "00000000000000000000000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/rrk307/yosys/share/abc9_model.v:26.5-26.29"
+          },
+          "port_directions": {
+            "DST": "input",
+            "DST_EN": "output",
+            "SRC": "input",
+            "SRC_EN": "output"
+          },
+          "connections": {
+            "DST": [ 2 ],
+            "DST_EN": [ "1" ],
+            "SRC": [ 3 ],
+            "SRC_EN": [ "1" ]
+          }
+        },
+        "$specify$791": {
+          "hide_name": 1,
+          "type": "$specify3",
+          "parameters": {
+            "DAT_DST_PEN": "0",
+            "DAT_DST_POL": "0",
+            "DST_WIDTH": "00000000000000000000000000000001",
+            "EDGE_EN": "1",
+            "EDGE_POL": "1",
+            "FULL": "0",
+            "SRC_DST_PEN": "0",
+            "SRC_DST_POL": "0",
+            "SRC_WIDTH": "00000000000000000000000000000001",
+            "T_FALL_MAX": "00000000000000000000000000000000",
+            "T_FALL_MIN": "00000000000000000000000000000000",
+            "T_FALL_TYP": "00000000000000000000000000000000",
+            "T_RISE_MAX": "00000000000000000000000000000000",
+            "T_RISE_MIN": "00000000000000000000000000000000",
+            "T_RISE_TYP": "00000000000000000000000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/rrk307/yosys/share/abc9_model.v:27.5-27.31"
+          },
+          "port_directions": {
+            "DAT": "input",
+            "DST": "input",
+            "EN": "input",
+            "SRC": "input"
+          },
+          "connections": {
+            "DAT": [ 3 ],
+            "DST": [ 3 ],
+            "EN": [ "1" ],
+            "SRC": [ 2 ]
+          }
+        }
+      },
+      "netnames": {
+        "C": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:23.36-23.37"
+          }
+        },
+        "D": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:23.39-23.40"
+          }
+        },
+        "Q": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:23.42-23.43"
+          }
+        },
+        "n1": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:23.52-23.54"
+          }
+        }
+      }
+    },
+    "cavlc": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:3.1-1454.10"
+      },
+      "ports": {
+        "totalcoeffs[0]": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "totalcoeffs[1]": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "totalcoeffs[2]": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "totalcoeffs[3]": {
+          "direction": "input",
+          "bits": [ 5 ]
+        },
+        "totalcoeffs[4]": {
+          "direction": "input",
+          "bits": [ 6 ]
+        },
+        "ctable[0]": {
+          "direction": "input",
+          "bits": [ 7 ]
+        },
+        "ctable[1]": {
+          "direction": "input",
+          "bits": [ 8 ]
+        },
+        "ctable[2]": {
+          "direction": "input",
+          "bits": [ 9 ]
+        },
+        "trailingones[0]": {
+          "direction": "input",
+          "bits": [ 10 ]
+        },
+        "trailingones[1]": {
+          "direction": "input",
+          "bits": [ 11 ]
+        },
+        "coeff_token[0]": {
+          "direction": "output",
+          "bits": [ 12 ]
+        },
+        "coeff_token[1]": {
+          "direction": "output",
+          "bits": [ 13 ]
+        },
+        "coeff_token[2]": {
+          "direction": "output",
+          "bits": [ 14 ]
+        },
+        "coeff_token[3]": {
+          "direction": "output",
+          "bits": [ 15 ]
+        },
+        "coeff_token[4]": {
+          "direction": "output",
+          "bits": [ 16 ]
+        },
+        "coeff_token[5]": {
+          "direction": "output",
+          "bits": [ 17 ]
+        },
+        "ctoken_len[0]": {
+          "direction": "output",
+          "bits": [ 18 ]
+        },
+        "ctoken_len[1]": {
+          "direction": "output",
+          "bits": [ 19 ]
+        },
+        "ctoken_len[2]": {
+          "direction": "output",
+          "bits": [ 20 ]
+        },
+        "ctoken_len[3]": {
+          "direction": "output",
+          "bits": [ 21 ]
+        },
+        "ctoken_len[4]": {
+          "direction": "output",
+          "bits": [ 22 ]
+        }
+      },
+      "cells": {
+        "$abc$4251$lut$aiger4250$108": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111111111111111110011011100111111101110111111111100110011011111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 5, 4, 3, 2 ],
+            "Y": [ 23 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$11": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 6 ],
+            "Y": [ 24 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$110": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "01000000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 4, 3 ],
+            "Y": [ 25 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$117": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1010000011110000111111111111111110100000101100001011101110111011",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 7, 5, 4, 3, 2 ],
+            "Y": [ 26 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$119": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11100000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 26, 23 ],
+            "Y": [ 27 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$125": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "10101010101010001010100011111100",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 7, 5, 3, 2 ],
+            "Y": [ 28 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$131": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000000000000000000001000000001",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 4, 3, 28 ],
+            "Y": [ 29 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$137": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111111100110011111100000010000011111111001100111111111100110011",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 9, 7, 4, 2 ],
+            "Y": [ 30 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$147": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111111100000000111111111111101011111111111111111011101111111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 9, 7, 4, 3, 2 ],
+            "Y": [ 31 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$152": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000000000000000000000000000000000111000001111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 9, 5, 3, 31, 30 ],
+            "Y": [ 32 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$157": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000001100000011000000110000000000000011000000110000001100000001",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 8, 6, 32, 29, 27 ],
+            "Y": [ 33 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$160": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7, 4 ],
+            "Y": [ 34 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$181": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1100110001000100001001110010001100000000000100110000000000011011",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 7, 5, 4, 3, 2 ],
+            "Y": [ 35 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$182": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 35, 36 ],
+            "Y": [ 37 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$183": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7, 3 ],
+            "Y": [ 38 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$184": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7, 3 ],
+            "Y": [ 39 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$19": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010001000100010000000000000000000100010001100110001000000010001",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 5, 4, 3 ],
+            "Y": [ 40 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$197": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000001100110011001100110010111100000011001111110011001100111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 7, 5, 4, 3, 2 ],
+            "Y": [ 41 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$20": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 3 ],
+            "Y": [ 42 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$21": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 4 ],
+            "Y": [ 43 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$211": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111111100001111011111110001001111111111000010100111111100011011",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 8, 5, 4, 3, 2 ],
+            "Y": [ 44 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$220": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1101110111111011111111111111111111111111111110111111111111111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 5, 4, 38 ],
+            "Y": [ 45 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$226": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111111111111010011101110111001000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 8, 7, 44, 41, 45 ],
+            "Y": [ 46 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$248": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0111011101101110111111111111111101011111000000101110111011111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 7, 4, 2 ],
+            "Y": [ 47 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$249": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 47, 42 ],
+            "Y": [ 48 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$270": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111111010111010110111101101001011111110101110101101110010111110",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 7, 4, 2 ],
+            "Y": [ 49 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$272": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 3, 49 ],
+            "Y": [ 50 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$273": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 51 ],
+            "Y": [ 52 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$283": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0101101001011011111111101111111111111111111111111111111111111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 7, 6, 51 ],
+            "Y": [ 53 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$301": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111111110001111111111111110111111111111101111111000101011111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 9, 4, 3, 2 ],
+            "Y": [ 54 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$306": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111111111111111111111111111111000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 7, 6, 5, 54, 53 ],
+            "Y": [ 55 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$32": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0111111111111111101111111110111001111111111111111011111111111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 7, 3, 2, 43 ],
+            "Y": [ 56 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$325": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111010100000101010111110000010111111111111110111111111111111011",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 8, 7, 5, 4, 3 ],
+            "Y": [ 57 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$33": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 7 ],
+            "Y": [ 58 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$330": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000000000000001100110010000000",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 7, 5, 4, 3 ],
+            "Y": [ 59 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$34": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3, 2 ],
+            "Y": [ 60 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$341": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111111111011111010001011101111111111111111111110000010111111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 5, 4, 3 ],
+            "Y": [ 61 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$349": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000010000001010010001000000000",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 5, 3 ],
+            "Y": [ 62 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$35": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 2 ],
+            "Y": [ 63 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$355": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000110000000000000000000000000000000100000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 2, 62, 61, 59, 64 ],
+            "Y": [ 65 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$357": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11100000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 57, 65 ],
+            "Y": [ 66 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$361": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000000000000000000000000001000",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 3, 43 ],
+            "Y": [ 67 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$366": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000010001000000000101000100000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 7, 5, 4, 3, 36 ],
+            "Y": [ 68 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$392": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100011011111111001100110001100100100110111111110011001110101110",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 5, 4, 3 ],
+            "Y": [ 69 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$396": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000000000000000000000011001000",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7, 2, 69, 68, 67 ],
+            "Y": [ 70 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$401": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "10011000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 3 ],
+            "Y": [ 71 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$410": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "01100101011011111110010111101111",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 7, 4, 2 ],
+            "Y": [ 72 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$412": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00010000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 5, 3 ],
+            "Y": [ 73 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$419": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111111111111111111011101111111111101111111011111110111011101111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 5, 4, 3, 72, 71 ],
+            "Y": [ 74 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$423": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000000000000000000000000000001",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 7, 6, 5, 4 ],
+            "Y": [ 75 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$435": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000000000010001010101010000000000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 9, 3, 2, 75 ],
+            "Y": [ 76 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$441": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000001011100000000000000000001111111111111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 7, 76, 52 ],
+            "Y": [ 77 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$446": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 7 ],
+            "Y": [ 78 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$453": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000000000000000001111111101111111111111111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 7, 51, 24 ],
+            "Y": [ 79 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$460": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1101000011001100111111111100110000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 8, 7, 5, 4, 3 ],
+            "Y": [ 80 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$468": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111111100110011110011000000000011111111111111111111111110101111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 7, 5, 25 ],
+            "Y": [ 81 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$48": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111111111111111111111111111111111110111111110111111011101111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 8, 5, 4, 3, 2 ],
+            "Y": [ 82 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$480": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1001100111111110111111111111111100000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 3, 34, 81 ],
+            "Y": [ 83 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$488": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11010000111110110000000000000000",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 8, 7, 5, 3 ],
+            "Y": [ 84 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$496": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111011111101110111111111111111100000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 7, 4, 84 ],
+            "Y": [ 85 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$503": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000000000000000000010000000110000001000001111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 8, 6, 5, 4, 3 ],
+            "Y": [ 86 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$511": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1011101110111011010101010101111100000000101110110000000001011111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 5, 4, 3, 2 ],
+            "Y": [ 87 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$517": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000110000001100000011000000110000101110000011000000110000001100",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 8, 7, 5, 4, 3 ],
+            "Y": [ 88 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$522": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000000000000000000011010101110000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 7, 5, 4 ],
+            "Y": [ 89 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$53": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100000011001100000000001100110011001100110011000000000011001100",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 2, 82, 58, 43 ],
+            "Y": [ 90 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$535": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000010000001010000000000000000000000111000100110000000000010000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 7, 5, 3 ],
+            "Y": [ 91 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$538": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001000100000001",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 91, 89, 88, 87 ],
+            "Y": [ 92 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$541": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111000011100000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 86, 92, 85 ],
+            "Y": [ 93 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$571": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010001010100010000000001000000000000000001000100000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 4, 3, 2 ],
+            "Y": [ 94 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$579": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000001010101101010101010101000000000010100001010001010100010",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 4, 3, 2 ],
+            "Y": [ 95 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$593": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1010111111111111101110111111111110100000111101001011101011110101",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 7, 3, 2, 95 ],
+            "Y": [ 96 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$595": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "10001010",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 94, 96 ],
+            "Y": [ 97 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$602": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "10000000000100000000000000010000",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 7, 3, 2 ],
+            "Y": [ 98 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$608": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000000000000001110100000000000",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 7, 4, 2 ],
+            "Y": [ 99 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$622": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0111101111101011011111111110111101111111111010110111111111101111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 4, 2, 39 ],
+            "Y": [ 100 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$625": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0101010001010101",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 99, 98, 100 ],
+            "Y": [ 101 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$636": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11111111010111110111010100100111",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 8, 7, 4, 2 ],
+            "Y": [ 102 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$643": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1110000010000000000000000000000011100000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 4, 3, 2 ],
+            "Y": [ 103 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$647": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000000000000000000000010000000",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 4, 3, 2 ],
+            "Y": [ 104 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$652": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0101111101000100",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 8, 7, 2 ],
+            "Y": [ 105 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$655": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000100000000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 4, 3, 105 ],
+            "Y": [ 106 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$660": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000000000000000000000000011110000000000001011",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 3, 104, 103, 102, 106 ],
+            "Y": [ 107 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$665": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0110111011101110",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 3, 2 ],
+            "Y": [ 108 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$669": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000000000000000000000000000001",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 7, 6, 5, 2 ],
+            "Y": [ 109 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$678": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000001010101011100110000000000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 9, 4, 3, 109 ],
+            "Y": [ 110 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$68": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1100111111001111101011111111111111001100110011001101010111011111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 5, 4, 3, 2 ],
+            "Y": [ 111 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$684": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000000000000000000000000000001000101011011111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 108, 75, 58, 110, 52 ],
+            "Y": [ 112 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$698": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11111111101111111001100111111111",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 9, 4, 2 ],
+            "Y": [ 113 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$70": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "01010001",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7, 111, 40 ],
+            "Y": [ 114 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$700": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "01000000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 113, 78, 42 ],
+            "Y": [ 115 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$703": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001000000000000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 5 ],
+            "Y": [ 116 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$731": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111000001110010000111110001001011111000011101101001011110011110",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 5, 4, 2 ],
+            "Y": [ 117 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$736": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000100000001000100010000000100000000000000000001000100000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 7, 4, 3, 117, 116 ],
+            "Y": [ 118 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$763": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001111100011101101111011011111100001111000111010110100011101110",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 5, 4, 2 ],
+            "Y": [ 119 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$77": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111000011110000111100000000000011110000111100001111000010010000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 4, 24, 114, 90, 56 ],
+            "Y": [ 120 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$777": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000111001101111011011111111111100001111011011111111111111111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 7, 5, 4, 2 ],
+            "Y": [ 121 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$781": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "10000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 7, 5, 4 ],
+            "Y": [ 122 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$786": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111100011001000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 4, 2 ],
+            "Y": [ 123 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$791": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000111111111111000011111111111100001110111011100000111111111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 7, 5, 4, 2 ],
+            "Y": [ 124 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$802": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "10011011011101111001111110111111",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 7, 4, 2 ],
+            "Y": [ 125 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$808": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0101010101010101000000000000010001010101010101010001000100010101",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 3, 124, 123, 122, 121 ],
+            "Y": [ 126 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$81": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000000000000000000000000000001",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 5, 4, 3, 2 ],
+            "Y": [ 51 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$813": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111111111111111000000000000000001110011010100000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 125, 119, 73, 39, 24, 126 ],
+            "Y": [ 127 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$82": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 8 ],
+            "Y": [ 36 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$821": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00001110",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 3 ],
+            "Y": [ 128 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$835": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000001111000011101010111100001100100011110000111111101111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 4, 3, 2 ],
+            "Y": [ 129 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$837": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7, 5, 129 ],
+            "Y": [ 130 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$847": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11111110111001001111111111110111",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7, 5, 4, 3, 2 ],
+            "Y": [ 131 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$85": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00101111",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 8, 7 ],
+            "Y": [ 64 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$860": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111110001111111111111110101111111111100011111111111111111011111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 7, 5, 4, 3, 2 ],
+            "Y": [ 132 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$865": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00001100001011100000000000000000",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 7, 5, 2, 25 ],
+            "Y": [ 133 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$869": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111010110110001",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 132, 131 ],
+            "Y": [ 134 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$891": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111010111111110111110000111111111110101111101001111100000111011",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 7, 5, 4, 3, 2 ],
+            "Y": [ 135 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$892": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 135 ],
+            "Y": [ 136 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$897": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1100110011001100110011001100110001000100010001000100000001000100",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8, 24, 136, 134, 133, 130 ],
+            "Y": [ 137 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$911": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000010001100001000000000000000000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 4, 2, 78, 42 ],
+            "Y": [ 138 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$916": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000001000000000000000000000000000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 5, 3, 78, 63 ],
+            "Y": [ 139 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$925": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000001000000000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 78, 36, 60 ],
+            "Y": [ 140 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$930": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111111100000101000000000000000000110011000000010000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 7, 5, 3, 2 ],
+            "Y": [ 141 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$934": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000011000000010000001100000011",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 4, 141, 78, 42 ],
+            "Y": [ 142 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$937": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000011100001111",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 7 ],
+            "Y": [ 143 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$944": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000000000000000000000111010000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 7, 5, 4, 3 ],
+            "Y": [ 144 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$951": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0101010101010100111111111111111101000100010101001100110011111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 5, 4, 3, 2, 143 ],
+            "Y": [ 145 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$956": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000111010101010101000000000000000001010101010101010",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 5, 4, 2, 128, 78 ],
+            "Y": [ 146 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$961": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0111000000000000000000000000000000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 5, 4, 3, 78 ],
+            "Y": [ 147 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$969": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000010100000011000001010000010100000101000000110000010101010101",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 8, 6, 5, 4, 3 ],
+            "Y": [ 148 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$974": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000000000001000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 148, 144, 58, 147, 146, 145 ],
+            "Y": [ 149 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$98": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1100001100110010000000010001000000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 8, 7, 6, 51 ],
+            "Y": [ 150 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$985": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1111000101110001",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 10, 3, 2 ],
+            "Y": [ 151 ]
+          }
+        },
+        "$abc$4251$lut$aiger4250$993": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11111101111111011011111111111111",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 5, 4, 151, 60 ],
+            "Y": [ 152 ]
+          }
+        },
+        "$abc$4251$lut\\coeff_token[3]": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00001000000011110000101000001111",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 80, 79, 93, 83 ],
+            "Y": [ 15 ]
+          }
+        },
+        "$abc$4251$lut\\coeff_token[4]": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000010100000100010000000000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 6, 5, 4, 60, 58 ],
+            "Y": [ 16 ]
+          }
+        },
+        "$abc$4251$lut\\coeff_token[5]": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001000000000100000100000001000000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 6, 5, 3, 63, 58 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$abc$4251$lut\\ctoken_len[0]": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "01000100010001000100010011000100",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24, 112, 107, 101, 97 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$abc$4251$lut\\ctoken_len[1]": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000000000000000101010001010100010101001111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 78, 51, 118, 115, 127 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$abc$4251$lut\\ctoken_len[2]": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000000000000010001100100011001000110010111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7, 6, 51, 139, 138, 137 ],
+            "Y": [ 20 ]
+          }
+        },
+        "$abc$4251$lut\\ctoken_len[3]": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000011111111011100001111111100000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11, 8, 5, 142, 140, 149 ],
+            "Y": [ 21 ]
+          }
+        },
+        "$abc$4251$lut\\ctoken_len[4]": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000100",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 78, 152 ],
+            "Y": [ 22 ]
+          }
+        },
+        "$auto$abc9_ops.cc:1550:reintegrate$4252": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00101111001011110010111110101111",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24, 74, 77, 70, 66 ],
+            "Y": [ 14 ]
+          }
+        },
+        "$auto$abc9_ops.cc:1550:reintegrate$4253": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1010101010101000111111111111111110101010101010101111111111111111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24, 50, 48, 37, 55, 46 ],
+            "Y": [ 13 ]
+          }
+        },
+        "$auto$abc9_ops.cc:1550:reintegrate$4254": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "11111110",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 150, 33, 120 ],
+            "Y": [ 12 ]
+          }
+        }
+      },
+      "netnames": {
+        "$abc$4251$aiger4250$108": {
+          "hide_name": 1,
+          "bits": [ 23 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$11": {
+          "hide_name": 1,
+          "bits": [ 24 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$110": {
+          "hide_name": 1,
+          "bits": [ 25 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$117": {
+          "hide_name": 1,
+          "bits": [ 26 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$119": {
+          "hide_name": 1,
+          "bits": [ 27 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$125": {
+          "hide_name": 1,
+          "bits": [ 28 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$131": {
+          "hide_name": 1,
+          "bits": [ 29 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$137": {
+          "hide_name": 1,
+          "bits": [ 30 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$147": {
+          "hide_name": 1,
+          "bits": [ 31 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$152": {
+          "hide_name": 1,
+          "bits": [ 32 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$157": {
+          "hide_name": 1,
+          "bits": [ 33 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$160": {
+          "hide_name": 1,
+          "bits": [ 34 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$181": {
+          "hide_name": 1,
+          "bits": [ 35 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$182": {
+          "hide_name": 1,
+          "bits": [ 37 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$183": {
+          "hide_name": 1,
+          "bits": [ 38 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$184": {
+          "hide_name": 1,
+          "bits": [ 39 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$19": {
+          "hide_name": 1,
+          "bits": [ 40 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$197": {
+          "hide_name": 1,
+          "bits": [ 41 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$20": {
+          "hide_name": 1,
+          "bits": [ 42 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$21": {
+          "hide_name": 1,
+          "bits": [ 43 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$211": {
+          "hide_name": 1,
+          "bits": [ 44 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$220": {
+          "hide_name": 1,
+          "bits": [ 45 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$226": {
+          "hide_name": 1,
+          "bits": [ 46 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$248": {
+          "hide_name": 1,
+          "bits": [ 47 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$249": {
+          "hide_name": 1,
+          "bits": [ 48 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$270": {
+          "hide_name": 1,
+          "bits": [ 49 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$272": {
+          "hide_name": 1,
+          "bits": [ 50 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$273": {
+          "hide_name": 1,
+          "bits": [ 52 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$283": {
+          "hide_name": 1,
+          "bits": [ 53 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$301": {
+          "hide_name": 1,
+          "bits": [ 54 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$306": {
+          "hide_name": 1,
+          "bits": [ 55 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$32": {
+          "hide_name": 1,
+          "bits": [ 56 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$325": {
+          "hide_name": 1,
+          "bits": [ 57 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$33": {
+          "hide_name": 1,
+          "bits": [ 58 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$330": {
+          "hide_name": 1,
+          "bits": [ 59 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$34": {
+          "hide_name": 1,
+          "bits": [ 60 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$341": {
+          "hide_name": 1,
+          "bits": [ 61 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$349": {
+          "hide_name": 1,
+          "bits": [ 62 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$35": {
+          "hide_name": 1,
+          "bits": [ 63 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$355": {
+          "hide_name": 1,
+          "bits": [ 65 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$357": {
+          "hide_name": 1,
+          "bits": [ 66 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$361": {
+          "hide_name": 1,
+          "bits": [ 67 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$366": {
+          "hide_name": 1,
+          "bits": [ 68 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$392": {
+          "hide_name": 1,
+          "bits": [ 69 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$396": {
+          "hide_name": 1,
+          "bits": [ 70 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$401": {
+          "hide_name": 1,
+          "bits": [ 71 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$410": {
+          "hide_name": 1,
+          "bits": [ 72 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$412": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$419": {
+          "hide_name": 1,
+          "bits": [ 74 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$423": {
+          "hide_name": 1,
+          "bits": [ 75 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$435": {
+          "hide_name": 1,
+          "bits": [ 76 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$441": {
+          "hide_name": 1,
+          "bits": [ 77 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$446": {
+          "hide_name": 1,
+          "bits": [ 78 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$453": {
+          "hide_name": 1,
+          "bits": [ 79 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$460": {
+          "hide_name": 1,
+          "bits": [ 80 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$468": {
+          "hide_name": 1,
+          "bits": [ 81 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$48": {
+          "hide_name": 1,
+          "bits": [ 82 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$480": {
+          "hide_name": 1,
+          "bits": [ 83 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$488": {
+          "hide_name": 1,
+          "bits": [ 84 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$496": {
+          "hide_name": 1,
+          "bits": [ 85 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$503": {
+          "hide_name": 1,
+          "bits": [ 86 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$511": {
+          "hide_name": 1,
+          "bits": [ 87 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$517": {
+          "hide_name": 1,
+          "bits": [ 88 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$522": {
+          "hide_name": 1,
+          "bits": [ 89 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$53": {
+          "hide_name": 1,
+          "bits": [ 90 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$535": {
+          "hide_name": 1,
+          "bits": [ 91 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$538": {
+          "hide_name": 1,
+          "bits": [ 92 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$541": {
+          "hide_name": 1,
+          "bits": [ 93 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$571": {
+          "hide_name": 1,
+          "bits": [ 94 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$579": {
+          "hide_name": 1,
+          "bits": [ 95 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$593": {
+          "hide_name": 1,
+          "bits": [ 96 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$595": {
+          "hide_name": 1,
+          "bits": [ 97 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$602": {
+          "hide_name": 1,
+          "bits": [ 98 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$608": {
+          "hide_name": 1,
+          "bits": [ 99 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$622": {
+          "hide_name": 1,
+          "bits": [ 100 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$625": {
+          "hide_name": 1,
+          "bits": [ 101 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$636": {
+          "hide_name": 1,
+          "bits": [ 102 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$643": {
+          "hide_name": 1,
+          "bits": [ 103 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$647": {
+          "hide_name": 1,
+          "bits": [ 104 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$652": {
+          "hide_name": 1,
+          "bits": [ 105 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$655": {
+          "hide_name": 1,
+          "bits": [ 106 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$660": {
+          "hide_name": 1,
+          "bits": [ 107 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$665": {
+          "hide_name": 1,
+          "bits": [ 108 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$669": {
+          "hide_name": 1,
+          "bits": [ 109 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$678": {
+          "hide_name": 1,
+          "bits": [ 110 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$68": {
+          "hide_name": 1,
+          "bits": [ 111 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$684": {
+          "hide_name": 1,
+          "bits": [ 112 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$698": {
+          "hide_name": 1,
+          "bits": [ 113 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$70": {
+          "hide_name": 1,
+          "bits": [ 114 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$700": {
+          "hide_name": 1,
+          "bits": [ 115 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$703": {
+          "hide_name": 1,
+          "bits": [ 116 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$731": {
+          "hide_name": 1,
+          "bits": [ 117 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$736": {
+          "hide_name": 1,
+          "bits": [ 118 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$763": {
+          "hide_name": 1,
+          "bits": [ 119 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$77": {
+          "hide_name": 1,
+          "bits": [ 120 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$777": {
+          "hide_name": 1,
+          "bits": [ 121 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$781": {
+          "hide_name": 1,
+          "bits": [ 122 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$786": {
+          "hide_name": 1,
+          "bits": [ 123 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$791": {
+          "hide_name": 1,
+          "bits": [ 124 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$802": {
+          "hide_name": 1,
+          "bits": [ 125 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$808": {
+          "hide_name": 1,
+          "bits": [ 126 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$81": {
+          "hide_name": 1,
+          "bits": [ 51 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$813": {
+          "hide_name": 1,
+          "bits": [ 127 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$82": {
+          "hide_name": 1,
+          "bits": [ 36 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$821": {
+          "hide_name": 1,
+          "bits": [ 128 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$835": {
+          "hide_name": 1,
+          "bits": [ 129 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$837": {
+          "hide_name": 1,
+          "bits": [ 130 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$847": {
+          "hide_name": 1,
+          "bits": [ 131 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$85": {
+          "hide_name": 1,
+          "bits": [ 64 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$860": {
+          "hide_name": 1,
+          "bits": [ 132 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$865": {
+          "hide_name": 1,
+          "bits": [ 133 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$869": {
+          "hide_name": 1,
+          "bits": [ 134 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$891": {
+          "hide_name": 1,
+          "bits": [ 135 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$892": {
+          "hide_name": 1,
+          "bits": [ 136 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$897": {
+          "hide_name": 1,
+          "bits": [ 137 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$911": {
+          "hide_name": 1,
+          "bits": [ 138 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$916": {
+          "hide_name": 1,
+          "bits": [ 139 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$925": {
+          "hide_name": 1,
+          "bits": [ 140 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$930": {
+          "hide_name": 1,
+          "bits": [ 141 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$934": {
+          "hide_name": 1,
+          "bits": [ 142 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$937": {
+          "hide_name": 1,
+          "bits": [ 143 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$944": {
+          "hide_name": 1,
+          "bits": [ 144 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$951": {
+          "hide_name": 1,
+          "bits": [ 145 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$956": {
+          "hide_name": 1,
+          "bits": [ 146 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$961": {
+          "hide_name": 1,
+          "bits": [ 147 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$969": {
+          "hide_name": 1,
+          "bits": [ 148 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$974": {
+          "hide_name": 1,
+          "bits": [ 149 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$98": {
+          "hide_name": 1,
+          "bits": [ 150 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$985": {
+          "hide_name": 1,
+          "bits": [ 151 ],
+          "attributes": {
+          }
+        },
+        "$abc$4251$aiger4250$993": {
+          "hide_name": 1,
+          "bits": [ 152 ],
+          "attributes": {
+          }
+        },
+        "coeff_token[0]": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:703.10-703.25"
+          }
+        },
+        "coeff_token[1]": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:705.10-705.25"
+          }
+        },
+        "coeff_token[2]": {
+          "hide_name": 0,
+          "bits": [ 14 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:707.10-707.25"
+          }
+        },
+        "coeff_token[3]": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:709.10-709.25"
+          }
+        },
+        "coeff_token[4]": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:711.10-711.25"
+          }
+        },
+        "coeff_token[5]": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:713.10-713.25"
+          }
+        },
+        "ctable[0]": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:715.9-715.19"
+          }
+        },
+        "ctable[1]": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:717.9-717.19"
+          }
+        },
+        "ctable[2]": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:719.9-719.19"
+          }
+        },
+        "ctoken_len[0]": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:721.10-721.24"
+          }
+        },
+        "ctoken_len[1]": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:723.10-723.24"
+          }
+        },
+        "ctoken_len[2]": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:725.10-725.24"
+          }
+        },
+        "ctoken_len[3]": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:727.10-727.24"
+          }
+        },
+        "ctoken_len[4]": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:729.10-729.24"
+          }
+        },
+        "totalcoeffs[0]": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:731.9-731.24"
+          }
+        },
+        "totalcoeffs[1]": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:733.9-733.24"
+          }
+        },
+        "totalcoeffs[2]": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:735.9-735.24"
+          }
+        },
+        "totalcoeffs[3]": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:737.9-737.24"
+          }
+        },
+        "totalcoeffs[4]": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:739.9-739.24"
+          }
+        },
+        "trailingones[0]": {
+          "hide_name": 0,
+          "bits": [ 10 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:741.9-741.25"
+          }
+        },
+        "trailingones[1]": {
+          "hide_name": 0,
+          "bits": [ 11 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/cavlc_normalized.v:743.9-743.25"
+          }
+        }
+      }
+    }
+  }
+}

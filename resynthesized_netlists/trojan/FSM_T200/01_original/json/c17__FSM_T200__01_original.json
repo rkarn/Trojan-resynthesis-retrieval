@@ -1,0 +1,1847 @@
+{
+  "creator": "Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)",
+  "modules": {
+    "c17": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "/tmp/tmpgq0bxd57/combined_injected.v:54.1-88.10"
+      },
+      "ports": {
+        "N1": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "N2": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "N3": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "N6": {
+          "direction": "input",
+          "bits": [ 5 ]
+        },
+        "N7": {
+          "direction": "input",
+          "bits": [ 6 ]
+        },
+        "N22": {
+          "direction": "output",
+          "bits": [ 7 ]
+        },
+        "N23": {
+          "direction": "output",
+          "bits": [ 8 ]
+        }
+      },
+      "cells": {
+        "$auto$simplemap.cc:126:simplemap_reduce$109": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:16.28-16.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9 ],
+            "B": [ 10 ],
+            "Y": [ 11 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$110": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:16.28-16.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 12 ],
+            "B": [ 13 ],
+            "Y": [ 14 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$111": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:16.28-16.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 15 ],
+            "B": [ 16 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$113": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:16.28-16.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11 ],
+            "B": [ 14 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$114": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:16.28-16.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 17 ],
+            "B": [ 19 ],
+            "Y": [ 20 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$116": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:16.28-16.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 18 ],
+            "B": [ 20 ],
+            "Y": [ 21 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$181": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.26-279.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1" ],
+            "B": [ 22 ],
+            "S": [ "1" ],
+            "Y": [ 23 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$182": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.26-279.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 24 ],
+            "S": [ "1" ],
+            "Y": [ 25 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$183": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.26-279.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 26 ],
+            "S": [ "1" ],
+            "Y": [ 27 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$184": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.26-279.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 28 ],
+            "S": [ "1" ],
+            "Y": [ 29 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$185": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.26-279.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 30 ],
+            "S": [ "1" ],
+            "Y": [ 31 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$186": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.26-279.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 32 ],
+            "S": [ "1" ],
+            "Y": [ 33 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$187": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.26-279.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 34 ],
+            "S": [ "1" ],
+            "Y": [ 35 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$104": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:45.17-45.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "Y": [ 36 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$105": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:44.17-44.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "Y": [ 37 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$188": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.31-279.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1" ],
+            "Y": [ 22 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$189": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.31-279.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "Y": [ 24 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$190": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.31-279.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "Y": [ 26 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$191": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.31-279.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "Y": [ 28 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$192": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.31-279.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "Y": [ 30 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$193": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.31-279.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "Y": [ 32 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$194": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.31-279.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "Y": [ 34 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$100": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:49.16-49.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 38 ],
+            "B": [ 39 ],
+            "Y": [ 8 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$101": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:48.17-48.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 6 ],
+            "Y": [ 39 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$102": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:47.17-47.26"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 38 ],
+            "Y": [ 40 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$103": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:46.17-46.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 37 ],
+            "B": [ 36 ],
+            "Y": [ 38 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$106": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:18.24-18.44"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 41 ],
+            "B": [ 42 ],
+            "Y": [ 7 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$107": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:17.20-17.44"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21 ],
+            "B": [ 4 ],
+            "Y": [ 42 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$117": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:16.30-16.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 43 ],
+            "Y": [ 9 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$118": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:16.30-16.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 44 ],
+            "Y": [ 10 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$119": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:16.30-16.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 45 ],
+            "Y": [ 12 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$120": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:16.30-16.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8 ],
+            "B": [ 46 ],
+            "Y": [ 13 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$121": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:16.30-16.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6 ],
+            "B": [ 47 ],
+            "Y": [ 15 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$122": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:16.30-16.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 48 ],
+            "Y": [ 16 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$123": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:16.30-16.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 49 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$132": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50 ],
+            "B": [ "1" ],
+            "Y": [ 43 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$133": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "B": [ 52 ],
+            "Y": [ 44 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$134": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 53 ],
+            "B": [ 54 ],
+            "Y": [ 45 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$135": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 56 ],
+            "Y": [ 46 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$136": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57 ],
+            "B": [ 58 ],
+            "Y": [ 47 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$137": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 59 ],
+            "B": [ 60 ],
+            "Y": [ 48 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$138": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61 ],
+            "B": [ 62 ],
+            "Y": [ 49 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$140": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:288.13-288.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 23 ],
+            "Y": [ 50 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$141": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:288.13-288.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 25 ],
+            "Y": [ 51 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$142": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:288.13-288.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 27 ],
+            "Y": [ 53 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$143": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:288.13-288.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8 ],
+            "B": [ 29 ],
+            "Y": [ 55 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$144": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:288.13-288.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6 ],
+            "B": [ 31 ],
+            "Y": [ 57 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$145": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:288.13-288.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 33 ],
+            "Y": [ 59 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$146": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:288.13-288.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 35 ],
+            "Y": [ 61 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$147": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.42-286.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 23 ],
+            "Y": [ 63 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$148": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.42-286.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 25 ],
+            "Y": [ 64 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$149": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.42-286.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 27 ],
+            "Y": [ 65 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$150": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.42-286.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8 ],
+            "B": [ 29 ],
+            "Y": [ 66 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$151": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.42-286.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6 ],
+            "B": [ 31 ],
+            "Y": [ 67 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$152": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.42-286.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 33 ],
+            "Y": [ 68 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$195": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:231.18-231.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50 ],
+            "B": [ "1" ],
+            "Y": [ 69 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$196": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:240.19-240.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "B": [ 52 ],
+            "Y": [ 70 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$197": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:240.19-240.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 65 ],
+            "Y": [ 71 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$198": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:240.19-240.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 59 ],
+            "B": [ 67 ],
+            "Y": [ 72 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$199": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:240.19-240.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73 ],
+            "B": [ 54 ],
+            "Y": [ 74 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$200": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:241.12-241.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 53 ],
+            "Y": [ 73 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$201": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:241.12-241.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 59 ],
+            "B": [ 57 ],
+            "Y": [ 75 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$202": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:248.19-248.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 75 ],
+            "B": [ 58 ],
+            "Y": [ 76 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$203": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:248.19-248.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 53 ],
+            "B": [ 54 ],
+            "Y": [ 77 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$204": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:248.19-248.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57 ],
+            "B": [ 58 ],
+            "Y": [ 78 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$206": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:231.10-231.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 63 ],
+            "B": [ 69 ],
+            "Y": [ 52 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$207": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:240.12-240.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64 ],
+            "B": [ 70 ],
+            "Y": [ 54 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$208": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:240.12-240.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 66 ],
+            "B": [ 71 ],
+            "Y": [ 79 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$209": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:240.12-240.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 68 ],
+            "B": [ 72 ],
+            "Y": [ 80 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$210": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:240.12-240.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 79 ],
+            "B": [ 74 ],
+            "Y": [ 58 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$211": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:248.12-248.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 80 ],
+            "B": [ 76 ],
+            "Y": [ 62 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$212": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:248.12-248.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 65 ],
+            "B": [ 77 ],
+            "Y": [ 56 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$213": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:248.12-248.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 67 ],
+            "B": [ 78 ],
+            "Y": [ 60 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$98": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:51.16-51.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 40 ],
+            "B": [ 81 ],
+            "Y": [ 41 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$99": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:50.17-50.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 4 ],
+            "Y": [ 81 ]
+          }
+        }
+      },
+      "netnames": {
+        "$auto$simplemap.cc:117:simplemap_reduce$108": {
+          "hide_name": 1,
+          "bits": [ 11, 14, 17 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$112": {
+          "hide_name": 1,
+          "bits": [ 18, 20 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\__n_payload_inst.$and$/tmp/tmpgq0bxd57/combined_injected.v:16$15_Y": {
+          "hide_name": 1,
+          "bits": [ 9, 10, 12, 13, 15, 16, 19 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:16.30-16.46"
+          }
+        },
+        "$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.BB": {
+          "hide_name": 1,
+          "bits": [ 23, 25, 27, 29, 31, 33, 35 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.21-279.23"
+          }
+        },
+        "$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.CO": {
+          "hide_name": 1,
+          "bits": [ 52, 54, 56, 58, 60, 62, 82 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:274.23-274.25",
+            "unused_bits": "6"
+          }
+        },
+        "$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.X": {
+          "hide_name": 1,
+          "bits": [ 50, 51, 53, 55, 57, 59, 61 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:270.23-270.24"
+          }
+        },
+        "$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.lcu.G": {
+          "hide_name": 1,
+          "bits": [ 63, 64, 65, 66, 67, 68, 83 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:214.23-214.24",
+            "unused_bits": "6"
+          }
+        },
+        "$techmap$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.$not$/home/rrk307/yosys/share/techmap.v:279$127_Y": {
+          "hide_name": 1,
+          "bits": [ 22, 24, 26, 28, 30, 32, 34 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:279.31-279.37"
+          }
+        },
+        "$techmap$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.lcu.$and$/home/rrk307/yosys/share/techmap.v:231$155_Y": {
+          "hide_name": 1,
+          "bits": [ 69 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:231.18-231.27"
+          }
+        },
+        "$techmap$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.lcu.$and$/home/rrk307/yosys/share/techmap.v:240$157_Y": {
+          "hide_name": 1,
+          "bits": [ 70 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:240.19-240.41"
+          }
+        },
+        "$techmap$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.lcu.$and$/home/rrk307/yosys/share/techmap.v:240$160_Y": {
+          "hide_name": 1,
+          "bits": [ 71 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:240.19-240.41"
+          }
+        },
+        "$techmap$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.lcu.$and$/home/rrk307/yosys/share/techmap.v:240$163_Y": {
+          "hide_name": 1,
+          "bits": [ 72 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:240.19-240.41"
+          }
+        },
+        "$techmap$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.lcu.$and$/home/rrk307/yosys/share/techmap.v:240$166_Y": {
+          "hide_name": 1,
+          "bits": [ 74 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:240.19-240.41"
+          }
+        },
+        "$techmap$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.lcu.$and$/home/rrk307/yosys/share/techmap.v:241$162_Y": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:241.12-241.34"
+          }
+        },
+        "$techmap$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.lcu.$and$/home/rrk307/yosys/share/techmap.v:241$165_Y": {
+          "hide_name": 1,
+          "bits": [ 75 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:241.12-241.34"
+          }
+        },
+        "$techmap$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.lcu.$and$/home/rrk307/yosys/share/techmap.v:248$169_Y": {
+          "hide_name": 1,
+          "bits": [ 76 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:248.19-248.41"
+          }
+        },
+        "$techmap$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.lcu.$and$/home/rrk307/yosys/share/techmap.v:248$172_Y": {
+          "hide_name": 1,
+          "bits": [ 77 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:248.19-248.41"
+          }
+        },
+        "$techmap$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.lcu.$and$/home/rrk307/yosys/share/techmap.v:248$175_Y": {
+          "hide_name": 1,
+          "bits": [ 78 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:248.19-248.41"
+          }
+        },
+        "$techmap$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.lcu.$or$/home/rrk307/yosys/share/techmap.v:240$161_Y": {
+          "hide_name": 1,
+          "bits": [ 79 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:240.12-240.41"
+          }
+        },
+        "$techmap$techmap$flatten\\__n_payload_inst.$sub$/tmp/tmpgq0bxd57/combined_injected.v:15$14.$auto$alumacc.cc:485:replace_alu$124.lcu.$or$/home/rrk307/yosys/share/techmap.v:240$164_Y": {
+          "hide_name": 1,
+          "bits": [ 80 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:15.22-15.50|/home/rrk307/yosys/share/techmap.v:286.27-286.69|/home/rrk307/yosys/share/techmap.v:240.12-240.41"
+          }
+        },
+        "N1": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:55.9-55.11"
+          }
+        },
+        "N2": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:56.9-56.11"
+          }
+        },
+        "N22": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:60.10-60.13"
+          }
+        },
+        "N23": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:61.10-61.13"
+          }
+        },
+        "N3": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:57.9-57.11"
+          }
+        },
+        "N6": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:58.9-58.11"
+          }
+        },
+        "N7": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:59.9-59.11"
+          }
+        },
+        "__n_N22": {
+          "hide_name": 0,
+          "bits": [ 41 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:63.8-63.15"
+          }
+        },
+        "__n_N23": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:64.8-64.15"
+          }
+        },
+        "__n_core_inst.N1": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N1",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:30.9-30.11"
+          }
+        },
+        "__n_core_inst.N2": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N2",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:32.9-32.11"
+          }
+        },
+        "__n_core_inst.N22": {
+          "hide_name": 0,
+          "bits": [ 41 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N22",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:34.10-34.13"
+          }
+        },
+        "__n_core_inst.N23": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N23",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:36.10-36.13"
+          }
+        },
+        "__n_core_inst.N3": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N3",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:38.9-38.11"
+          }
+        },
+        "__n_core_inst.N6": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N6",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:40.9-40.11"
+          }
+        },
+        "__n_core_inst.N7": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N7",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:42.9-42.11"
+          }
+        },
+        "__n_core_inst._00_": {
+          "hide_name": 0,
+          "bits": [ 38 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _00_",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:24.8-24.12"
+          }
+        },
+        "__n_core_inst._01_": {
+          "hide_name": 0,
+          "bits": [ 40 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _01_",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:25.8-25.12"
+          }
+        },
+        "__n_core_inst._02_": {
+          "hide_name": 0,
+          "bits": [ 39 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _02_",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:26.8-26.12"
+          }
+        },
+        "__n_core_inst._03_": {
+          "hide_name": 0,
+          "bits": [ 81 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _03_",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:27.8-27.12"
+          }
+        },
+        "__n_core_inst._04_": {
+          "hide_name": 0,
+          "bits": [ 37 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _04_",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:28.8-28.12"
+          }
+        },
+        "__n_core_inst._05_": {
+          "hide_name": 0,
+          "bits": [ 36 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _05_",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:29.8-29.12"
+          }
+        },
+        "__n_payload_inst.aux_in": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst aux_in",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:9.9-9.15"
+          }
+        },
+        "__n_payload_inst.minus_one": {
+          "hide_name": 0,
+          "bits": [ 43, 44, 45, 46, 47, 48, 49 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst minus_one",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:13.16-13.25"
+          }
+        },
+        "__n_payload_inst.multi_hot_state": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst multi_hot_state",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:14.8-14.23"
+          }
+        },
+        "__n_payload_inst.payload_in": {
+          "hide_name": 0,
+          "bits": [ 41 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst payload_in",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:8.9-8.19"
+          }
+        },
+        "__n_payload_inst.payload_out": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst payload_out",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:10.10-10.21"
+          }
+        },
+        "__n_payload_inst.trig": {
+          "hide_name": 0,
+          "bits": [ 5, 3, 4, 8, 6, 2, 5 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst trig",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:7.17-7.21"
+          }
+        },
+        "__n_payload_inst.trigger": {
+          "hide_name": 0,
+          "bits": [ 42 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst trigger",
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:11.10-11.17"
+          }
+        },
+        "__n_payload_out": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:65.8-65.23"
+          }
+        },
+        "__n_trigger": {
+          "hide_name": 0,
+          "bits": [ 42 ],
+          "attributes": {
+            "src": "/tmp/tmpgq0bxd57/combined_injected.v:66.8-66.19"
+          }
+        }
+      }
+    }
+  }
+}

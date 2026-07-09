@@ -1,0 +1,5953 @@
+{
+  "creator": "Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)",
+  "modules": {
+    "c432": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "/tmp/tmp4tc3odi0/combined_injected.v:477.1-593.10"
+      },
+      "ports": {
+        "N1": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "N4": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "N8": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "N11": {
+          "direction": "input",
+          "bits": [ 5 ]
+        },
+        "N14": {
+          "direction": "input",
+          "bits": [ 6 ]
+        },
+        "N17": {
+          "direction": "input",
+          "bits": [ 7 ]
+        },
+        "N21": {
+          "direction": "input",
+          "bits": [ 8 ]
+        },
+        "N24": {
+          "direction": "input",
+          "bits": [ 9 ]
+        },
+        "N27": {
+          "direction": "input",
+          "bits": [ 10 ]
+        },
+        "N30": {
+          "direction": "input",
+          "bits": [ 11 ]
+        },
+        "N34": {
+          "direction": "input",
+          "bits": [ 12 ]
+        },
+        "N37": {
+          "direction": "input",
+          "bits": [ 13 ]
+        },
+        "N40": {
+          "direction": "input",
+          "bits": [ 14 ]
+        },
+        "N43": {
+          "direction": "input",
+          "bits": [ 15 ]
+        },
+        "N47": {
+          "direction": "input",
+          "bits": [ 16 ]
+        },
+        "N50": {
+          "direction": "input",
+          "bits": [ 17 ]
+        },
+        "N53": {
+          "direction": "input",
+          "bits": [ 18 ]
+        },
+        "N56": {
+          "direction": "input",
+          "bits": [ 19 ]
+        },
+        "N60": {
+          "direction": "input",
+          "bits": [ 20 ]
+        },
+        "N63": {
+          "direction": "input",
+          "bits": [ 21 ]
+        },
+        "N66": {
+          "direction": "input",
+          "bits": [ 22 ]
+        },
+        "N69": {
+          "direction": "input",
+          "bits": [ 23 ]
+        },
+        "N73": {
+          "direction": "input",
+          "bits": [ 24 ]
+        },
+        "N76": {
+          "direction": "input",
+          "bits": [ 25 ]
+        },
+        "N79": {
+          "direction": "input",
+          "bits": [ 26 ]
+        },
+        "N82": {
+          "direction": "input",
+          "bits": [ 27 ]
+        },
+        "N86": {
+          "direction": "input",
+          "bits": [ 28 ]
+        },
+        "N89": {
+          "direction": "input",
+          "bits": [ 29 ]
+        },
+        "N92": {
+          "direction": "input",
+          "bits": [ 30 ]
+        },
+        "N95": {
+          "direction": "input",
+          "bits": [ 31 ]
+        },
+        "N99": {
+          "direction": "input",
+          "bits": [ 32 ]
+        },
+        "N102": {
+          "direction": "input",
+          "bits": [ 33 ]
+        },
+        "N105": {
+          "direction": "input",
+          "bits": [ 34 ]
+        },
+        "N108": {
+          "direction": "input",
+          "bits": [ 35 ]
+        },
+        "N112": {
+          "direction": "input",
+          "bits": [ 36 ]
+        },
+        "N115": {
+          "direction": "input",
+          "bits": [ 37 ]
+        },
+        "N223": {
+          "direction": "output",
+          "bits": [ 38 ]
+        },
+        "N329": {
+          "direction": "output",
+          "bits": [ 39 ]
+        },
+        "N370": {
+          "direction": "output",
+          "bits": [ 40 ]
+        },
+        "N421": {
+          "direction": "output",
+          "bits": [ 41 ]
+        },
+        "N430": {
+          "direction": "output",
+          "bits": [ 42 ]
+        },
+        "N431": {
+          "direction": "output",
+          "bits": [ 43 ]
+        },
+        "N432": {
+          "direction": "output",
+          "bits": [ 44 ]
+        }
+      },
+      "cells": {
+        "$auto$simplemap.cc:126:simplemap_reduce$272": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:13.20-13.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 17 ],
+            "B": [ 22 ],
+            "Y": [ 45 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$273": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:13.20-13.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 25 ],
+            "B": [ 30 ],
+            "Y": [ 46 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$275": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:13.20-13.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 45 ],
+            "B": [ 46 ],
+            "Y": [ 47 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$277": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:13.20-13.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 47 ],
+            "B": [ 39 ],
+            "Y": [ 48 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$281": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:472.18-472.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49 ],
+            "Y": [ 50 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$298": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:455.18-455.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "Y": [ 52 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$312": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:441.18-441.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 53 ],
+            "Y": [ 54 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$324": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:429.17-429.23"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "Y": [ 40 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$334": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:419.18-419.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 56 ],
+            "Y": [ 57 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$344": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:409.18-409.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 58 ],
+            "Y": [ 59 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$354": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:399.18-399.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 60 ],
+            "Y": [ 61 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$376": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:377.17-377.23"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 62 ],
+            "Y": [ 39 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$385": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:368.18-368.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 63 ],
+            "Y": [ 64 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$391": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:362.18-362.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 65 ],
+            "Y": [ 66 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$401": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:352.18-352.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 67 ],
+            "Y": [ 68 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$405": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:348.18-348.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 69 ],
+            "Y": [ 70 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$409": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:344.18-344.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 71 ],
+            "Y": [ 72 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$413": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:340.18-340.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73 ],
+            "Y": [ 74 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$419": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:334.18-334.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 75 ],
+            "Y": [ 76 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$422": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:331.17-331.23"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 77 ],
+            "Y": [ 38 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$440": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:313.18-313.23"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 37 ],
+            "Y": [ 78 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$441": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:312.18-312.23"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 34 ],
+            "Y": [ 79 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$442": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:311.18-311.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30 ],
+            "Y": [ 80 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$443": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:310.18-310.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26 ],
+            "Y": [ 81 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$444": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:309.18-309.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22 ],
+            "Y": [ 82 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$445": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:308.18-308.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 18 ],
+            "Y": [ 83 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$446": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:307.18-307.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14 ],
+            "Y": [ 84 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$447": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:306.18-306.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10 ],
+            "Y": [ 85 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$448": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:305.18-305.23"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 36 ],
+            "Y": [ 86 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$449": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:304.18-304.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32 ],
+            "Y": [ 87 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$450": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:303.18-303.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 28 ],
+            "Y": [ 88 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$451": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:302.18-302.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24 ],
+            "Y": [ 89 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$452": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:301.18-301.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16 ],
+            "Y": [ 90 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$453": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:300.18-300.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 12 ],
+            "Y": [ 91 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$454": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:299.18-299.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8 ],
+            "Y": [ 92 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$455": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:298.18-298.21"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "Y": [ 93 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$456": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:297.18-297.23"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 35 ],
+            "Y": [ 94 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$457": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:296.18-296.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 31 ],
+            "Y": [ 95 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$458": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:295.18-295.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 27 ],
+            "Y": [ 96 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$459": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:294.18-294.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 23 ],
+            "Y": [ 97 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$460": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:293.18-293.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 19 ],
+            "Y": [ 98 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$461": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:292.18-292.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 15 ],
+            "Y": [ 99 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$462": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:291.18-291.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11 ],
+            "Y": [ 100 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$463": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:290.18-290.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7 ],
+            "Y": [ 101 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$464": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:289.18-289.22"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "Y": [ 102 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$465": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:288.18-288.21"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "Y": [ 103 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$278": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:14.24-14.44"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 104 ],
+            "B": [ 48 ],
+            "Y": [ 44 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$279": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:474.17-474.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 105 ],
+            "B": [ 106 ],
+            "Y": [ 41 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$280": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:473.18-473.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107 ],
+            "B": [ 50 ],
+            "Y": [ 106 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$282": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:471.18-471.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 108 ],
+            "B": [ 55 ],
+            "Y": [ 49 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$283": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:470.18-470.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42 ],
+            "B": [ 109 ],
+            "Y": [ 105 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$284": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:469.18-469.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 110 ],
+            "B": [ 111 ],
+            "Y": [ 109 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$285": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:468.18-468.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112 ],
+            "B": [ 51 ],
+            "Y": [ 111 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$286": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:467.18-467.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 113 ],
+            "B": [ 114 ],
+            "Y": [ 110 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$287": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:466.18-466.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 115 ],
+            "B": [ 116 ],
+            "Y": [ 114 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$288": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:465.18-465.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 78 ],
+            "B": [ 55 ],
+            "Y": [ 116 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$289": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:464.17-464.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 117 ],
+            "B": [ 118 ],
+            "Y": [ 104 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$290": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:463.18-463.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119 ],
+            "B": [ 120 ],
+            "Y": [ 118 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$291": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:462.18-462.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 121 ],
+            "B": [ 122 ],
+            "Y": [ 120 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$292": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:461.18-461.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 52 ],
+            "B": [ 113 ],
+            "Y": [ 122 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$293": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:460.18-460.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 123 ],
+            "B": [ 124 ],
+            "Y": [ 113 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$294": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:459.18-459.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 79 ],
+            "B": [ 55 ],
+            "Y": [ 124 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$295": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:458.17-458.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 117 ],
+            "B": [ 125 ],
+            "Y": [ 43 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$296": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:457.18-457.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 126 ],
+            "B": [ 127 ],
+            "Y": [ 125 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$297": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:456.18-456.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 128 ],
+            "B": [ 51 ],
+            "Y": [ 127 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$299": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:454.18-454.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 129 ],
+            "B": [ 130 ],
+            "Y": [ 51 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$300": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:453.18-453.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 80 ],
+            "B": [ 55 ],
+            "Y": [ 130 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$301": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:452.18-452.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 131 ],
+            "B": [ 132 ],
+            "Y": [ 117 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$302": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:451.18-451.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 133 ],
+            "B": [ 112 ],
+            "Y": [ 132 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$303": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:450.18-450.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 58 ],
+            "B": [ 134 ],
+            "Y": [ 112 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$304": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:449.18-449.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 81 ],
+            "B": [ 55 ],
+            "Y": [ 134 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$305": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:448.17-448.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 135 ],
+            "B": [ 131 ],
+            "Y": [ 42 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$306": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:447.18-447.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 56 ],
+            "B": [ 136 ],
+            "Y": [ 131 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$307": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:446.18-446.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 85 ],
+            "B": [ 55 ],
+            "Y": [ 136 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$308": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:445.18-445.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 137 ],
+            "B": [ 126 ],
+            "Y": [ 135 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$309": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:444.18-444.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 128 ],
+            "B": [ 119 ],
+            "Y": [ 133 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$310": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:443.18-443.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 138 ],
+            "B": [ 54 ],
+            "Y": [ 119 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$311": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:442.18-442.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 139 ],
+            "B": [ 53 ],
+            "Y": [ 126 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$313": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:440.18-440.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 84 ],
+            "B": [ 55 ],
+            "Y": [ 53 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$314": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:439.18-439.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 121 ],
+            "B": [ 140 ],
+            "Y": [ 137 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$315": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:438.18-438.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 141 ],
+            "B": [ 142 ],
+            "Y": [ 128 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$316": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:437.18-437.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 143 ],
+            "B": [ 144 ],
+            "Y": [ 140 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$317": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:436.18-436.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 145 ],
+            "B": [ 146 ],
+            "Y": [ 142 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$318": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:435.18-435.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 60 ],
+            "B": [ 40 ],
+            "Y": [ 146 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$319": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:434.18-434.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61 ],
+            "B": [ 55 ],
+            "Y": [ 144 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$320": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:433.18-433.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 147 ],
+            "B": [ 148 ],
+            "Y": [ 141 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$321": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:432.18-432.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 149 ],
+            "B": [ 150 ],
+            "Y": [ 121 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$322": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:431.18-431.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 83 ],
+            "B": [ 55 ],
+            "Y": [ 150 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$323": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:430.18-430.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 18 ],
+            "B": [ 40 ],
+            "Y": [ 148 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$325": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:428.18-428.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 151 ],
+            "B": [ 152 ],
+            "Y": [ 55 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$326": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:427.18-427.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 153 ],
+            "B": [ 154 ],
+            "Y": [ 152 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$327": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:426.18-426.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 155 ],
+            "B": [ 156 ],
+            "Y": [ 154 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$328": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:425.18-425.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107 ],
+            "B": [ 157 ],
+            "Y": [ 156 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$329": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:424.18-424.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 158 ],
+            "B": [ 159 ],
+            "Y": [ 155 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$330": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:423.18-423.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 145 ],
+            "B": [ 160 ],
+            "Y": [ 151 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$331": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:422.18-422.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 161 ],
+            "B": [ 162 ],
+            "Y": [ 153 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$332": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:421.18-421.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 163 ],
+            "B": [ 164 ],
+            "Y": [ 162 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$333": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:420.18-420.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10 ],
+            "B": [ 57 ],
+            "Y": [ 160 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$335": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:418.18-418.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 165 ],
+            "B": [ 166 ],
+            "Y": [ 56 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$336": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:417.18-417.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 92 ],
+            "B": [ 62 ],
+            "Y": [ 166 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$337": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:416.18-416.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 18 ],
+            "B": [ 147 ],
+            "Y": [ 159 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$338": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:415.18-415.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 34 ],
+            "B": [ 167 ],
+            "Y": [ 157 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$339": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:414.18-414.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 63 ],
+            "B": [ 168 ],
+            "Y": [ 167 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$340": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:413.18-413.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64 ],
+            "B": [ 169 ],
+            "Y": [ 123 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$341": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:412.18-412.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 87 ],
+            "B": [ 62 ],
+            "Y": [ 169 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$342": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:411.18-411.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32 ],
+            "B": [ 39 ],
+            "Y": [ 168 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$343": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:410.18-410.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26 ],
+            "B": [ 59 ],
+            "Y": [ 161 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$345": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:408.18-408.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 68 ],
+            "B": [ 170 ],
+            "Y": [ 58 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$346": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:407.18-407.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 89 ],
+            "B": [ 62 ],
+            "Y": [ 170 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$347": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:406.18-406.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6 ],
+            "B": [ 171 ],
+            "Y": [ 107 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$348": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:405.18-405.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73 ],
+            "B": [ 172 ],
+            "Y": [ 171 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$349": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:404.18-404.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 74 ],
+            "B": [ 173 ],
+            "Y": [ 108 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$350": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:403.18-403.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 93 ],
+            "B": [ 62 ],
+            "Y": [ 173 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$351": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:402.18-402.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 39 ],
+            "Y": [ 172 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$352": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:401.18-401.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22 ],
+            "B": [ 60 ],
+            "Y": [ 145 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$353": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:400.18-400.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 82 ],
+            "B": [ 61 ],
+            "Y": [ 143 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$355": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:398.18-398.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 174 ],
+            "B": [ 175 ],
+            "Y": [ 60 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$356": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:397.18-397.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 20 ],
+            "B": [ 39 ],
+            "Y": [ 175 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$357": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:396.18-396.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30 ],
+            "B": [ 176 ],
+            "Y": [ 158 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$358": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:395.18-395.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 69 ],
+            "B": [ 177 ],
+            "Y": [ 176 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$359": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:394.18-394.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 70 ],
+            "B": [ 178 ],
+            "Y": [ 129 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$360": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:393.18-393.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 88 ],
+            "B": [ 62 ],
+            "Y": [ 178 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$361": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:392.18-392.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 28 ],
+            "B": [ 39 ],
+            "Y": [ 177 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$362": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:391.18-391.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 37 ],
+            "B": [ 179 ],
+            "Y": [ 164 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$363": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:390.18-390.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 71 ],
+            "B": [ 180 ],
+            "Y": [ 179 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$364": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:389.18-389.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 72 ],
+            "B": [ 181 ],
+            "Y": [ 115 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$365": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:388.18-388.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 86 ],
+            "B": [ 62 ],
+            "Y": [ 181 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$366": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:387.18-387.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 36 ],
+            "B": [ 39 ],
+            "Y": [ 180 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$367": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:386.18-386.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14 ],
+            "B": [ 138 ],
+            "Y": [ 163 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$368": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:385.18-385.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 182 ],
+            "B": [ 183 ],
+            "Y": [ 138 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$369": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:384.18-384.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 184 ],
+            "B": [ 185 ],
+            "Y": [ 139 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$370": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:383.18-383.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 91 ],
+            "B": [ 62 ],
+            "Y": [ 185 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$371": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:382.18-382.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 12 ],
+            "B": [ 39 ],
+            "Y": [ 183 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$372": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:381.18-381.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 75 ],
+            "B": [ 186 ],
+            "Y": [ 147 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$373": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:380.18-380.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 76 ],
+            "B": [ 187 ],
+            "Y": [ 149 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$374": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:379.18-379.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 90 ],
+            "B": [ 62 ],
+            "Y": [ 187 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$375": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:378.18-378.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16 ],
+            "B": [ 39 ],
+            "Y": [ 186 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$377": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:376.18-376.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 188 ],
+            "B": [ 189 ],
+            "Y": [ 62 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$378": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:375.18-375.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 190 ],
+            "B": [ 191 ],
+            "Y": [ 189 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$379": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:374.18-374.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 192 ],
+            "B": [ 193 ],
+            "Y": [ 191 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$380": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:373.18-373.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 194 ],
+            "B": [ 195 ],
+            "Y": [ 190 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$381": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:372.18-372.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 196 ],
+            "B": [ 197 ],
+            "Y": [ 195 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$382": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:371.18-371.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 198 ],
+            "B": [ 199 ],
+            "Y": [ 188 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$383": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:370.18-370.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 200 ],
+            "B": [ 201 ],
+            "Y": [ 199 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$384": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:369.18-369.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32 ],
+            "B": [ 63 ],
+            "Y": [ 193 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$386": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:367.18-367.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 95 ],
+            "B": [ 202 ],
+            "Y": [ 63 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$387": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:366.18-366.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 29 ],
+            "B": [ 38 ],
+            "Y": [ 202 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$388": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:365.18-365.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 12 ],
+            "B": [ 182 ],
+            "Y": [ 194 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$389": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:364.18-364.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 100 ],
+            "B": [ 65 ],
+            "Y": [ 182 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$390": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:363.18-363.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 11 ],
+            "B": [ 66 ],
+            "Y": [ 184 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$392": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:361.18-361.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9 ],
+            "B": [ 38 ],
+            "Y": [ 65 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$393": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:360.18-360.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8 ],
+            "B": [ 203 ],
+            "Y": [ 197 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$394": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:359.18-359.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 101 ],
+            "B": [ 204 ],
+            "Y": [ 203 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$395": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:358.18-358.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7 ],
+            "B": [ 205 ],
+            "Y": [ 165 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$396": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:357.18-357.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 102 ],
+            "B": [ 77 ],
+            "Y": [ 205 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$397": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:356.18-356.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 38 ],
+            "Y": [ 204 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$398": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:355.18-355.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16 ],
+            "B": [ 75 ],
+            "Y": [ 201 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$399": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:354.18-354.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 206 ],
+            "B": [ 207 ],
+            "Y": [ 198 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$400": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:353.18-353.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24 ],
+            "B": [ 67 ],
+            "Y": [ 207 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$402": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:351.18-351.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 97 ],
+            "B": [ 208 ],
+            "Y": [ 67 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$403": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:350.18-350.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21 ],
+            "B": [ 38 ],
+            "Y": [ 208 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$404": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:349.18-349.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 28 ],
+            "B": [ 69 ],
+            "Y": [ 206 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$406": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:347.18-347.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 96 ],
+            "B": [ 209 ],
+            "Y": [ 69 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$407": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:346.18-346.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 25 ],
+            "B": [ 38 ],
+            "Y": [ 209 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$408": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:345.18-345.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 36 ],
+            "B": [ 71 ],
+            "Y": [ 192 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$410": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:343.18-343.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 94 ],
+            "B": [ 210 ],
+            "Y": [ 71 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$411": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:342.18-342.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 33 ],
+            "B": [ 38 ],
+            "Y": [ 210 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$412": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:341.18-341.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 73 ],
+            "Y": [ 200 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$414": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:339.18-339.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 103 ],
+            "B": [ 211 ],
+            "Y": [ 73 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$415": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:338.18-338.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 38 ],
+            "Y": [ 211 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$416": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:337.18-337.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 20 ],
+            "B": [ 174 ],
+            "Y": [ 196 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$417": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:336.18-336.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 98 ],
+            "B": [ 212 ],
+            "Y": [ 174 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$418": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:335.18-335.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 17 ],
+            "B": [ 38 ],
+            "Y": [ 212 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$420": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:333.18-333.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 99 ],
+            "B": [ 213 ],
+            "Y": [ 75 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$421": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:332.18-332.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13 ],
+            "B": [ 38 ],
+            "Y": [ 213 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$423": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:330.18-330.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 214 ],
+            "B": [ 215 ],
+            "Y": [ 77 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$424": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:329.18-329.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 216 ],
+            "B": [ 217 ],
+            "Y": [ 215 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$425": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:328.18-328.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 218 ],
+            "B": [ 219 ],
+            "Y": [ 217 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$426": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:327.18-327.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 220 ],
+            "B": [ 221 ],
+            "Y": [ 219 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$427": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:326.18-326.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 222 ],
+            "B": [ 223 ],
+            "Y": [ 216 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$428": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:325.18-325.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 224 ],
+            "B": [ 225 ],
+            "Y": [ 223 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$429": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:324.18-324.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 226 ],
+            "B": [ 227 ],
+            "Y": [ 218 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$430": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:323.18-323.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 228 ],
+            "B": [ 229 ],
+            "Y": [ 214 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$431": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:322.18-322.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21 ],
+            "B": [ 97 ],
+            "Y": [ 221 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$432": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:321.18-321.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 33 ],
+            "B": [ 94 ],
+            "Y": [ 225 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$433": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:320.18-320.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 29 ],
+            "B": [ 95 ],
+            "Y": [ 224 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$434": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:319.18-319.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13 ],
+            "B": [ 99 ],
+            "Y": [ 220 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$435": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:318.18-318.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9 ],
+            "B": [ 100 ],
+            "Y": [ 227 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$436": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:317.18-317.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 103 ],
+            "Y": [ 229 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$437": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:316.18-316.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 25 ],
+            "B": [ 96 ],
+            "Y": [ 222 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$438": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:315.18-315.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 101 ],
+            "Y": [ 228 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$439": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:314.18-314.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 17 ],
+            "B": [ 98 ],
+            "Y": [ 226 ]
+          }
+        }
+      },
+      "netnames": {
+        "$auto$simplemap.cc:117:simplemap_reduce$271": {
+          "hide_name": 1,
+          "bits": [ 45, 46 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$274": {
+          "hide_name": 1,
+          "bits": [ 47 ],
+          "attributes": {
+          }
+        },
+        "N1": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:478.9-478.11"
+          }
+        },
+        "N102": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:509.9-509.13"
+          }
+        },
+        "N105": {
+          "hide_name": 0,
+          "bits": [ 34 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:510.9-510.13"
+          }
+        },
+        "N108": {
+          "hide_name": 0,
+          "bits": [ 35 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:511.9-511.13"
+          }
+        },
+        "N11": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:481.9-481.12"
+          }
+        },
+        "N112": {
+          "hide_name": 0,
+          "bits": [ 36 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:512.9-512.13"
+          }
+        },
+        "N115": {
+          "hide_name": 0,
+          "bits": [ 37 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:513.9-513.13"
+          }
+        },
+        "N14": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:482.9-482.12"
+          }
+        },
+        "N17": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:483.9-483.12"
+          }
+        },
+        "N21": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:484.9-484.12"
+          }
+        },
+        "N223": {
+          "hide_name": 0,
+          "bits": [ 38 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:514.10-514.14"
+          }
+        },
+        "N24": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:485.9-485.12"
+          }
+        },
+        "N27": {
+          "hide_name": 0,
+          "bits": [ 10 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:486.9-486.12"
+          }
+        },
+        "N30": {
+          "hide_name": 0,
+          "bits": [ 11 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:487.9-487.12"
+          }
+        },
+        "N329": {
+          "hide_name": 0,
+          "bits": [ 39 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:515.10-515.14"
+          }
+        },
+        "N34": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:488.9-488.12"
+          }
+        },
+        "N37": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:489.9-489.12"
+          }
+        },
+        "N370": {
+          "hide_name": 0,
+          "bits": [ 40 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:516.10-516.14"
+          }
+        },
+        "N4": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:479.9-479.11"
+          }
+        },
+        "N40": {
+          "hide_name": 0,
+          "bits": [ 14 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:490.9-490.12"
+          }
+        },
+        "N421": {
+          "hide_name": 0,
+          "bits": [ 41 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:517.10-517.14"
+          }
+        },
+        "N43": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:491.9-491.12"
+          }
+        },
+        "N430": {
+          "hide_name": 0,
+          "bits": [ 42 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:518.10-518.14"
+          }
+        },
+        "N431": {
+          "hide_name": 0,
+          "bits": [ 43 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:519.10-519.14"
+          }
+        },
+        "N432": {
+          "hide_name": 0,
+          "bits": [ 44 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:520.10-520.14"
+          }
+        },
+        "N47": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:492.9-492.12"
+          }
+        },
+        "N50": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:493.9-493.12"
+          }
+        },
+        "N53": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:494.9-494.12"
+          }
+        },
+        "N56": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:495.9-495.12"
+          }
+        },
+        "N60": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:496.9-496.12"
+          }
+        },
+        "N63": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:497.9-497.12"
+          }
+        },
+        "N66": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:498.9-498.12"
+          }
+        },
+        "N69": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:499.9-499.12"
+          }
+        },
+        "N73": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:500.9-500.12"
+          }
+        },
+        "N76": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:501.9-501.12"
+          }
+        },
+        "N79": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:502.9-502.12"
+          }
+        },
+        "N8": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:480.9-480.11"
+          }
+        },
+        "N82": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:503.9-503.12"
+          }
+        },
+        "N86": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:504.9-504.12"
+          }
+        },
+        "N89": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:505.9-505.12"
+          }
+        },
+        "N92": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:506.9-506.12"
+          }
+        },
+        "N95": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:507.9-507.12"
+          }
+        },
+        "N99": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:508.9-508.12"
+          }
+        },
+        "__n_N223": {
+          "hide_name": 0,
+          "bits": [ 38 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:522.8-522.16"
+          }
+        },
+        "__n_N329": {
+          "hide_name": 0,
+          "bits": [ 39 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:523.8-523.16"
+          }
+        },
+        "__n_N370": {
+          "hide_name": 0,
+          "bits": [ 40 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:524.8-524.16"
+          }
+        },
+        "__n_N421": {
+          "hide_name": 0,
+          "bits": [ 41 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:525.8-525.16"
+          }
+        },
+        "__n_N430": {
+          "hide_name": 0,
+          "bits": [ 42 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:526.8-526.16"
+          }
+        },
+        "__n_N431": {
+          "hide_name": 0,
+          "bits": [ 43 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:527.8-527.16"
+          }
+        },
+        "__n_N432": {
+          "hide_name": 0,
+          "bits": [ 104 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:528.8-528.16"
+          }
+        },
+        "__n_core_inst.N1": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N1",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:202.9-202.11"
+          }
+        },
+        "__n_core_inst.N102": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N102",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:204.9-204.13"
+          }
+        },
+        "__n_core_inst.N105": {
+          "hide_name": 0,
+          "bits": [ 34 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N105",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:206.9-206.13"
+          }
+        },
+        "__n_core_inst.N108": {
+          "hide_name": 0,
+          "bits": [ 35 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N108",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:208.9-208.13"
+          }
+        },
+        "__n_core_inst.N11": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N11",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:210.9-210.12"
+          }
+        },
+        "__n_core_inst.N112": {
+          "hide_name": 0,
+          "bits": [ 36 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N112",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:212.9-212.13"
+          }
+        },
+        "__n_core_inst.N115": {
+          "hide_name": 0,
+          "bits": [ 37 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N115",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:214.9-214.13"
+          }
+        },
+        "__n_core_inst.N14": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N14",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:216.9-216.12"
+          }
+        },
+        "__n_core_inst.N17": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N17",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:218.9-218.12"
+          }
+        },
+        "__n_core_inst.N21": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N21",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:220.9-220.12"
+          }
+        },
+        "__n_core_inst.N223": {
+          "hide_name": 0,
+          "bits": [ 38 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N223",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:222.10-222.14"
+          }
+        },
+        "__n_core_inst.N24": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N24",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:224.9-224.12"
+          }
+        },
+        "__n_core_inst.N27": {
+          "hide_name": 0,
+          "bits": [ 10 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N27",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:226.9-226.12"
+          }
+        },
+        "__n_core_inst.N30": {
+          "hide_name": 0,
+          "bits": [ 11 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N30",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:228.9-228.12"
+          }
+        },
+        "__n_core_inst.N329": {
+          "hide_name": 0,
+          "bits": [ 39 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N329",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:230.10-230.14"
+          }
+        },
+        "__n_core_inst.N34": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N34",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:232.9-232.12"
+          }
+        },
+        "__n_core_inst.N37": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N37",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:234.9-234.12"
+          }
+        },
+        "__n_core_inst.N370": {
+          "hide_name": 0,
+          "bits": [ 40 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N370",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:236.10-236.14"
+          }
+        },
+        "__n_core_inst.N4": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N4",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:238.9-238.11"
+          }
+        },
+        "__n_core_inst.N40": {
+          "hide_name": 0,
+          "bits": [ 14 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N40",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:240.9-240.12"
+          }
+        },
+        "__n_core_inst.N421": {
+          "hide_name": 0,
+          "bits": [ 41 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N421",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:242.10-242.14"
+          }
+        },
+        "__n_core_inst.N43": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N43",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:244.9-244.12"
+          }
+        },
+        "__n_core_inst.N430": {
+          "hide_name": 0,
+          "bits": [ 42 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N430",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:246.10-246.14"
+          }
+        },
+        "__n_core_inst.N431": {
+          "hide_name": 0,
+          "bits": [ 43 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N431",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:248.10-248.14"
+          }
+        },
+        "__n_core_inst.N432": {
+          "hide_name": 0,
+          "bits": [ 104 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N432",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:250.10-250.14"
+          }
+        },
+        "__n_core_inst.N47": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N47",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:252.9-252.12"
+          }
+        },
+        "__n_core_inst.N50": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N50",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:254.9-254.12"
+          }
+        },
+        "__n_core_inst.N53": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N53",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:256.9-256.12"
+          }
+        },
+        "__n_core_inst.N56": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N56",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:258.9-258.12"
+          }
+        },
+        "__n_core_inst.N60": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N60",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:260.9-260.12"
+          }
+        },
+        "__n_core_inst.N63": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N63",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:262.9-262.12"
+          }
+        },
+        "__n_core_inst.N66": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N66",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:264.9-264.12"
+          }
+        },
+        "__n_core_inst.N69": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N69",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:266.9-266.12"
+          }
+        },
+        "__n_core_inst.N73": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N73",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:268.9-268.12"
+          }
+        },
+        "__n_core_inst.N76": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N76",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:270.9-270.12"
+          }
+        },
+        "__n_core_inst.N79": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N79",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:272.9-272.12"
+          }
+        },
+        "__n_core_inst.N8": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N8",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:274.9-274.11"
+          }
+        },
+        "__n_core_inst.N82": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N82",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:276.9-276.12"
+          }
+        },
+        "__n_core_inst.N86": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N86",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:278.9-278.12"
+          }
+        },
+        "__n_core_inst.N89": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N89",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:280.9-280.12"
+          }
+        },
+        "__n_core_inst.N92": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N92",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:282.9-282.12"
+          }
+        },
+        "__n_core_inst.N95": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N95",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:284.9-284.12"
+          }
+        },
+        "__n_core_inst.N99": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "hdlname": "__n_core_inst N99",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:286.9-286.12"
+          }
+        },
+        "__n_core_inst._000_": {
+          "hide_name": 0,
+          "bits": [ 72 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _000_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:22.8-22.13"
+          }
+        },
+        "__n_core_inst._001_": {
+          "hide_name": 0,
+          "bits": [ 192 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _001_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:23.8-23.13"
+          }
+        },
+        "__n_core_inst._002_": {
+          "hide_name": 0,
+          "bits": [ 209 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _002_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:24.8-24.13"
+          }
+        },
+        "__n_core_inst._003_": {
+          "hide_name": 0,
+          "bits": [ 69 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _003_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:25.8-25.13"
+          }
+        },
+        "__n_core_inst._004_": {
+          "hide_name": 0,
+          "bits": [ 70 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _004_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:26.8-26.13"
+          }
+        },
+        "__n_core_inst._005_": {
+          "hide_name": 0,
+          "bits": [ 206 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _005_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:27.8-27.13"
+          }
+        },
+        "__n_core_inst._006_": {
+          "hide_name": 0,
+          "bits": [ 208 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _006_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:28.8-28.13"
+          }
+        },
+        "__n_core_inst._007_": {
+          "hide_name": 0,
+          "bits": [ 67 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _007_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:29.8-29.13"
+          }
+        },
+        "__n_core_inst._008_": {
+          "hide_name": 0,
+          "bits": [ 68 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _008_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:30.8-30.13"
+          }
+        },
+        "__n_core_inst._009_": {
+          "hide_name": 0,
+          "bits": [ 207 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _009_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:31.8-31.13"
+          }
+        },
+        "__n_core_inst._010_": {
+          "hide_name": 0,
+          "bits": [ 198 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _010_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:32.8-32.13"
+          }
+        },
+        "__n_core_inst._011_": {
+          "hide_name": 0,
+          "bits": [ 201 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _011_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:33.8-33.13"
+          }
+        },
+        "__n_core_inst._012_": {
+          "hide_name": 0,
+          "bits": [ 204 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _012_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:34.8-34.13"
+          }
+        },
+        "__n_core_inst._013_": {
+          "hide_name": 0,
+          "bits": [ 205 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _013_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:35.8-35.13"
+          }
+        },
+        "__n_core_inst._014_": {
+          "hide_name": 0,
+          "bits": [ 165 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _014_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:36.8-36.13"
+          }
+        },
+        "__n_core_inst._015_": {
+          "hide_name": 0,
+          "bits": [ 203 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _015_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:37.8-37.13"
+          }
+        },
+        "__n_core_inst._016_": {
+          "hide_name": 0,
+          "bits": [ 197 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _016_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:38.8-38.13"
+          }
+        },
+        "__n_core_inst._017_": {
+          "hide_name": 0,
+          "bits": [ 65 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _017_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:39.8-39.13"
+          }
+        },
+        "__n_core_inst._018_": {
+          "hide_name": 0,
+          "bits": [ 66 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _018_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:40.8-40.13"
+          }
+        },
+        "__n_core_inst._019_": {
+          "hide_name": 0,
+          "bits": [ 184 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _019_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:41.8-41.13"
+          }
+        },
+        "__n_core_inst._020_": {
+          "hide_name": 0,
+          "bits": [ 182 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _020_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:42.8-42.13"
+          }
+        },
+        "__n_core_inst._021_": {
+          "hide_name": 0,
+          "bits": [ 194 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _021_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:43.8-43.13"
+          }
+        },
+        "__n_core_inst._022_": {
+          "hide_name": 0,
+          "bits": [ 202 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _022_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:44.8-44.13"
+          }
+        },
+        "__n_core_inst._023_": {
+          "hide_name": 0,
+          "bits": [ 63 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _023_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:45.8-45.13"
+          }
+        },
+        "__n_core_inst._024_": {
+          "hide_name": 0,
+          "bits": [ 64 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _024_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:46.8-46.13"
+          }
+        },
+        "__n_core_inst._025_": {
+          "hide_name": 0,
+          "bits": [ 193 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _025_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:47.8-47.13"
+          }
+        },
+        "__n_core_inst._026_": {
+          "hide_name": 0,
+          "bits": [ 199 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _026_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:48.8-48.13"
+          }
+        },
+        "__n_core_inst._027_": {
+          "hide_name": 0,
+          "bits": [ 188 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _027_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:49.8-49.13"
+          }
+        },
+        "__n_core_inst._028_": {
+          "hide_name": 0,
+          "bits": [ 195 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _028_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:50.8-50.13"
+          }
+        },
+        "__n_core_inst._029_": {
+          "hide_name": 0,
+          "bits": [ 190 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _029_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:51.8-51.13"
+          }
+        },
+        "__n_core_inst._030_": {
+          "hide_name": 0,
+          "bits": [ 191 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _030_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:52.8-52.13"
+          }
+        },
+        "__n_core_inst._031_": {
+          "hide_name": 0,
+          "bits": [ 189 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _031_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:53.8-53.13"
+          }
+        },
+        "__n_core_inst._032_": {
+          "hide_name": 0,
+          "bits": [ 62 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _032_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:54.8-54.13"
+          }
+        },
+        "__n_core_inst._033_": {
+          "hide_name": 0,
+          "bits": [ 186 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _033_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:55.8-55.13"
+          }
+        },
+        "__n_core_inst._034_": {
+          "hide_name": 0,
+          "bits": [ 187 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _034_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:56.8-56.13"
+          }
+        },
+        "__n_core_inst._035_": {
+          "hide_name": 0,
+          "bits": [ 149 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _035_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:57.8-57.13"
+          }
+        },
+        "__n_core_inst._036_": {
+          "hide_name": 0,
+          "bits": [ 147 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _036_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:58.8-58.13"
+          }
+        },
+        "__n_core_inst._037_": {
+          "hide_name": 0,
+          "bits": [ 183 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _037_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:59.8-59.13"
+          }
+        },
+        "__n_core_inst._038_": {
+          "hide_name": 0,
+          "bits": [ 185 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _038_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:60.8-60.13"
+          }
+        },
+        "__n_core_inst._039_": {
+          "hide_name": 0,
+          "bits": [ 139 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _039_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:61.8-61.13"
+          }
+        },
+        "__n_core_inst._040_": {
+          "hide_name": 0,
+          "bits": [ 138 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _040_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:62.8-62.13"
+          }
+        },
+        "__n_core_inst._041_": {
+          "hide_name": 0,
+          "bits": [ 163 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _041_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:63.8-63.13"
+          }
+        },
+        "__n_core_inst._042_": {
+          "hide_name": 0,
+          "bits": [ 180 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _042_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:64.8-64.13"
+          }
+        },
+        "__n_core_inst._043_": {
+          "hide_name": 0,
+          "bits": [ 181 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _043_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:65.8-65.13"
+          }
+        },
+        "__n_core_inst._044_": {
+          "hide_name": 0,
+          "bits": [ 115 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _044_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:66.8-66.13"
+          }
+        },
+        "__n_core_inst._045_": {
+          "hide_name": 0,
+          "bits": [ 179 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _045_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:67.8-67.13"
+          }
+        },
+        "__n_core_inst._046_": {
+          "hide_name": 0,
+          "bits": [ 164 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _046_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:68.8-68.13"
+          }
+        },
+        "__n_core_inst._047_": {
+          "hide_name": 0,
+          "bits": [ 177 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _047_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:69.8-69.13"
+          }
+        },
+        "__n_core_inst._048_": {
+          "hide_name": 0,
+          "bits": [ 178 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _048_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:70.8-70.13"
+          }
+        },
+        "__n_core_inst._049_": {
+          "hide_name": 0,
+          "bits": [ 129 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _049_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:71.8-71.13"
+          }
+        },
+        "__n_core_inst._050_": {
+          "hide_name": 0,
+          "bits": [ 176 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _050_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:72.8-72.13"
+          }
+        },
+        "__n_core_inst._051_": {
+          "hide_name": 0,
+          "bits": [ 158 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _051_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:73.8-73.13"
+          }
+        },
+        "__n_core_inst._052_": {
+          "hide_name": 0,
+          "bits": [ 175 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _052_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:74.8-74.13"
+          }
+        },
+        "__n_core_inst._053_": {
+          "hide_name": 0,
+          "bits": [ 60 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _053_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:75.8-75.13"
+          }
+        },
+        "__n_core_inst._054_": {
+          "hide_name": 0,
+          "bits": [ 61 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _054_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:76.8-76.13"
+          }
+        },
+        "__n_core_inst._055_": {
+          "hide_name": 0,
+          "bits": [ 143 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _055_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:77.8-77.13"
+          }
+        },
+        "__n_core_inst._056_": {
+          "hide_name": 0,
+          "bits": [ 145 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _056_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:78.8-78.13"
+          }
+        },
+        "__n_core_inst._057_": {
+          "hide_name": 0,
+          "bits": [ 172 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _057_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:79.8-79.13"
+          }
+        },
+        "__n_core_inst._058_": {
+          "hide_name": 0,
+          "bits": [ 173 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _058_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:80.8-80.13"
+          }
+        },
+        "__n_core_inst._059_": {
+          "hide_name": 0,
+          "bits": [ 108 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _059_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:81.8-81.13"
+          }
+        },
+        "__n_core_inst._060_": {
+          "hide_name": 0,
+          "bits": [ 171 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _060_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:82.8-82.13"
+          }
+        },
+        "__n_core_inst._061_": {
+          "hide_name": 0,
+          "bits": [ 107 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _061_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:83.8-83.13"
+          }
+        },
+        "__n_core_inst._062_": {
+          "hide_name": 0,
+          "bits": [ 170 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _062_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:84.8-84.13"
+          }
+        },
+        "__n_core_inst._063_": {
+          "hide_name": 0,
+          "bits": [ 58 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _063_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:85.8-85.13"
+          }
+        },
+        "__n_core_inst._064_": {
+          "hide_name": 0,
+          "bits": [ 59 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _064_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:86.8-86.13"
+          }
+        },
+        "__n_core_inst._065_": {
+          "hide_name": 0,
+          "bits": [ 161 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _065_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:87.8-87.13"
+          }
+        },
+        "__n_core_inst._066_": {
+          "hide_name": 0,
+          "bits": [ 168 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _066_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:88.8-88.13"
+          }
+        },
+        "__n_core_inst._067_": {
+          "hide_name": 0,
+          "bits": [ 169 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _067_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:89.8-89.13"
+          }
+        },
+        "__n_core_inst._068_": {
+          "hide_name": 0,
+          "bits": [ 123 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _068_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:90.8-90.13"
+          }
+        },
+        "__n_core_inst._069_": {
+          "hide_name": 0,
+          "bits": [ 167 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _069_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:91.8-91.13"
+          }
+        },
+        "__n_core_inst._070_": {
+          "hide_name": 0,
+          "bits": [ 157 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _070_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:92.8-92.13"
+          }
+        },
+        "__n_core_inst._071_": {
+          "hide_name": 0,
+          "bits": [ 159 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _071_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:93.8-93.13"
+          }
+        },
+        "__n_core_inst._072_": {
+          "hide_name": 0,
+          "bits": [ 166 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _072_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:94.8-94.13"
+          }
+        },
+        "__n_core_inst._073_": {
+          "hide_name": 0,
+          "bits": [ 56 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _073_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:95.8-95.13"
+          }
+        },
+        "__n_core_inst._074_": {
+          "hide_name": 0,
+          "bits": [ 57 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _074_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:96.8-96.13"
+          }
+        },
+        "__n_core_inst._075_": {
+          "hide_name": 0,
+          "bits": [ 160 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _075_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:97.8-97.13"
+          }
+        },
+        "__n_core_inst._076_": {
+          "hide_name": 0,
+          "bits": [ 162 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _076_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:98.8-98.13"
+          }
+        },
+        "__n_core_inst._077_": {
+          "hide_name": 0,
+          "bits": [ 153 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _077_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:99.8-99.13"
+          }
+        },
+        "__n_core_inst._078_": {
+          "hide_name": 0,
+          "bits": [ 151 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _078_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:100.8-100.13"
+          }
+        },
+        "__n_core_inst._079_": {
+          "hide_name": 0,
+          "bits": [ 155 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _079_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:101.8-101.13"
+          }
+        },
+        "__n_core_inst._080_": {
+          "hide_name": 0,
+          "bits": [ 156 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _080_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:102.8-102.13"
+          }
+        },
+        "__n_core_inst._081_": {
+          "hide_name": 0,
+          "bits": [ 154 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _081_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:103.8-103.13"
+          }
+        },
+        "__n_core_inst._082_": {
+          "hide_name": 0,
+          "bits": [ 152 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _082_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:104.8-104.13"
+          }
+        },
+        "__n_core_inst._083_": {
+          "hide_name": 0,
+          "bits": [ 55 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _083_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:105.8-105.13"
+          }
+        },
+        "__n_core_inst._084_": {
+          "hide_name": 0,
+          "bits": [ 148 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _084_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:106.8-106.13"
+          }
+        },
+        "__n_core_inst._085_": {
+          "hide_name": 0,
+          "bits": [ 150 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _085_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:107.8-107.13"
+          }
+        },
+        "__n_core_inst._086_": {
+          "hide_name": 0,
+          "bits": [ 121 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _086_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:108.8-108.13"
+          }
+        },
+        "__n_core_inst._087_": {
+          "hide_name": 0,
+          "bits": [ 141 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _087_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:109.8-109.13"
+          }
+        },
+        "__n_core_inst._088_": {
+          "hide_name": 0,
+          "bits": [ 144 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _088_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:110.8-110.13"
+          }
+        },
+        "__n_core_inst._089_": {
+          "hide_name": 0,
+          "bits": [ 146 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _089_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:111.8-111.13"
+          }
+        },
+        "__n_core_inst._090_": {
+          "hide_name": 0,
+          "bits": [ 142 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _090_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:112.8-112.13"
+          }
+        },
+        "__n_core_inst._091_": {
+          "hide_name": 0,
+          "bits": [ 140 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _091_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:113.8-113.13"
+          }
+        },
+        "__n_core_inst._092_": {
+          "hide_name": 0,
+          "bits": [ 128 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _092_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:114.8-114.13"
+          }
+        },
+        "__n_core_inst._093_": {
+          "hide_name": 0,
+          "bits": [ 137 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _093_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:115.8-115.13"
+          }
+        },
+        "__n_core_inst._094_": {
+          "hide_name": 0,
+          "bits": [ 53 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _094_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:116.8-116.13"
+          }
+        },
+        "__n_core_inst._095_": {
+          "hide_name": 0,
+          "bits": [ 54 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _095_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:117.8-117.13"
+          }
+        },
+        "__n_core_inst._096_": {
+          "hide_name": 0,
+          "bits": [ 126 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _096_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:118.8-118.13"
+          }
+        },
+        "__n_core_inst._097_": {
+          "hide_name": 0,
+          "bits": [ 119 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _097_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:119.8-119.13"
+          }
+        },
+        "__n_core_inst._098_": {
+          "hide_name": 0,
+          "bits": [ 133 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _098_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:120.8-120.13"
+          }
+        },
+        "__n_core_inst._099_": {
+          "hide_name": 0,
+          "bits": [ 135 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _099_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:121.8-121.13"
+          }
+        },
+        "__n_core_inst._100_": {
+          "hide_name": 0,
+          "bits": [ 136 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _100_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:122.8-122.13"
+          }
+        },
+        "__n_core_inst._101_": {
+          "hide_name": 0,
+          "bits": [ 131 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _101_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:123.8-123.13"
+          }
+        },
+        "__n_core_inst._102_": {
+          "hide_name": 0,
+          "bits": [ 134 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _102_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:124.8-124.13"
+          }
+        },
+        "__n_core_inst._103_": {
+          "hide_name": 0,
+          "bits": [ 112 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _103_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:125.8-125.13"
+          }
+        },
+        "__n_core_inst._104_": {
+          "hide_name": 0,
+          "bits": [ 132 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _104_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:126.8-126.13"
+          }
+        },
+        "__n_core_inst._105_": {
+          "hide_name": 0,
+          "bits": [ 117 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _105_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:127.8-127.13"
+          }
+        },
+        "__n_core_inst._106_": {
+          "hide_name": 0,
+          "bits": [ 130 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _106_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:128.8-128.13"
+          }
+        },
+        "__n_core_inst._107_": {
+          "hide_name": 0,
+          "bits": [ 51 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _107_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:129.8-129.13"
+          }
+        },
+        "__n_core_inst._108_": {
+          "hide_name": 0,
+          "bits": [ 52 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _108_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:130.8-130.13"
+          }
+        },
+        "__n_core_inst._109_": {
+          "hide_name": 0,
+          "bits": [ 127 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _109_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:131.8-131.13"
+          }
+        },
+        "__n_core_inst._110_": {
+          "hide_name": 0,
+          "bits": [ 125 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _110_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:132.8-132.13"
+          }
+        },
+        "__n_core_inst._111_": {
+          "hide_name": 0,
+          "bits": [ 124 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _111_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:133.8-133.13"
+          }
+        },
+        "__n_core_inst._112_": {
+          "hide_name": 0,
+          "bits": [ 113 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _112_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:134.8-134.13"
+          }
+        },
+        "__n_core_inst._113_": {
+          "hide_name": 0,
+          "bits": [ 122 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _113_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:135.8-135.13"
+          }
+        },
+        "__n_core_inst._114_": {
+          "hide_name": 0,
+          "bits": [ 120 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _114_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:136.8-136.13"
+          }
+        },
+        "__n_core_inst._115_": {
+          "hide_name": 0,
+          "bits": [ 118 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _115_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:137.8-137.13"
+          }
+        },
+        "__n_core_inst._116_": {
+          "hide_name": 0,
+          "bits": [ 116 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _116_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:138.8-138.13"
+          }
+        },
+        "__n_core_inst._117_": {
+          "hide_name": 0,
+          "bits": [ 114 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _117_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:139.8-139.13"
+          }
+        },
+        "__n_core_inst._118_": {
+          "hide_name": 0,
+          "bits": [ 110 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _118_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:140.8-140.13"
+          }
+        },
+        "__n_core_inst._119_": {
+          "hide_name": 0,
+          "bits": [ 111 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _119_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:141.8-141.13"
+          }
+        },
+        "__n_core_inst._120_": {
+          "hide_name": 0,
+          "bits": [ 109 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _120_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:142.8-142.13"
+          }
+        },
+        "__n_core_inst._121_": {
+          "hide_name": 0,
+          "bits": [ 105 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _121_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:143.8-143.13"
+          }
+        },
+        "__n_core_inst._122_": {
+          "hide_name": 0,
+          "bits": [ 49 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _122_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:144.8-144.13"
+          }
+        },
+        "__n_core_inst._123_": {
+          "hide_name": 0,
+          "bits": [ 50 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _123_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:145.8-145.13"
+          }
+        },
+        "__n_core_inst._124_": {
+          "hide_name": 0,
+          "bits": [ 106 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _124_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:146.8-146.13"
+          }
+        },
+        "__n_core_inst._125_": {
+          "hide_name": 0,
+          "bits": [ 103 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _125_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:147.8-147.13"
+          }
+        },
+        "__n_core_inst._126_": {
+          "hide_name": 0,
+          "bits": [ 102 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _126_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:148.8-148.13"
+          }
+        },
+        "__n_core_inst._127_": {
+          "hide_name": 0,
+          "bits": [ 101 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _127_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:149.8-149.13"
+          }
+        },
+        "__n_core_inst._128_": {
+          "hide_name": 0,
+          "bits": [ 100 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _128_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:150.8-150.13"
+          }
+        },
+        "__n_core_inst._129_": {
+          "hide_name": 0,
+          "bits": [ 99 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _129_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:151.8-151.13"
+          }
+        },
+        "__n_core_inst._130_": {
+          "hide_name": 0,
+          "bits": [ 98 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _130_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:152.8-152.13"
+          }
+        },
+        "__n_core_inst._131_": {
+          "hide_name": 0,
+          "bits": [ 97 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _131_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:153.8-153.13"
+          }
+        },
+        "__n_core_inst._132_": {
+          "hide_name": 0,
+          "bits": [ 96 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _132_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:154.8-154.13"
+          }
+        },
+        "__n_core_inst._133_": {
+          "hide_name": 0,
+          "bits": [ 95 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _133_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:155.8-155.13"
+          }
+        },
+        "__n_core_inst._134_": {
+          "hide_name": 0,
+          "bits": [ 94 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _134_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:156.8-156.13"
+          }
+        },
+        "__n_core_inst._135_": {
+          "hide_name": 0,
+          "bits": [ 93 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _135_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:157.8-157.13"
+          }
+        },
+        "__n_core_inst._136_": {
+          "hide_name": 0,
+          "bits": [ 92 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _136_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:158.8-158.13"
+          }
+        },
+        "__n_core_inst._137_": {
+          "hide_name": 0,
+          "bits": [ 91 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _137_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:159.8-159.13"
+          }
+        },
+        "__n_core_inst._138_": {
+          "hide_name": 0,
+          "bits": [ 90 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _138_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:160.8-160.13"
+          }
+        },
+        "__n_core_inst._139_": {
+          "hide_name": 0,
+          "bits": [ 89 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _139_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:161.8-161.13"
+          }
+        },
+        "__n_core_inst._140_": {
+          "hide_name": 0,
+          "bits": [ 88 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _140_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:162.8-162.13"
+          }
+        },
+        "__n_core_inst._141_": {
+          "hide_name": 0,
+          "bits": [ 87 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _141_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:163.8-163.13"
+          }
+        },
+        "__n_core_inst._142_": {
+          "hide_name": 0,
+          "bits": [ 86 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _142_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:164.8-164.13"
+          }
+        },
+        "__n_core_inst._143_": {
+          "hide_name": 0,
+          "bits": [ 85 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _143_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:165.8-165.13"
+          }
+        },
+        "__n_core_inst._144_": {
+          "hide_name": 0,
+          "bits": [ 84 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _144_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:166.8-166.13"
+          }
+        },
+        "__n_core_inst._145_": {
+          "hide_name": 0,
+          "bits": [ 83 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _145_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:167.8-167.13"
+          }
+        },
+        "__n_core_inst._146_": {
+          "hide_name": 0,
+          "bits": [ 82 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _146_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:168.8-168.13"
+          }
+        },
+        "__n_core_inst._147_": {
+          "hide_name": 0,
+          "bits": [ 81 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _147_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:169.8-169.13"
+          }
+        },
+        "__n_core_inst._148_": {
+          "hide_name": 0,
+          "bits": [ 80 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _148_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:170.8-170.13"
+          }
+        },
+        "__n_core_inst._149_": {
+          "hide_name": 0,
+          "bits": [ 79 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _149_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:171.8-171.13"
+          }
+        },
+        "__n_core_inst._150_": {
+          "hide_name": 0,
+          "bits": [ 78 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _150_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:172.8-172.13"
+          }
+        },
+        "__n_core_inst._151_": {
+          "hide_name": 0,
+          "bits": [ 226 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _151_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:173.8-173.13"
+          }
+        },
+        "__n_core_inst._152_": {
+          "hide_name": 0,
+          "bits": [ 228 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _152_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:174.8-174.13"
+          }
+        },
+        "__n_core_inst._153_": {
+          "hide_name": 0,
+          "bits": [ 222 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _153_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:175.8-175.13"
+          }
+        },
+        "__n_core_inst._154_": {
+          "hide_name": 0,
+          "bits": [ 229 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _154_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:176.8-176.13"
+          }
+        },
+        "__n_core_inst._155_": {
+          "hide_name": 0,
+          "bits": [ 227 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _155_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:177.8-177.13"
+          }
+        },
+        "__n_core_inst._156_": {
+          "hide_name": 0,
+          "bits": [ 220 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _156_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:178.8-178.13"
+          }
+        },
+        "__n_core_inst._157_": {
+          "hide_name": 0,
+          "bits": [ 224 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _157_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:179.8-179.13"
+          }
+        },
+        "__n_core_inst._158_": {
+          "hide_name": 0,
+          "bits": [ 225 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _158_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:180.8-180.13"
+          }
+        },
+        "__n_core_inst._159_": {
+          "hide_name": 0,
+          "bits": [ 221 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _159_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:181.8-181.13"
+          }
+        },
+        "__n_core_inst._160_": {
+          "hide_name": 0,
+          "bits": [ 214 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _160_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:182.8-182.13"
+          }
+        },
+        "__n_core_inst._161_": {
+          "hide_name": 0,
+          "bits": [ 218 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _161_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:183.8-183.13"
+          }
+        },
+        "__n_core_inst._162_": {
+          "hide_name": 0,
+          "bits": [ 223 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _162_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:184.8-184.13"
+          }
+        },
+        "__n_core_inst._163_": {
+          "hide_name": 0,
+          "bits": [ 216 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _163_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:185.8-185.13"
+          }
+        },
+        "__n_core_inst._164_": {
+          "hide_name": 0,
+          "bits": [ 219 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _164_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:186.8-186.13"
+          }
+        },
+        "__n_core_inst._165_": {
+          "hide_name": 0,
+          "bits": [ 217 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _165_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:187.8-187.13"
+          }
+        },
+        "__n_core_inst._166_": {
+          "hide_name": 0,
+          "bits": [ 215 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _166_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:188.8-188.13"
+          }
+        },
+        "__n_core_inst._167_": {
+          "hide_name": 0,
+          "bits": [ 77 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _167_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:189.8-189.13"
+          }
+        },
+        "__n_core_inst._168_": {
+          "hide_name": 0,
+          "bits": [ 213 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _168_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:190.8-190.13"
+          }
+        },
+        "__n_core_inst._169_": {
+          "hide_name": 0,
+          "bits": [ 75 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _169_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:191.8-191.13"
+          }
+        },
+        "__n_core_inst._170_": {
+          "hide_name": 0,
+          "bits": [ 76 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _170_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:192.8-192.13"
+          }
+        },
+        "__n_core_inst._171_": {
+          "hide_name": 0,
+          "bits": [ 212 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _171_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:193.8-193.13"
+          }
+        },
+        "__n_core_inst._172_": {
+          "hide_name": 0,
+          "bits": [ 174 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _172_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:194.8-194.13"
+          }
+        },
+        "__n_core_inst._173_": {
+          "hide_name": 0,
+          "bits": [ 196 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _173_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:195.8-195.13"
+          }
+        },
+        "__n_core_inst._174_": {
+          "hide_name": 0,
+          "bits": [ 211 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _174_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:196.8-196.13"
+          }
+        },
+        "__n_core_inst._175_": {
+          "hide_name": 0,
+          "bits": [ 73 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _175_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:197.8-197.13"
+          }
+        },
+        "__n_core_inst._176_": {
+          "hide_name": 0,
+          "bits": [ 74 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _176_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:198.8-198.13"
+          }
+        },
+        "__n_core_inst._177_": {
+          "hide_name": 0,
+          "bits": [ 200 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _177_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:199.8-199.13"
+          }
+        },
+        "__n_core_inst._178_": {
+          "hide_name": 0,
+          "bits": [ 210 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _178_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:200.8-200.13"
+          }
+        },
+        "__n_core_inst._179_": {
+          "hide_name": 0,
+          "bits": [ 71 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _179_",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:201.8-201.13"
+          }
+        },
+        "__n_payload_inst.aux_in": {
+          "hide_name": 0,
+          "bits": [ 37 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst aux_in",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:9.9-9.15"
+          }
+        },
+        "__n_payload_inst.payload_in": {
+          "hide_name": 0,
+          "bits": [ 104 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst payload_in",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:8.9-8.19"
+          }
+        },
+        "__n_payload_inst.payload_out": {
+          "hide_name": 0,
+          "bits": [ 44 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst payload_out",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:10.10-10.21"
+          }
+        },
+        "__n_payload_inst.trig": {
+          "hide_name": 0,
+          "bits": [ 17, 25, 22, 30, 39 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst trig",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:7.17-7.21"
+          }
+        },
+        "__n_payload_inst.trigger": {
+          "hide_name": 0,
+          "bits": [ 48 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst trigger",
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:11.10-11.17"
+          }
+        },
+        "__n_payload_out": {
+          "hide_name": 0,
+          "bits": [ 44 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:529.8-529.23"
+          }
+        },
+        "__n_trigger": {
+          "hide_name": 0,
+          "bits": [ 48 ],
+          "attributes": {
+            "src": "/tmp/tmp4tc3odi0/combined_injected.v:530.8-530.19"
+          }
+        }
+      }
+    }
+  }
+}

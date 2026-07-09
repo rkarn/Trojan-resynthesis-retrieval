@@ -1,0 +1,31 @@
+{
+  "abc_gate_set": "AND,OR,XOR",
+  "allowed_cell_types": [
+    "$_AND_",
+    "$_BUF_",
+    "$_NAND_",
+    "$_NOR_",
+    "$_NOT_",
+    "$_OR_",
+    "$_XNOR_",
+    "$_XOR_"
+  ],
+  "clean_output_root": true,
+  "include_benchmarks": null,
+  "input_dir": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/verilog_benchmark_circuits",
+  "keep_yosys_logs": true,
+  "max_input_file_size_mb": null,
+  "output_root": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists",
+  "project_root": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis",
+  "recursive_search": false,
+  "split_internal_nets": true,
+  "split_ports": false,
+  "stop_on_first_failure": false,
+  "strict_cell_types": false,
+  "timestamp": "2026-06-08T15:00:18",
+  "verify_output_exists": true,
+  "write_verilog_flags": "-noattr",
+  "yosys_bin": "/home/rrk307/yosys/yosys",
+  "yosys_timeout_sec": 900,
+  "yosys_version": "Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)"
+}

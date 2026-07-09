@@ -1,0 +1,4533 @@
+{
+  "creator": "Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)",
+  "modules": {
+    "ctrl": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:3.1-411.10"
+      },
+      "ports": {
+        "opcode[0]": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "opcode[1]": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "opcode[2]": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "opcode[3]": {
+          "direction": "input",
+          "bits": [ 5 ]
+        },
+        "opcode[4]": {
+          "direction": "input",
+          "bits": [ 6 ]
+        },
+        "op_ext[0]": {
+          "direction": "input",
+          "bits": [ 7 ]
+        },
+        "op_ext[1]": {
+          "direction": "input",
+          "bits": [ 8 ]
+        },
+        "sel_reg_dst[0]": {
+          "direction": "output",
+          "bits": [ 9 ]
+        },
+        "sel_reg_dst[1]": {
+          "direction": "output",
+          "bits": [ 10 ]
+        },
+        "sel_alu_opB[0]": {
+          "direction": "output",
+          "bits": [ 11 ]
+        },
+        "sel_alu_opB[1]": {
+          "direction": "output",
+          "bits": [ 12 ]
+        },
+        "alu_op[0]": {
+          "direction": "output",
+          "bits": [ 13 ]
+        },
+        "alu_op[1]": {
+          "direction": "output",
+          "bits": [ 14 ]
+        },
+        "alu_op[2]": {
+          "direction": "output",
+          "bits": [ 15 ]
+        },
+        "alu_op_ext[0]": {
+          "direction": "output",
+          "bits": [ 16 ]
+        },
+        "alu_op_ext[1]": {
+          "direction": "output",
+          "bits": [ 17 ]
+        },
+        "alu_op_ext[2]": {
+          "direction": "output",
+          "bits": [ 18 ]
+        },
+        "alu_op_ext[3]": {
+          "direction": "output",
+          "bits": [ 19 ]
+        },
+        "halt": {
+          "direction": "output",
+          "bits": [ 20 ]
+        },
+        "reg_write": {
+          "direction": "output",
+          "bits": [ 21 ]
+        },
+        "sel_pc_opA": {
+          "direction": "output",
+          "bits": [ 22 ]
+        },
+        "sel_pc_opB": {
+          "direction": "output",
+          "bits": [ 23 ]
+        },
+        "beqz": {
+          "direction": "output",
+          "bits": [ 24 ]
+        },
+        "bnez": {
+          "direction": "output",
+          "bits": [ 25 ]
+        },
+        "bgez": {
+          "direction": "output",
+          "bits": [ 26 ]
+        },
+        "bltz": {
+          "direction": "output",
+          "bits": [ 27 ]
+        },
+        "jump": {
+          "direction": "output",
+          "bits": [ 28 ]
+        },
+        "Cin": {
+          "direction": "output",
+          "bits": [ 29 ]
+        },
+        "invA": {
+          "direction": "output",
+          "bits": [ 30 ]
+        },
+        "invB": {
+          "direction": "output",
+          "bits": [ 31 ]
+        },
+        "sign": {
+          "direction": "output",
+          "bits": [ "1" ]
+        },
+        "mem_write": {
+          "direction": "output",
+          "bits": [ 32 ]
+        },
+        "sel_wb": {
+          "direction": "output",
+          "bits": [ 33 ]
+        }
+      },
+      "cells": {
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:226$1": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:226.21-226.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 29 ],
+            "B": [ 15 ],
+            "Y": [ 34 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:227$2": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:227.21-227.43"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 17 ],
+            "B": [ 30 ],
+            "Y": [ 35 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:228$3": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:228.21-228.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8 ],
+            "B": [ 2 ],
+            "Y": [ 36 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:229$4": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:229.21-229.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 6 ],
+            "Y": [ 37 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:230$5": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:230.21-230.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 34 ],
+            "B": [ 35 ],
+            "Y": [ 38 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:231$6": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:231.21-231.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 36 ],
+            "B": [ 37 ],
+            "Y": [ 39 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:232$7": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:232.18-232.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 38 ],
+            "B": [ 39 ],
+            "Y": [ 40 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:233$8": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:233.39-233.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 40 ],
+            "B": [ 33 ],
+            "Y": [ 41 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:247$22": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:247.28-247.65"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42 ],
+            "B": [ 43 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:248$23": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:248.19-248.63"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 44 ],
+            "B": [ 45 ],
+            "Y": [ 33 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:249$24": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:249.22-249.66"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 45 ],
+            "B": [ 46 ],
+            "Y": [ 32 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:251$26": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:251.34-251.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 47 ],
+            "B": [ 48 ],
+            "Y": [ 45 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:252$27": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:252.17-252.61"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49 ],
+            "B": [ 50 ],
+            "Y": [ 31 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:253$28": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:253.17-253.61"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "B": [ 52 ],
+            "Y": [ 30 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:256$31": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:256.34-256.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7 ],
+            "B": [ 53 ],
+            "Y": [ 54 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:257$32": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:257.34-257.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 56 ],
+            "Y": [ 53 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:259$34": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:259.16-259.60"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50 ],
+            "B": [ 57 ],
+            "Y": [ 29 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:263$38": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:263.17-263.61"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 58 ],
+            "B": [ 59 ],
+            "Y": [ 27 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:264$39": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:264.34-264.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 60 ],
+            "B": [ 61 ],
+            "Y": [ 59 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:265$40": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:265.17-265.61"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 62 ],
+            "B": [ 63 ],
+            "Y": [ 26 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:266$41": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:266.17-266.51"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 64 ],
+            "Y": [ 25 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:267$42": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:267.34-267.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 44 ],
+            "B": [ 58 ],
+            "Y": [ 64 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:268$43": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:268.34-268.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 58 ],
+            "Y": [ 65 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:269$44": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:269.17-269.61"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 66 ],
+            "B": [ 63 ],
+            "Y": [ 24 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:270$45": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:270.34-270.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 58 ],
+            "Y": [ 63 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:271$46": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:271.23-271.66"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 60 ],
+            "B": [ 28 ],
+            "Y": [ 23 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:272$47": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:272.23-272.56"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 28 ],
+            "Y": [ 22 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:274$49": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:274.34-274.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 67 ],
+            "B": [ 68 ],
+            "Y": [ 69 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:276$51": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:276.34-276.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 70 ],
+            "Y": [ 71 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:278$53": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:278.17-278.61"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 72 ],
+            "B": [ 73 ],
+            "Y": [ 20 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:279$54": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:279.28-279.72"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 74 ],
+            "B": [ 75 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:280$55": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:280.34-280.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 76 ],
+            "B": [ 77 ],
+            "Y": [ 75 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:286$61": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:286.34-286.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 78 ],
+            "B": [ 79 ],
+            "Y": [ 80 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:287$62": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:287.34-287.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 81 ],
+            "B": [ 82 ],
+            "Y": [ 79 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:289$64": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:289.34-289.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 83 ],
+            "B": [ 84 ],
+            "Y": [ 85 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:290$65": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:290.34-290.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 60 ],
+            "B": [ 48 ],
+            "Y": [ 84 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:291$66": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:291.34-291.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61 ],
+            "B": [ 86 ],
+            "Y": [ 87 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:294$69": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:294.34-294.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 55 ],
+            "Y": [ 88 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:295$70": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:295.34-295.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 89 ],
+            "B": [ 73 ],
+            "Y": [ 90 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:297$72": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:297.34-297.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 67 ],
+            "B": [ 91 ],
+            "Y": [ 92 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:299$74": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:299.34-299.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 89 ],
+            "B": [ 82 ],
+            "Y": [ 93 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:300$75": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:300.34-300.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 89 ],
+            "Y": [ 94 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:302$77": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:302.34-302.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 95 ],
+            "Y": [ 96 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:303$78": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:303.34-303.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 97 ],
+            "B": [ 83 ],
+            "Y": [ 95 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:304$79": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:304.34-304.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 47 ],
+            "Y": [ 83 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:305$80": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:305.34-305.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61 ],
+            "B": [ 48 ],
+            "Y": [ 98 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:306$81": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:306.24-306.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 99 ],
+            "B": [ 100 ],
+            "Y": [ 13 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:308$83": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:308.34-308.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 101 ],
+            "B": [ 102 ],
+            "Y": [ 103 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:310$85": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:310.34-310.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 104 ],
+            "Y": [ 105 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:311$86": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:311.34-311.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7 ],
+            "B": [ 106 ],
+            "Y": [ 104 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:312$87": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:312.34-312.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 60 ],
+            "B": [ 89 ],
+            "Y": [ 106 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:314$89": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:314.34-314.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 97 ],
+            "B": [ 107 ],
+            "Y": [ 108 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:315$90": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:315.34-315.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 109 ],
+            "Y": [ 58 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:316$91": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:316.34-316.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 62 ],
+            "B": [ 110 ],
+            "Y": [ 107 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:317$92": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:317.34-317.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 111 ],
+            "Y": [ 110 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:319$94": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:319.34-319.58"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 2 ],
+            "Y": [ 62 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:321$96": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:321.29-321.73"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112 ],
+            "B": [ 113 ],
+            "Y": [ 12 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:322$97": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:322.34-322.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 47 ],
+            "B": [ 112 ],
+            "Y": [ 67 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:323$98": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:323.34-323.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 114 ],
+            "Y": [ 115 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:325$100": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:325.34-325.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 89 ],
+            "Y": [ 55 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:326$101": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:326.34-326.58"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6 ],
+            "B": [ 2 ],
+            "Y": [ 102 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:327$102": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:327.29-327.73"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 116 ],
+            "B": [ 117 ],
+            "Y": [ 11 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:329$104": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:329.34-329.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 118 ],
+            "Y": [ 119 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:330$105": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:330.34-330.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 101 ],
+            "Y": [ 118 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:331$106": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:331.34-331.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 86 ],
+            "Y": [ 120 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:333$108": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:333.34-333.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112 ],
+            "B": [ 121 ],
+            "Y": [ 122 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:335$110": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:335.34-335.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 81 ],
+            "B": [ 116 ],
+            "Y": [ 123 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:336$111": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:336.34-336.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 124 ],
+            "B": [ 78 ],
+            "Y": [ 116 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:337$112": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:337.34-337.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 47 ],
+            "B": [ 125 ],
+            "Y": [ 78 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:340$115": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:340.34-340.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 126 ],
+            "B": [ 2 ],
+            "Y": [ 44 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:342$117": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:342.34-342.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 101 ],
+            "B": [ 6 ],
+            "Y": [ 48 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:344$119": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:344.34-344.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 89 ],
+            "B": [ 127 ],
+            "Y": [ 128 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:346$121": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:346.34-346.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 47 ],
+            "B": [ 66 ],
+            "Y": [ 73 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:349$124": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:349.34-349.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 126 ],
+            "B": [ 60 ],
+            "Y": [ 66 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:350$125": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:350.34-350.58"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 6 ],
+            "Y": [ 89 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:351$126": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:351.34-351.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 72 ],
+            "B": [ 61 ],
+            "Y": [ 129 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:352$127": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:352.33-352.67"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 72 ],
+            "Y": [ 28 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:353$128": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:353.34-353.58"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 4 ],
+            "Y": [ 61 ]
+          }
+        },
+        "$and$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:355$130": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:355.34-355.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 101 ],
+            "B": [ 109 ],
+            "Y": [ 72 ]
+          }
+        },
+        "$not$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:234$9": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:234.18-234.44"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 41 ],
+            "Y": [ 43 ]
+          }
+        },
+        "$not$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:235$10": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:235.34-235.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 130 ],
+            "Y": [ 56 ]
+          }
+        },
+        "$not$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:236$11": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:236.34-236.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 83 ],
+            "Y": [ 131 ]
+          }
+        },
+        "$not$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:237$12": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:237.34-237.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 62 ],
+            "Y": [ 82 ]
+          }
+        },
+        "$not$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:238$13": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:238.34-238.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 115 ],
+            "Y": [ 113 ]
+          }
+        },
+        "$not$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:239$14": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:239.34-239.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 132 ],
+            "Y": [ 117 ]
+          }
+        },
+        "$not$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:240$15": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:240.34-240.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 133 ],
+            "Y": [ 134 ]
+          }
+        },
+        "$not$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:241$16": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:241.34-241.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 89 ],
+            "Y": [ 121 ]
+          }
+        },
+        "$not$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:242$17": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:242.34-242.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "Y": [ 60 ]
+          }
+        },
+        "$not$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:243$18": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:243.34-243.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6 ],
+            "Y": [ 109 ]
+          }
+        },
+        "$not$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:244$19": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:244.34-244.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "Y": [ 101 ]
+          }
+        },
+        "$not$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:245$20": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:245.34-245.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "Y": [ 47 ]
+          }
+        },
+        "$not$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:246$21": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:246.34-246.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "Y": [ 126 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:250$25": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:250.34-250.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 66 ],
+            "B": [ 62 ],
+            "Y": [ 46 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:254$29": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:254.34-254.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 65 ],
+            "Y": [ 52 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:255$30": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:255.34-255.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 134 ],
+            "B": [ 54 ],
+            "Y": [ 51 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:258$33": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:258.34-258.58"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 8 ],
+            "Y": [ 130 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:260$35": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:260.34-260.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 135 ],
+            "Y": [ 57 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:261$36": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:261.34-261.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107 ],
+            "B": [ 64 ],
+            "Y": [ 135 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:262$37": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:262.34-262.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 47 ],
+            "B": [ 93 ],
+            "Y": [ 50 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:273$48": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:273.22-273.66"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 71 ],
+            "B": [ 69 ],
+            "Y": [ 21 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:275$50": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:275.34-275.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 136 ],
+            "Y": [ 68 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:277$52": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:277.34-277.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6 ],
+            "B": [ 118 ],
+            "Y": [ 70 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:281$56": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:281.34-281.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 47 ],
+            "B": [ 48 ],
+            "Y": [ 74 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:282$57": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:282.34-282.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 133 ],
+            "B": [ 122 ],
+            "Y": [ 77 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:283$58": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:283.34-283.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 131 ],
+            "B": [ 137 ],
+            "Y": [ 76 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:284$59": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:284.34-284.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 102 ],
+            "Y": [ 137 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:285$60": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:285.42-285.86"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 129 ],
+            "B": [ 80 ],
+            "Y": [ 42 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:288$63": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:288.28-288.72"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 87 ],
+            "B": [ 85 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:292$67": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:292.28-292.72"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 90 ],
+            "B": [ 138 ],
+            "Y": [ 16 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:293$68": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:293.34-293.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 129 ],
+            "B": [ 88 ],
+            "Y": [ 138 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:296$71": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:296.24-296.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 94 ],
+            "B": [ 92 ],
+            "Y": [ 15 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:298$73": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:298.34-298.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 121 ],
+            "B": [ 62 ],
+            "Y": [ 91 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:301$76": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:301.24-301.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 98 ],
+            "B": [ 96 ],
+            "Y": [ 14 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:307$82": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:307.34-307.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 47 ],
+            "B": [ 103 ],
+            "Y": [ 100 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:309$84": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:309.34-309.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49 ],
+            "B": [ 105 ],
+            "Y": [ 99 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:313$88": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:313.34-313.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 108 ],
+            "Y": [ 49 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:318$93": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:318.34-318.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 109 ],
+            "B": [ 7 ],
+            "Y": [ 111 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:320$95": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:320.34-320.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 109 ],
+            "B": [ 8 ],
+            "Y": [ 97 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:324$99": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:324.34-324.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 133 ],
+            "B": [ 102 ],
+            "Y": [ 114 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:328$103": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:328.34-328.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 120 ],
+            "B": [ 119 ],
+            "Y": [ 132 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:332$107": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:332.34-332.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 72 ],
+            "B": [ 89 ],
+            "Y": [ 86 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:334$109": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:334.29-334.73"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 129 ],
+            "B": [ 123 ],
+            "Y": [ 10 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:338$113": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:338.34-338.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 89 ],
+            "Y": [ 125 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:339$114": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:339.34-339.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 60 ],
+            "Y": [ 124 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:341$116": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:341.34-341.78"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 126 ],
+            "B": [ 48 ],
+            "Y": [ 81 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:343$118": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:343.29-343.73"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 129 ],
+            "B": [ 128 ],
+            "Y": [ 9 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:345$120": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:345.34-345.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 136 ],
+            "Y": [ 127 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:347$122": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:347.34-347.58"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 4 ],
+            "Y": [ 133 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:348$123": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:348.34-348.58"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 2 ],
+            "Y": [ 136 ]
+          }
+        },
+        "$or$/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:354$129": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:354.34-354.58"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 6 ],
+            "Y": [ 112 ]
+          }
+        }
+      },
+      "netnames": {
+        "Cin": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:9.10-9.13"
+          }
+        },
+        "_000_": {
+          "hide_name": 0,
+          "bits": [ 34, 35, 36, 37 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:5.14-5.19"
+          }
+        },
+        "_001_": {
+          "hide_name": 0,
+          "bits": [ 38, 39 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:6.14-6.19"
+          }
+        },
+        "_002_": {
+          "hide_name": 0,
+          "bits": [ 40 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:7.8-7.13"
+          }
+        },
+        "_003_": {
+          "hide_name": 0,
+          "bits": [ 43 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:8.8-8.13"
+          }
+        },
+        "__n_Cin": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:11.8-11.15"
+          }
+        },
+        "__n_beqz": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:12.8-12.16"
+          }
+        },
+        "__n_bgez": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:13.8-13.16"
+          }
+        },
+        "__n_bltz": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:14.8-14.16"
+          }
+        },
+        "__n_bnez": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:15.8-15.16"
+          }
+        },
+        "__n_core_inst.Cin": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:16.8-16.26"
+          }
+        },
+        "__n_core_inst._000_": {
+          "hide_name": 0,
+          "bits": [ 93 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:17.8-17.28"
+          }
+        },
+        "__n_core_inst._001_": {
+          "hide_name": 0,
+          "bits": [ 91 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:18.8-18.28"
+          }
+        },
+        "__n_core_inst._002_": {
+          "hide_name": 0,
+          "bits": [ 92 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:19.8-19.28"
+          }
+        },
+        "__n_core_inst._003_": {
+          "hide_name": 0,
+          "bits": [ 90 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:20.8-20.28"
+          }
+        },
+        "__n_core_inst._004_": {
+          "hide_name": 0,
+          "bits": [ 88 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:21.8-21.28"
+          }
+        },
+        "__n_core_inst._005_": {
+          "hide_name": 0,
+          "bits": [ 138 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:22.8-22.28"
+          }
+        },
+        "__n_core_inst._006_": {
+          "hide_name": 0,
+          "bits": [ 87 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:23.8-23.28"
+          }
+        },
+        "__n_core_inst._007_": {
+          "hide_name": 0,
+          "bits": [ 84 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:24.8-24.28"
+          }
+        },
+        "__n_core_inst._008_": {
+          "hide_name": 0,
+          "bits": [ 85 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:25.8-25.28"
+          }
+        },
+        "__n_core_inst._009_": {
+          "hide_name": 0,
+          "bits": [ 79 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:26.8-26.28"
+          }
+        },
+        "__n_core_inst._010_": {
+          "hide_name": 0,
+          "bits": [ 80 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:27.8-27.28"
+          }
+        },
+        "__n_core_inst._011_": {
+          "hide_name": 0,
+          "bits": [ 137 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:28.8-28.28"
+          }
+        },
+        "__n_core_inst._012_": {
+          "hide_name": 0,
+          "bits": [ 76 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:29.8-29.28"
+          }
+        },
+        "__n_core_inst._013_": {
+          "hide_name": 0,
+          "bits": [ 77 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:30.8-30.28"
+          }
+        },
+        "__n_core_inst._014_": {
+          "hide_name": 0,
+          "bits": [ 74 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:31.8-31.28"
+          }
+        },
+        "__n_core_inst._015_": {
+          "hide_name": 0,
+          "bits": [ 75 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:32.8-32.28"
+          }
+        },
+        "__n_core_inst._016_": {
+          "hide_name": 0,
+          "bits": [ 70 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:33.8-33.28"
+          }
+        },
+        "__n_core_inst._017_": {
+          "hide_name": 0,
+          "bits": [ 71 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:34.8-34.28"
+          }
+        },
+        "__n_core_inst._018_": {
+          "hide_name": 0,
+          "bits": [ 68 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:35.8-35.28"
+          }
+        },
+        "__n_core_inst._019_": {
+          "hide_name": 0,
+          "bits": [ 69 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:36.8-36.28"
+          }
+        },
+        "__n_core_inst._020_": {
+          "hide_name": 0,
+          "bits": [ 63 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:37.8-37.28"
+          }
+        },
+        "__n_core_inst._021_": {
+          "hide_name": 0,
+          "bits": [ 65 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:38.8-38.28"
+          }
+        },
+        "__n_core_inst._022_": {
+          "hide_name": 0,
+          "bits": [ 64 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:39.8-39.28"
+          }
+        },
+        "__n_core_inst._023_": {
+          "hide_name": 0,
+          "bits": [ 59 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:40.8-40.28"
+          }
+        },
+        "__n_core_inst._024_": {
+          "hide_name": 0,
+          "bits": [ 50 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:41.8-41.28"
+          }
+        },
+        "__n_core_inst._025_": {
+          "hide_name": 0,
+          "bits": [ 135 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:42.8-42.28"
+          }
+        },
+        "__n_core_inst._026_": {
+          "hide_name": 0,
+          "bits": [ 57 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:43.8-43.28"
+          }
+        },
+        "__n_core_inst._027_": {
+          "hide_name": 0,
+          "bits": [ 130 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:44.8-44.28"
+          }
+        },
+        "__n_core_inst._028_": {
+          "hide_name": 0,
+          "bits": [ 56 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:45.8-45.28"
+          }
+        },
+        "__n_core_inst._029_": {
+          "hide_name": 0,
+          "bits": [ 53 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:46.8-46.28"
+          }
+        },
+        "__n_core_inst._030_": {
+          "hide_name": 0,
+          "bits": [ 54 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:47.8-47.28"
+          }
+        },
+        "__n_core_inst._031_": {
+          "hide_name": 0,
+          "bits": [ 51 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:48.8-48.28"
+          }
+        },
+        "__n_core_inst._032_": {
+          "hide_name": 0,
+          "bits": [ 52 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:49.8-49.28"
+          }
+        },
+        "__n_core_inst._033_": {
+          "hide_name": 0,
+          "bits": [ 45 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:50.8-50.28"
+          }
+        },
+        "__n_core_inst._034_": {
+          "hide_name": 0,
+          "bits": [ 46 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:51.8-51.28"
+          }
+        },
+        "__n_core_inst._035_": {
+          "hide_name": 0,
+          "bits": [ 126 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:52.8-52.28"
+          }
+        },
+        "__n_core_inst._036_": {
+          "hide_name": 0,
+          "bits": [ 47 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:53.8-53.28"
+          }
+        },
+        "__n_core_inst._037_": {
+          "hide_name": 0,
+          "bits": [ 101 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:54.8-54.28"
+          }
+        },
+        "__n_core_inst._038_": {
+          "hide_name": 0,
+          "bits": [ 109 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:55.8-55.28"
+          }
+        },
+        "__n_core_inst._039_": {
+          "hide_name": 0,
+          "bits": [ 60 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:56.8-56.28"
+          }
+        },
+        "__n_core_inst._040_": {
+          "hide_name": 0,
+          "bits": [ 72 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:57.8-57.28"
+          }
+        },
+        "__n_core_inst._041_": {
+          "hide_name": 0,
+          "bits": [ 112 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:58.8-58.28"
+          }
+        },
+        "__n_core_inst._042_": {
+          "hide_name": 0,
+          "bits": [ 61 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:59.8-59.28"
+          }
+        },
+        "__n_core_inst._043_": {
+          "hide_name": 0,
+          "bits": [ 129 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:60.8-60.28"
+          }
+        },
+        "__n_core_inst._044_": {
+          "hide_name": 0,
+          "bits": [ 89 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:61.8-61.28"
+          }
+        },
+        "__n_core_inst._045_": {
+          "hide_name": 0,
+          "bits": [ 121 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:62.8-62.28"
+          }
+        },
+        "__n_core_inst._046_": {
+          "hide_name": 0,
+          "bits": [ 66 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:63.8-63.28"
+          }
+        },
+        "__n_core_inst._047_": {
+          "hide_name": 0,
+          "bits": [ 136 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:64.8-64.28"
+          }
+        },
+        "__n_core_inst._048_": {
+          "hide_name": 0,
+          "bits": [ 133 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:65.8-65.28"
+          }
+        },
+        "__n_core_inst._049_": {
+          "hide_name": 0,
+          "bits": [ 134 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:66.8-66.28"
+          }
+        },
+        "__n_core_inst._050_": {
+          "hide_name": 0,
+          "bits": [ 73 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:67.8-67.28"
+          }
+        },
+        "__n_core_inst._051_": {
+          "hide_name": 0,
+          "bits": [ 127 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:68.8-68.28"
+          }
+        },
+        "__n_core_inst._052_": {
+          "hide_name": 0,
+          "bits": [ 128 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:69.8-69.28"
+          }
+        },
+        "__n_core_inst._053_": {
+          "hide_name": 0,
+          "bits": [ 48 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:70.8-70.28"
+          }
+        },
+        "__n_core_inst._054_": {
+          "hide_name": 0,
+          "bits": [ 81 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:71.8-71.28"
+          }
+        },
+        "__n_core_inst._055_": {
+          "hide_name": 0,
+          "bits": [ 44 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:72.8-72.28"
+          }
+        },
+        "__n_core_inst._056_": {
+          "hide_name": 0,
+          "bits": [ 124 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:73.8-73.28"
+          }
+        },
+        "__n_core_inst._057_": {
+          "hide_name": 0,
+          "bits": [ 125 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:74.8-74.28"
+          }
+        },
+        "__n_core_inst._058_": {
+          "hide_name": 0,
+          "bits": [ 78 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:75.8-75.28"
+          }
+        },
+        "__n_core_inst._059_": {
+          "hide_name": 0,
+          "bits": [ 116 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:76.8-76.28"
+          }
+        },
+        "__n_core_inst._060_": {
+          "hide_name": 0,
+          "bits": [ 123 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:77.8-77.28"
+          }
+        },
+        "__n_core_inst._061_": {
+          "hide_name": 0,
+          "bits": [ 122 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:78.8-78.28"
+          }
+        },
+        "__n_core_inst._062_": {
+          "hide_name": 0,
+          "bits": [ 86 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:79.8-79.28"
+          }
+        },
+        "__n_core_inst._063_": {
+          "hide_name": 0,
+          "bits": [ 120 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:80.8-80.28"
+          }
+        },
+        "__n_core_inst._064_": {
+          "hide_name": 0,
+          "bits": [ 118 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:81.8-81.28"
+          }
+        },
+        "__n_core_inst._065_": {
+          "hide_name": 0,
+          "bits": [ 119 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:82.8-82.28"
+          }
+        },
+        "__n_core_inst._066_": {
+          "hide_name": 0,
+          "bits": [ 132 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:83.8-83.28"
+          }
+        },
+        "__n_core_inst._067_": {
+          "hide_name": 0,
+          "bits": [ 117 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:84.8-84.28"
+          }
+        },
+        "__n_core_inst._068_": {
+          "hide_name": 0,
+          "bits": [ 102 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:85.8-85.28"
+          }
+        },
+        "__n_core_inst._069_": {
+          "hide_name": 0,
+          "bits": [ 55 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:86.8-86.28"
+          }
+        },
+        "__n_core_inst._070_": {
+          "hide_name": 0,
+          "bits": [ 114 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:87.8-87.28"
+          }
+        },
+        "__n_core_inst._071_": {
+          "hide_name": 0,
+          "bits": [ 115 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:88.8-88.28"
+          }
+        },
+        "__n_core_inst._072_": {
+          "hide_name": 0,
+          "bits": [ 113 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:89.8-89.28"
+          }
+        },
+        "__n_core_inst._073_": {
+          "hide_name": 0,
+          "bits": [ 67 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:90.8-90.28"
+          }
+        },
+        "__n_core_inst._074_": {
+          "hide_name": 0,
+          "bits": [ 97 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:91.8-91.28"
+          }
+        },
+        "__n_core_inst._075_": {
+          "hide_name": 0,
+          "bits": [ 62 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:92.8-92.28"
+          }
+        },
+        "__n_core_inst._076_": {
+          "hide_name": 0,
+          "bits": [ 82 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:93.8-93.28"
+          }
+        },
+        "__n_core_inst._077_": {
+          "hide_name": 0,
+          "bits": [ 111 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:94.8-94.28"
+          }
+        },
+        "__n_core_inst._078_": {
+          "hide_name": 0,
+          "bits": [ 110 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:95.8-95.28"
+          }
+        },
+        "__n_core_inst._079_": {
+          "hide_name": 0,
+          "bits": [ 107 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:96.8-96.28"
+          }
+        },
+        "__n_core_inst._080_": {
+          "hide_name": 0,
+          "bits": [ 58 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:97.8-97.28"
+          }
+        },
+        "__n_core_inst._081_": {
+          "hide_name": 0,
+          "bits": [ 108 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:98.8-98.28"
+          }
+        },
+        "__n_core_inst._082_": {
+          "hide_name": 0,
+          "bits": [ 49 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:99.8-99.28"
+          }
+        },
+        "__n_core_inst._083_": {
+          "hide_name": 0,
+          "bits": [ 106 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:100.8-100.28"
+          }
+        },
+        "__n_core_inst._084_": {
+          "hide_name": 0,
+          "bits": [ 104 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:101.8-101.28"
+          }
+        },
+        "__n_core_inst._085_": {
+          "hide_name": 0,
+          "bits": [ 105 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:102.8-102.28"
+          }
+        },
+        "__n_core_inst._086_": {
+          "hide_name": 0,
+          "bits": [ 99 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:103.8-103.28"
+          }
+        },
+        "__n_core_inst._087_": {
+          "hide_name": 0,
+          "bits": [ 103 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:104.8-104.28"
+          }
+        },
+        "__n_core_inst._088_": {
+          "hide_name": 0,
+          "bits": [ 100 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:105.8-105.28"
+          }
+        },
+        "__n_core_inst._089_": {
+          "hide_name": 0,
+          "bits": [ 98 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:106.8-106.28"
+          }
+        },
+        "__n_core_inst._090_": {
+          "hide_name": 0,
+          "bits": [ 83 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:107.8-107.28"
+          }
+        },
+        "__n_core_inst._091_": {
+          "hide_name": 0,
+          "bits": [ 131 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:108.8-108.28"
+          }
+        },
+        "__n_core_inst._092_": {
+          "hide_name": 0,
+          "bits": [ 95 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:109.8-109.28"
+          }
+        },
+        "__n_core_inst._093_": {
+          "hide_name": 0,
+          "bits": [ 96 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:110.8-110.28"
+          }
+        },
+        "__n_core_inst._094_": {
+          "hide_name": 0,
+          "bits": [ 94 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:111.8-111.28"
+          }
+        },
+        "__n_core_inst.alu_op[0]": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:112.8-112.32"
+          }
+        },
+        "__n_core_inst.alu_op[1]": {
+          "hide_name": 0,
+          "bits": [ 14 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:113.8-113.32"
+          }
+        },
+        "__n_core_inst.alu_op[2]": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:114.8-114.32"
+          }
+        },
+        "__n_core_inst.alu_op_ext[0]": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:115.8-115.36"
+          }
+        },
+        "__n_core_inst.alu_op_ext[1]": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:116.8-116.36"
+          }
+        },
+        "__n_core_inst.alu_op_ext[2]": {
+          "hide_name": 0,
+          "bits": [ 42 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:117.8-117.36"
+          }
+        },
+        "__n_core_inst.alu_op_ext[3]": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:118.8-118.36"
+          }
+        },
+        "__n_core_inst.beqz": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:119.8-119.27"
+          }
+        },
+        "__n_core_inst.bgez": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:120.8-120.27"
+          }
+        },
+        "__n_core_inst.bltz": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:121.8-121.27"
+          }
+        },
+        "__n_core_inst.bnez": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:122.8-122.27"
+          }
+        },
+        "__n_core_inst.halt": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:123.8-123.27"
+          }
+        },
+        "__n_core_inst.invA": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:124.8-124.27"
+          }
+        },
+        "__n_core_inst.invB": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:125.8-125.27"
+          }
+        },
+        "__n_core_inst.jump": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:126.8-126.27"
+          }
+        },
+        "__n_core_inst.mem_write": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:127.8-127.32"
+          }
+        },
+        "__n_core_inst.op_ext[0]": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:128.8-128.32"
+          }
+        },
+        "__n_core_inst.op_ext[1]": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:129.8-129.32"
+          }
+        },
+        "__n_core_inst.opcode[0]": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:130.8-130.32"
+          }
+        },
+        "__n_core_inst.opcode[1]": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:131.8-131.32"
+          }
+        },
+        "__n_core_inst.opcode[2]": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:132.8-132.32"
+          }
+        },
+        "__n_core_inst.opcode[3]": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:133.8-133.32"
+          }
+        },
+        "__n_core_inst.opcode[4]": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:134.8-134.32"
+          }
+        },
+        "__n_core_inst.reg_write": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:135.8-135.32"
+          }
+        },
+        "__n_core_inst.sel_alu_opB[0]": {
+          "hide_name": 0,
+          "bits": [ 11 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:136.8-136.37"
+          }
+        },
+        "__n_core_inst.sel_alu_opB[1]": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:137.8-137.37"
+          }
+        },
+        "__n_core_inst.sel_pc_opA": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:138.8-138.33"
+          }
+        },
+        "__n_core_inst.sel_pc_opB": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:139.8-139.33"
+          }
+        },
+        "__n_core_inst.sel_reg_dst[0]": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:140.8-140.37"
+          }
+        },
+        "__n_core_inst.sel_reg_dst[1]": {
+          "hide_name": 0,
+          "bits": [ 10 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:141.8-141.37"
+          }
+        },
+        "__n_core_inst.sel_wb": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:142.8-142.29"
+          }
+        },
+        "__n_core_inst.sign": {
+          "hide_name": 0,
+          "bits": [ "1" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:143.8-143.27"
+          }
+        },
+        "__n_halt": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:144.8-144.16"
+          }
+        },
+        "__n_invA": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:145.8-145.16"
+          }
+        },
+        "__n_invB": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:146.8-146.16"
+          }
+        },
+        "__n_jump": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:147.8-147.16"
+          }
+        },
+        "__n_mem_write": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:148.8-148.21"
+          }
+        },
+        "__n_payload_inst.aux_in": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:149.8-149.32"
+          }
+        },
+        "__n_payload_inst.counter_like_terminal": {
+          "hide_name": 0,
+          "bits": [ 41 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:150.8-150.47"
+          }
+        },
+        "__n_payload_inst.payload_in": {
+          "hide_name": 0,
+          "bits": [ 42 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:151.8-151.36"
+          }
+        },
+        "__n_payload_inst.payload_out": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:152.8-152.37"
+          }
+        },
+        "__n_payload_inst.trig": {
+          "hide_name": 0,
+          "bits": [ 6, 15, 30, 29, 8, 3, 33, 17, 2 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:153.14-153.36"
+          }
+        },
+        "__n_payload_inst.trigger": {
+          "hide_name": 0,
+          "bits": [ 41 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:154.8-154.33"
+          }
+        },
+        "__n_payload_out": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:155.8-155.23"
+          }
+        },
+        "__n_reg_write": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:156.8-156.21"
+          }
+        },
+        "__n_sel_pc_opA": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:157.8-157.22"
+          }
+        },
+        "__n_sel_pc_opB": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:158.8-158.22"
+          }
+        },
+        "__n_sel_wb": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:159.8-159.18"
+          }
+        },
+        "__n_sign": {
+          "hide_name": 0,
+          "bits": [ "1" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:160.8-160.16"
+          }
+        },
+        "__n_trigger": {
+          "hide_name": 0,
+          "bits": [ 41 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:161.8-161.19"
+          }
+        },
+        "alu_op[0]": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:162.10-162.20"
+          }
+        },
+        "alu_op[1]": {
+          "hide_name": 0,
+          "bits": [ 14 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:164.10-164.20"
+          }
+        },
+        "alu_op[2]": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:166.10-166.20"
+          }
+        },
+        "alu_op_ext[0]": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:168.10-168.24"
+          }
+        },
+        "alu_op_ext[1]": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:170.10-170.24"
+          }
+        },
+        "alu_op_ext[2]": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:172.10-172.24"
+          }
+        },
+        "alu_op_ext[3]": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:174.10-174.24"
+          }
+        },
+        "beqz": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:176.10-176.14"
+          }
+        },
+        "bgez": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:178.10-178.14"
+          }
+        },
+        "bltz": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:180.10-180.14"
+          }
+        },
+        "bnez": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:182.10-182.14"
+          }
+        },
+        "halt": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:184.10-184.14"
+          }
+        },
+        "invA": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:186.10-186.14"
+          }
+        },
+        "invB": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:188.10-188.14"
+          }
+        },
+        "jump": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:190.10-190.14"
+          }
+        },
+        "mem_write": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:192.10-192.19"
+          }
+        },
+        "op_ext[0]": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:194.9-194.19"
+          }
+        },
+        "op_ext[1]": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:196.9-196.19"
+          }
+        },
+        "opcode[0]": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:198.9-198.19"
+          }
+        },
+        "opcode[1]": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:200.9-200.19"
+          }
+        },
+        "opcode[2]": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:202.9-202.19"
+          }
+        },
+        "opcode[3]": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:204.9-204.19"
+          }
+        },
+        "opcode[4]": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:206.9-206.19"
+          }
+        },
+        "reg_write": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:208.10-208.19"
+          }
+        },
+        "sel_alu_opB[0]": {
+          "hide_name": 0,
+          "bits": [ 11 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:210.10-210.25"
+          }
+        },
+        "sel_alu_opB[1]": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:212.10-212.25"
+          }
+        },
+        "sel_pc_opA": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:214.10-214.20"
+          }
+        },
+        "sel_pc_opB": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:216.10-216.20"
+          }
+        },
+        "sel_reg_dst[0]": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:218.10-218.25"
+          }
+        },
+        "sel_reg_dst[1]": {
+          "hide_name": 0,
+          "bits": [ 10 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:220.10-220.25"
+          }
+        },
+        "sel_wb": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:222.10-222.16"
+          }
+        },
+        "sign": {
+          "hide_name": 0,
+          "bits": [ "1" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/RS232_T1500/verilog/ctrl__RS232_T1500.v:224.10-224.14"
+          }
+        }
+      }
+    }
+  }
+}

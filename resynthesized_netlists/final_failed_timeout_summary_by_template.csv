@@ -1,0 +1,12 @@
+source_kind,template_name,benchmark_name,failure_reason,final_timeout_interval_sec,failed_count
+clean,CLEAN,sqrt,timeout,14400,2
+trojan,AES_T100,sqrt,timeout,14400,2
+trojan,AES_T800,sqrt,timeout,14400,2
+trojan,AND_OR_T100,sqrt,timeout,14400,2
+trojan,AND_OR_T200,sqrt,timeout,14400,2
+trojan,BASICRSA_T100,sqrt,timeout,14400,2
+trojan,FSM_T100,sqrt,timeout,14400,2
+trojan,FSM_T200,sqrt,timeout,14400,2
+trojan,PIC16F84_T100,sqrt,timeout,14400,2
+trojan,RS232_T1000,sqrt,timeout,14400,2
+trojan,RS232_T1500,sqrt,timeout,14400,2

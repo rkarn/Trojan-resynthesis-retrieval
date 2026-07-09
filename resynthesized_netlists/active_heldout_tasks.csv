@@ -1,0 +1,4 @@
+task_id,task_name,task_kind,task_family,task_group,split_role,perturbation_family,display_name,core_flow,wrapper_style
+15,16_lut6_test,hard_protocol,logic_preserving_hard,heldout_robustness,heldout_test,lut6_decompose,LUT6 held-out test,lut6_abc_nandnor,invpair_buf1
+19,20_lut4_test,hard_protocol,logic_preserving_hard,heldout_robustness,heldout_test,lut4_decompose,LUT4 held-out test,lut4_resyn_nandnor,buf2_invpair1
+23,24_gate_decomp_test,hard_protocol,logic_preserving_hard,heldout_robustness,heldout_test,gate_decomposition,Gate decomp. held-out test,gate_resyn_nandnor,buf5

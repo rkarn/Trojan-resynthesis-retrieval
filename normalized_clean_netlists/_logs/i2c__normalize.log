@@ -1,0 +1,388 @@
+===== YOSYS SCRIPT =====
+read_verilog -sv /data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/verilog_benchmark_circuits/i2c.v;
+
+        hierarchy -check -auto-top;
+        proc;
+        flatten;
+        opt;
+
+        techmap;
+        opt;
+
+        abc -g AND,OR,XOR;
+        opt;
+        clean;
+
+        splitnets;
+
+        opt_clean;
+        clean;
+        check;
+        stat;
+
+        write_verilog -noattr /data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/i2c_normalized.v;
+        write_json /data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/json/i2c_normalized.json;
+
+===== RETURN CODE =====
+0
+
+===== ELAPSED SEC =====
+2.602
+
+===== STDOUT =====
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2024  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+
+-- Running command `
+        read_verilog -sv /data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/verilog_benchmark_circuits/i2c.v;
+
+        hierarchy -check -auto-top;
+        proc;
+        flatten;
+        opt;
+
+        techmap;
+        opt;
+
+        abc -g AND,OR,XOR;
+        opt;
+        clean;
+
+        splitnets;
+
+        opt_clean;
+        clean;
+        check;
+        stat;
+
+        write_verilog -noattr /data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/i2c_normalized.v;
+        write_json /data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/json/i2c_normalized.json;
+    ' --
+
+1. Executing Verilog-2005 frontend: /data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/verilog_benchmark_circuits/i2c.v
+Parsing SystemVerilog input from `/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/verilog_benchmark_circuits/i2c.v' to AST representation.
+Generating RTLIL representation for module `\i2c'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Finding top of design hierarchy..
+root of   0 design levels: i2c                 
+Automatically selected i2c as design top module.
+
+2.2. Analyzing design hierarchy..
+Top module:  \i2c
+
+2.3. Analyzing design hierarchy..
+Top module:  \i2c
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c.
+
+4. Executing FLATTEN pass (flatten design).
+
+5. Executing OPT pass (performing simple optimizations).
+
+5.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c.
+
+5.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \i2c..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \i2c.
+Performed a total of 0 changes.
+
+5.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c'.
+Removed a total of 0 cells.
+
+5.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c..
+Removed 0 unused cells and 2026 unused wires.
+<suppressed ~1 debug messages>
+
+5.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c.
+
+5.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \i2c..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \i2c.
+Performed a total of 0 changes.
+
+5.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c'.
+Removed a total of 0 cells.
+
+5.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c..
+
+5.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c.
+
+5.16. Finished OPT passes. (There is nothing left to do.)
+
+6. Executing TECHMAP pass (map to technology primitives).
+
+6.1. Executing Verilog-2005 frontend: /home/rrk307/yosys/share/techmap.v
+Parsing Verilog input from `/home/rrk307/yosys/share/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+6.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $not.
+No more expansions possible.
+<suppressed ~2239 debug messages>
+
+7. Executing OPT pass (performing simple optimizations).
+
+7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c.
+
+7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c'.
+Removed a total of 0 cells.
+
+7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \i2c..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \i2c.
+Performed a total of 0 changes.
+
+7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c'.
+Removed a total of 0 cells.
+
+7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c..
+
+7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c.
+
+7.9. Finished OPT passes. (There is nothing left to do.)
+
+8. Executing ABC pass (technology mapping using ABC).
+
+8.1. Extracting gate netlist of module `\i2c' to `<abc-temp-dir>/input.blif'..
+Extracted 2166 gates and 2302 wires to a netlist network with 136 inputs and 127 outputs.
+
+8.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: Entered genlib library with 7 gates from file "<abc-temp-dir>/stdcells.genlib".
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+8.1.2. Re-integrating ABC results.
+ABC RESULTS:               XOR cells:        5
+ABC RESULTS:               NOT cells:      155
+ABC RESULTS:                OR cells:      506
+ABC RESULTS:               AND cells:      573
+ABC RESULTS:        internal signals:     2039
+ABC RESULTS:           input signals:      136
+ABC RESULTS:          output signals:      127
+Removing temp directory.
+
+9. Executing OPT pass (performing simple optimizations).
+
+9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c.
+
+9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c'.
+Removed a total of 0 cells.
+
+9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \i2c..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \i2c.
+Performed a total of 0 changes.
+
+9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c'.
+Removed a total of 0 cells.
+
+9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c..
+Removed 0 unused cells and 2302 unused wires.
+<suppressed ~1896 debug messages>
+
+9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c.
+
+9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \i2c..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \i2c.
+Performed a total of 0 changes.
+
+9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c'.
+Removed a total of 0 cells.
+
+9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c..
+
+9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c.
+
+9.16. Finished OPT passes. (There is nothing left to do.)
+
+10. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c..
+
+12. Executing CHECK pass (checking for obvious problems).
+Checking module i2c...
+Found and reported 0 problems.
+
+13. Printing statistics.
+
+=== i2c ===
+
+   Number of wires:               1401
+   Number of wire bits:           1401
+   Number of public wires:         289
+   Number of public wire bits:     289
+   Number of ports:                289
+   Number of port bits:            289
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1239
+     $_AND_                        573
+     $_NOT_                        155
+     $_OR_                         506
+     $_XOR_                          5
+
+14. Executing Verilog backend.
+
+14.1. Executing BMUXMAP pass.
+
+14.2. Executing DEMUXMAP pass.
+Dumping module `\i2c'.
+
+15. Executing JSON backend.
+
+End of script. Logfile hash: 5bc9c1c648, CPU: user 1.21s system 0.03s, MEM: 136.80 MB peak
+Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)
+Time spent: 27% 9x opt_expr (0 sec), 19% 3x read_verilog (0 sec), ...
+
+===== STDERR =====
+

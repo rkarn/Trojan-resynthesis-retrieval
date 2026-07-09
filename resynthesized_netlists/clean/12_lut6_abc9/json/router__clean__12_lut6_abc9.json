@@ -1,0 +1,2589 @@
+{
+  "creator": "Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)",
+  "modules": {
+    "$__ABC9_DELAY": {
+      "attributes": {
+        "blackbox": "00000000000000000000000000000001",
+        "cells_not_processed": "00000000000000000000000000000001",
+        "src": "/home/rrk307/yosys/share/abc9_model.v:2.1-7.10"
+      },
+      "parameter_default_values": {
+        "DELAY": "00000000000000000000000000000000"
+      },
+      "ports": {
+        "I": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "O": {
+          "direction": "output",
+          "bits": [ 3 ]
+        }
+      },
+      "cells": {
+        "$specify$308": {
+          "hide_name": 1,
+          "type": "$specify2",
+          "parameters": {
+            "DST_WIDTH": "00000000000000000000000000000001",
+            "FULL": "0",
+            "SRC_DST_PEN": "0",
+            "SRC_DST_POL": "0",
+            "SRC_WIDTH": "00000000000000000000000000000001",
+            "T_FALL_MAX": "00000000000000000000000000000000",
+            "T_FALL_MIN": "00000000000000000000000000000000",
+            "T_FALL_TYP": "00000000000000000000000000000000",
+            "T_RISE_MAX": "00000000000000000000000000000000",
+            "T_RISE_MIN": "00000000000000000000000000000000",
+            "T_RISE_TYP": "00000000000000000000000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/rrk307/yosys/share/abc9_model.v:5.5-5.22"
+          },
+          "port_directions": {
+            "DST": "input",
+            "EN": "input",
+            "SRC": "input"
+          },
+          "connections": {
+            "DST": [ 3 ],
+            "EN": [ "1" ],
+            "SRC": [ 2 ]
+          }
+        }
+      },
+      "netnames": {
+        "I": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:2.29-2.30"
+          }
+        },
+        "O": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:2.39-2.40"
+          }
+        }
+      }
+    },
+    "$__ABC9_SCC_BREAKER": {
+      "attributes": {
+        "dynports": "00000000000000000000000000000001",
+        "blackbox": "00000000000000000000000000000001",
+        "cells_not_processed": "00000000000000000000000000000001",
+        "src": "/home/rrk307/yosys/share/abc9_model.v:9.1-11.10"
+      },
+      "parameter_default_values": {
+        "WIDTH": "00000000000000000000000000000000"
+      },
+      "ports": {
+        "I": {
+          "direction": "input",
+          "offset": -1,
+          "upto": 1,
+          "bits": [ 2, 3 ]
+        },
+        "O": {
+          "direction": "output",
+          "offset": -1,
+          "upto": 1,
+          "bits": [ 4, 5 ]
+        }
+      },
+      "cells": {
+      },
+      "netnames": {
+        "I": {
+          "hide_name": 0,
+          "bits": [ 2, 3 ],
+          "offset": -1,
+          "upto": 1,
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:9.47-9.48"
+          }
+        },
+        "O": {
+          "hide_name": 0,
+          "bits": [ 4, 5 ],
+          "offset": -1,
+          "upto": 1,
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:9.69-9.70"
+          }
+        }
+      }
+    },
+    "$__DFF_N__$abc9_flop": {
+      "attributes": {
+        "abc9_flop": "00000000000000000000000000000001",
+        "whitebox": "00000000000000000000000000000001",
+        "cells_not_processed": "00000000000000000000000000000001",
+        "src": "/home/rrk307/yosys/share/abc9_model.v:14.1-20.10"
+      },
+      "ports": {
+        "C": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "D": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "Q": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "n1": {
+          "direction": "output",
+          "bits": [ 3 ]
+        }
+      },
+      "cells": {
+        "$specify$309": {
+          "hide_name": 1,
+          "type": "$specrule",
+          "parameters": {
+            "DST_PEN": "1",
+            "DST_POL": "1",
+            "DST_WIDTH": "00000000000000000000000000000001",
+            "SRC_PEN": "0",
+            "SRC_POL": "0",
+            "SRC_WIDTH": "00000000000000000000000000000001",
+            "TYPE": "$setup",
+            "T_LIMIT2_MAX": "00000000000000000000000000000000",
+            "T_LIMIT2_MIN": "00000000000000000000000000000000",
+            "T_LIMIT2_TYP": "00000000000000000000000000000000",
+            "T_LIMIT_MAX": "00000000000000000000000000000000",
+            "T_LIMIT_MIN": "00000000000000000000000000000000",
+            "T_LIMIT_TYP": "00000000000000000000000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/rrk307/yosys/share/abc9_model.v:17.5-17.29"
+          },
+          "port_directions": {
+            "DST": "input",
+            "DST_EN": "output",
+            "SRC": "input",
+            "SRC_EN": "output"
+          },
+          "connections": {
+            "DST": [ 2 ],
+            "DST_EN": [ "1" ],
+            "SRC": [ 3 ],
+            "SRC_EN": [ "1" ]
+          }
+        },
+        "$specify$310": {
+          "hide_name": 1,
+          "type": "$specify3",
+          "parameters": {
+            "DAT_DST_PEN": "0",
+            "DAT_DST_POL": "0",
+            "DST_WIDTH": "00000000000000000000000000000001",
+            "EDGE_EN": "1",
+            "EDGE_POL": "1",
+            "FULL": "0",
+            "SRC_DST_PEN": "0",
+            "SRC_DST_POL": "0",
+            "SRC_WIDTH": "00000000000000000000000000000001",
+            "T_FALL_MAX": "00000000000000000000000000000000",
+            "T_FALL_MIN": "00000000000000000000000000000000",
+            "T_FALL_TYP": "00000000000000000000000000000000",
+            "T_RISE_MAX": "00000000000000000000000000000000",
+            "T_RISE_MIN": "00000000000000000000000000000000",
+            "T_RISE_TYP": "00000000000000000000000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/rrk307/yosys/share/abc9_model.v:18.5-18.31"
+          },
+          "port_directions": {
+            "DAT": "input",
+            "DST": "input",
+            "EN": "input",
+            "SRC": "input"
+          },
+          "connections": {
+            "DAT": [ 3 ],
+            "DST": [ 3 ],
+            "EN": [ "1" ],
+            "SRC": [ 2 ]
+          }
+        }
+      },
+      "netnames": {
+        "C": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:14.36-14.37"
+          }
+        },
+        "D": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:14.39-14.40"
+          }
+        },
+        "Q": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:14.42-14.43"
+          }
+        },
+        "n1": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:14.52-14.54"
+          }
+        }
+      }
+    },
+    "$__DFF_P__$abc9_flop": {
+      "attributes": {
+        "abc9_flop": "00000000000000000000000000000001",
+        "whitebox": "00000000000000000000000000000001",
+        "cells_not_processed": "00000000000000000000000000000001",
+        "src": "/home/rrk307/yosys/share/abc9_model.v:23.1-29.10"
+      },
+      "ports": {
+        "C": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "D": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "Q": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "n1": {
+          "direction": "output",
+          "bits": [ 3 ]
+        }
+      },
+      "cells": {
+        "$specify$311": {
+          "hide_name": 1,
+          "type": "$specrule",
+          "parameters": {
+            "DST_PEN": "1",
+            "DST_POL": "1",
+            "DST_WIDTH": "00000000000000000000000000000001",
+            "SRC_PEN": "0",
+            "SRC_POL": "0",
+            "SRC_WIDTH": "00000000000000000000000000000001",
+            "TYPE": "$setup",
+            "T_LIMIT2_MAX": "00000000000000000000000000000000",
+            "T_LIMIT2_MIN": "00000000000000000000000000000000",
+            "T_LIMIT2_TYP": "00000000000000000000000000000000",
+            "T_LIMIT_MAX": "00000000000000000000000000000000",
+            "T_LIMIT_MIN": "00000000000000000000000000000000",
+            "T_LIMIT_TYP": "00000000000000000000000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/rrk307/yosys/share/abc9_model.v:26.5-26.29"
+          },
+          "port_directions": {
+            "DST": "input",
+            "DST_EN": "output",
+            "SRC": "input",
+            "SRC_EN": "output"
+          },
+          "connections": {
+            "DST": [ 2 ],
+            "DST_EN": [ "1" ],
+            "SRC": [ 3 ],
+            "SRC_EN": [ "1" ]
+          }
+        },
+        "$specify$312": {
+          "hide_name": 1,
+          "type": "$specify3",
+          "parameters": {
+            "DAT_DST_PEN": "0",
+            "DAT_DST_POL": "0",
+            "DST_WIDTH": "00000000000000000000000000000001",
+            "EDGE_EN": "1",
+            "EDGE_POL": "1",
+            "FULL": "0",
+            "SRC_DST_PEN": "0",
+            "SRC_DST_POL": "0",
+            "SRC_WIDTH": "00000000000000000000000000000001",
+            "T_FALL_MAX": "00000000000000000000000000000000",
+            "T_FALL_MIN": "00000000000000000000000000000000",
+            "T_FALL_TYP": "00000000000000000000000000000000",
+            "T_RISE_MAX": "00000000000000000000000000000000",
+            "T_RISE_MIN": "00000000000000000000000000000000",
+            "T_RISE_TYP": "00000000000000000000000000000000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/home/rrk307/yosys/share/abc9_model.v:27.5-27.31"
+          },
+          "port_directions": {
+            "DAT": "input",
+            "DST": "input",
+            "EN": "input",
+            "SRC": "input"
+          },
+          "connections": {
+            "DAT": [ 3 ],
+            "DST": [ 3 ],
+            "EN": [ "1" ],
+            "SRC": [ 2 ]
+          }
+        }
+      },
+      "netnames": {
+        "C": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:23.36-23.37"
+          }
+        },
+        "D": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:23.39-23.40"
+          }
+        },
+        "Q": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:23.42-23.43"
+          }
+        },
+        "n1": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/rrk307/yosys/share/abc9_model.v:23.52-23.54"
+          }
+        }
+      }
+    },
+    "router": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:3.1-672.10"
+      },
+      "ports": {
+        "dest_x[0]": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "dest_x[1]": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "dest_x[2]": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "dest_x[3]": {
+          "direction": "input",
+          "bits": [ 5 ]
+        },
+        "dest_x[4]": {
+          "direction": "input",
+          "bits": [ 6 ]
+        },
+        "dest_x[5]": {
+          "direction": "input",
+          "bits": [ 7 ]
+        },
+        "dest_x[6]": {
+          "direction": "input",
+          "bits": [ 8 ]
+        },
+        "dest_x[7]": {
+          "direction": "input",
+          "bits": [ 9 ]
+        },
+        "dest_x[8]": {
+          "direction": "input",
+          "bits": [ 10 ]
+        },
+        "dest_x[9]": {
+          "direction": "input",
+          "bits": [ 11 ]
+        },
+        "dest_x[10]": {
+          "direction": "input",
+          "bits": [ 12 ]
+        },
+        "dest_x[11]": {
+          "direction": "input",
+          "bits": [ 13 ]
+        },
+        "dest_x[12]": {
+          "direction": "input",
+          "bits": [ 14 ]
+        },
+        "dest_x[13]": {
+          "direction": "input",
+          "bits": [ 15 ]
+        },
+        "dest_x[14]": {
+          "direction": "input",
+          "bits": [ 16 ]
+        },
+        "dest_x[15]": {
+          "direction": "input",
+          "bits": [ 17 ]
+        },
+        "dest_x[16]": {
+          "direction": "input",
+          "bits": [ 18 ]
+        },
+        "dest_x[17]": {
+          "direction": "input",
+          "bits": [ 19 ]
+        },
+        "dest_x[18]": {
+          "direction": "input",
+          "bits": [ 20 ]
+        },
+        "dest_x[19]": {
+          "direction": "input",
+          "bits": [ 21 ]
+        },
+        "dest_x[20]": {
+          "direction": "input",
+          "bits": [ 22 ]
+        },
+        "dest_x[21]": {
+          "direction": "input",
+          "bits": [ 23 ]
+        },
+        "dest_x[22]": {
+          "direction": "input",
+          "bits": [ 24 ]
+        },
+        "dest_x[23]": {
+          "direction": "input",
+          "bits": [ 25 ]
+        },
+        "dest_x[24]": {
+          "direction": "input",
+          "bits": [ 26 ]
+        },
+        "dest_x[25]": {
+          "direction": "input",
+          "bits": [ 27 ]
+        },
+        "dest_x[26]": {
+          "direction": "input",
+          "bits": [ 28 ]
+        },
+        "dest_x[27]": {
+          "direction": "input",
+          "bits": [ 29 ]
+        },
+        "dest_x[28]": {
+          "direction": "input",
+          "bits": [ 30 ]
+        },
+        "dest_x[29]": {
+          "direction": "input",
+          "bits": [ 31 ]
+        },
+        "dest_y[0]": {
+          "direction": "input",
+          "bits": [ 32 ]
+        },
+        "dest_y[1]": {
+          "direction": "input",
+          "bits": [ 33 ]
+        },
+        "dest_y[2]": {
+          "direction": "input",
+          "bits": [ 34 ]
+        },
+        "dest_y[3]": {
+          "direction": "input",
+          "bits": [ 35 ]
+        },
+        "dest_y[4]": {
+          "direction": "input",
+          "bits": [ 36 ]
+        },
+        "dest_y[5]": {
+          "direction": "input",
+          "bits": [ 37 ]
+        },
+        "dest_y[6]": {
+          "direction": "input",
+          "bits": [ 38 ]
+        },
+        "dest_y[7]": {
+          "direction": "input",
+          "bits": [ 39 ]
+        },
+        "dest_y[8]": {
+          "direction": "input",
+          "bits": [ 40 ]
+        },
+        "dest_y[9]": {
+          "direction": "input",
+          "bits": [ 41 ]
+        },
+        "dest_y[10]": {
+          "direction": "input",
+          "bits": [ 42 ]
+        },
+        "dest_y[11]": {
+          "direction": "input",
+          "bits": [ 43 ]
+        },
+        "dest_y[12]": {
+          "direction": "input",
+          "bits": [ 44 ]
+        },
+        "dest_y[13]": {
+          "direction": "input",
+          "bits": [ 45 ]
+        },
+        "dest_y[14]": {
+          "direction": "input",
+          "bits": [ 46 ]
+        },
+        "dest_y[15]": {
+          "direction": "input",
+          "bits": [ 47 ]
+        },
+        "dest_y[16]": {
+          "direction": "input",
+          "bits": [ 48 ]
+        },
+        "dest_y[17]": {
+          "direction": "input",
+          "bits": [ 49 ]
+        },
+        "dest_y[18]": {
+          "direction": "input",
+          "bits": [ 50 ]
+        },
+        "dest_y[19]": {
+          "direction": "input",
+          "bits": [ 51 ]
+        },
+        "dest_y[20]": {
+          "direction": "input",
+          "bits": [ 52 ]
+        },
+        "dest_y[21]": {
+          "direction": "input",
+          "bits": [ 53 ]
+        },
+        "dest_y[22]": {
+          "direction": "input",
+          "bits": [ 54 ]
+        },
+        "dest_y[23]": {
+          "direction": "input",
+          "bits": [ 55 ]
+        },
+        "dest_y[24]": {
+          "direction": "input",
+          "bits": [ 56 ]
+        },
+        "dest_y[25]": {
+          "direction": "input",
+          "bits": [ 57 ]
+        },
+        "dest_y[26]": {
+          "direction": "input",
+          "bits": [ 58 ]
+        },
+        "dest_y[27]": {
+          "direction": "input",
+          "bits": [ 59 ]
+        },
+        "dest_y[28]": {
+          "direction": "input",
+          "bits": [ 60 ]
+        },
+        "dest_y[29]": {
+          "direction": "input",
+          "bits": [ 61 ]
+        },
+        "outport[0]": {
+          "direction": "output",
+          "bits": [ 62 ]
+        },
+        "outport[1]": {
+          "direction": "output",
+          "bits": [ 63 ]
+        },
+        "outport[2]": {
+          "direction": "output",
+          "bits": [ 64 ]
+        },
+        "outport[3]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[4]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[5]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[6]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[7]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[8]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[9]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[10]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[11]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[12]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[13]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[14]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[15]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[16]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[17]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[18]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[19]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[20]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[21]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[22]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[23]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[24]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[25]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[26]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[27]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[28]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        },
+        "outport[29]": {
+          "direction": "output",
+          "bits": [ "0" ]
+        }
+      },
+      "cells": {
+        "$abc$1392$lut$aiger1391$100": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000000000000000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 65, 66, 67, 68 ],
+            "Y": [ 69 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$103": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000001000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 27, 26, 15, 14 ],
+            "Y": [ 70 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$108": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000000000000000000000000000000000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7, 6, 5, 4, 70, 71 ],
+            "Y": [ 72 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$118": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000000100000000000000000000000000010001000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24, 23, 22, 72, 69, 73 ],
+            "Y": [ 74 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$122": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00110011000000110111011100000111",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 28, 68, 74, 75, 76 ],
+            "Y": [ 77 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$126": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "10000000100000001000100010000000",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 20, 19, 18, 78, 79 ],
+            "Y": [ 80 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$129": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000001",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10, 9, 8, 7 ],
+            "Y": [ 81 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$132": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000001",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 5, 4, 3 ],
+            "Y": [ 82 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$135": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000100000000000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21, 13, 12, 11 ],
+            "Y": [ 83 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$140": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000000000000010000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 83, 82, 81, 84, 78, 79 ],
+            "Y": [ 85 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$148": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000100000001000100010000000100010001000100010001010100010001",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24, 23, 22, 85, 80, 73 ],
+            "Y": [ 86 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$152": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "10100000101000001110000010100000",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 28, 25, 68, 87, 86 ],
+            "Y": [ 88 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$154": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 54, 53 ],
+            "Y": [ 89 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$158": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000001000000010000000100010001",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 45, 44, 43, 42, 41 ],
+            "Y": [ 90 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$160": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "10000000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49, 47, 46 ],
+            "Y": [ 91 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$162": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00010101",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50, 49, 48 ],
+            "Y": [ 92 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$163": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 52, 51 ],
+            "Y": [ 93 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$165": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "10000000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57, 56, 55 ],
+            "Y": [ 94 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$170": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000100000001000100010000000100010101010101010101010101010101010",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 94, 93, 92, 91, 90, 89 ],
+            "Y": [ 95 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$174": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "10000000100000001000000000000000",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 60, 59, 58, 95 ],
+            "Y": [ 96 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$178": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "10101001",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 59, 58, 95 ],
+            "Y": [ 97 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$180": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00010000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50, 48, 93 ],
+            "Y": [ 98 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$183": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000001000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57, 55, 54, 53 ],
+            "Y": [ 99 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$187": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00010000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50, 48, 99, 93, 91 ],
+            "Y": [ 100 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$192": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000000000000000000000000000000000000000000001",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 38, 37, 36, 35, 34, 33 ],
+            "Y": [ 101 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$195": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000010000000000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 58, 56, 45, 43 ],
+            "Y": [ 102 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$200": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000100000000000000000000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42, 41, 40, 39, 102, 101 ],
+            "Y": [ 103 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$207": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0110011001101010000000000000000000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 44, 43, 42, 41, 103, 100 ],
+            "Y": [ 104 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$208": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 35, 34 ],
+            "Y": [ 105 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$209": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 32 ],
+            "Y": [ 106 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$214": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1010000001100000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 56, 55, 90, 89 ],
+            "Y": [ 107 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$219": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000010000000000000000000000000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 60, 59, 43, 41, 99, 91 ],
+            "Y": [ 108 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$224": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000000000000000000000000000000000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 40, 39, 38, 37, 36, 33 ],
+            "Y": [ 109 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$229": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000000000000000000000000000000000000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 109, 106, 105, 108, 107, 98 ],
+            "Y": [ 110 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$238": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001000100000000000000000000000011111111111111111100111111001111",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 2, 110, 104, 97, 96 ],
+            "Y": [ 111 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$245": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000100000000000000000000000000010000000000000000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 60, 59, 58, 2, 106, 95 ],
+            "Y": [ 112 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$64": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000001000000010000000100010001",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 15, 14, 13, 12, 11 ],
+            "Y": [ 79 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$65": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 17, 16 ],
+            "Y": [ 78 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$70": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1010100010001000101010001000100010101000101010001010100010001000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21, 20, 19, 18, 78, 79 ],
+            "Y": [ 73 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$71": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 27, 26 ],
+            "Y": [ 87 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$76": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1010101010101000000000000000000010101000101010000000000000000000",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 25, 24, 23, 22, 87, 73 ],
+            "Y": [ 76 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$78": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "10000000",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 31, 30, 29 ],
+            "Y": [ 68 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$82": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00000000000000010000000100000001",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 25, 24, 23, 22, 73 ],
+            "Y": [ 75 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$85": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000010",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 19, 18, 15, 14 ],
+            "Y": [ 84 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$88": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001000000000000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 12, 11, 3, 2 ],
+            "Y": [ 67 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$91": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000000000000000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13, 10, 9, 8 ],
+            "Y": [ 71 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$94": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010000000000000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21, 20, 17, 16 ],
+            "Y": [ 66 ]
+          }
+        },
+        "$abc$1392$lut$aiger1391$97": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000001000000",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 28, 22, 19, 18 ],
+            "Y": [ 65 ]
+          }
+        },
+        "$abc$1392$lut\\outport[1]": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "00110010",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 111, 88, 77 ],
+            "Y": [ 63 ]
+          }
+        },
+        "$abc$1392$lut\\outport[2]": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0000000000000000000000000000000000000000000000001011111110101010",
+            "WIDTH": "00000000000000000000000000000110"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 104, 97, 96, 88, 77 ],
+            "Y": [ 64 ]
+          }
+        },
+        "$auto$abc9_ops.cc:1550:reintegrate$1393": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1110",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 88, 77 ],
+            "Y": [ 62 ]
+          }
+        }
+      },
+      "netnames": {
+        "$abc$1392$aiger1391$100": {
+          "hide_name": 1,
+          "bits": [ 69 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$103": {
+          "hide_name": 1,
+          "bits": [ 70 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$108": {
+          "hide_name": 1,
+          "bits": [ 72 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$118": {
+          "hide_name": 1,
+          "bits": [ 74 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$122": {
+          "hide_name": 1,
+          "bits": [ 77 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$126": {
+          "hide_name": 1,
+          "bits": [ 80 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$129": {
+          "hide_name": 1,
+          "bits": [ 81 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$132": {
+          "hide_name": 1,
+          "bits": [ 82 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$135": {
+          "hide_name": 1,
+          "bits": [ 83 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$140": {
+          "hide_name": 1,
+          "bits": [ 85 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$148": {
+          "hide_name": 1,
+          "bits": [ 86 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$152": {
+          "hide_name": 1,
+          "bits": [ 88 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$154": {
+          "hide_name": 1,
+          "bits": [ 89 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$158": {
+          "hide_name": 1,
+          "bits": [ 90 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$160": {
+          "hide_name": 1,
+          "bits": [ 91 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$162": {
+          "hide_name": 1,
+          "bits": [ 92 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$163": {
+          "hide_name": 1,
+          "bits": [ 93 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$165": {
+          "hide_name": 1,
+          "bits": [ 94 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$170": {
+          "hide_name": 1,
+          "bits": [ 95 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$174": {
+          "hide_name": 1,
+          "bits": [ 96 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$178": {
+          "hide_name": 1,
+          "bits": [ 97 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$180": {
+          "hide_name": 1,
+          "bits": [ 98 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$183": {
+          "hide_name": 1,
+          "bits": [ 99 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$187": {
+          "hide_name": 1,
+          "bits": [ 100 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$192": {
+          "hide_name": 1,
+          "bits": [ 101 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$195": {
+          "hide_name": 1,
+          "bits": [ 102 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$200": {
+          "hide_name": 1,
+          "bits": [ 103 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$207": {
+          "hide_name": 1,
+          "bits": [ 104 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$208": {
+          "hide_name": 1,
+          "bits": [ 105 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$209": {
+          "hide_name": 1,
+          "bits": [ 106 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$214": {
+          "hide_name": 1,
+          "bits": [ 107 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$219": {
+          "hide_name": 1,
+          "bits": [ 108 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$224": {
+          "hide_name": 1,
+          "bits": [ 109 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$229": {
+          "hide_name": 1,
+          "bits": [ 110 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$238": {
+          "hide_name": 1,
+          "bits": [ 111 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$245": {
+          "hide_name": 1,
+          "bits": [ 112 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$64": {
+          "hide_name": 1,
+          "bits": [ 79 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$65": {
+          "hide_name": 1,
+          "bits": [ 78 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$70": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$71": {
+          "hide_name": 1,
+          "bits": [ 87 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$76": {
+          "hide_name": 1,
+          "bits": [ 76 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$78": {
+          "hide_name": 1,
+          "bits": [ 68 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$82": {
+          "hide_name": 1,
+          "bits": [ 75 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$85": {
+          "hide_name": 1,
+          "bits": [ 84 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$88": {
+          "hide_name": 1,
+          "bits": [ 67 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$91": {
+          "hide_name": 1,
+          "bits": [ 71 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$94": {
+          "hide_name": 1,
+          "bits": [ 66 ],
+          "attributes": {
+          }
+        },
+        "$abc$1392$aiger1391$97": {
+          "hide_name": 1,
+          "bits": [ 65 ],
+          "attributes": {
+          }
+        },
+        "dest_x[0]": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:235.9-235.19"
+          }
+        },
+        "dest_x[10]": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:237.9-237.20"
+          }
+        },
+        "dest_x[11]": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:239.9-239.20"
+          }
+        },
+        "dest_x[12]": {
+          "hide_name": 0,
+          "bits": [ 14 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:241.9-241.20"
+          }
+        },
+        "dest_x[13]": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:243.9-243.20"
+          }
+        },
+        "dest_x[14]": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:245.9-245.20"
+          }
+        },
+        "dest_x[15]": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:247.9-247.20"
+          }
+        },
+        "dest_x[16]": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:249.9-249.20"
+          }
+        },
+        "dest_x[17]": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:251.9-251.20"
+          }
+        },
+        "dest_x[18]": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:253.9-253.20"
+          }
+        },
+        "dest_x[19]": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:255.9-255.20"
+          }
+        },
+        "dest_x[1]": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:257.9-257.19"
+          }
+        },
+        "dest_x[20]": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:259.9-259.20"
+          }
+        },
+        "dest_x[21]": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:261.9-261.20"
+          }
+        },
+        "dest_x[22]": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:263.9-263.20"
+          }
+        },
+        "dest_x[23]": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:265.9-265.20"
+          }
+        },
+        "dest_x[24]": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:267.9-267.20"
+          }
+        },
+        "dest_x[25]": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:269.9-269.20"
+          }
+        },
+        "dest_x[26]": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:271.9-271.20"
+          }
+        },
+        "dest_x[27]": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:273.9-273.20"
+          }
+        },
+        "dest_x[28]": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:275.9-275.20"
+          }
+        },
+        "dest_x[29]": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:277.9-277.20"
+          }
+        },
+        "dest_x[2]": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:279.9-279.19"
+          }
+        },
+        "dest_x[3]": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:281.9-281.19"
+          }
+        },
+        "dest_x[4]": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:283.9-283.19"
+          }
+        },
+        "dest_x[5]": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:285.9-285.19"
+          }
+        },
+        "dest_x[6]": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:287.9-287.19"
+          }
+        },
+        "dest_x[7]": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:289.9-289.19"
+          }
+        },
+        "dest_x[8]": {
+          "hide_name": 0,
+          "bits": [ 10 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:291.9-291.19"
+          }
+        },
+        "dest_x[9]": {
+          "hide_name": 0,
+          "bits": [ 11 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:293.9-293.19"
+          }
+        },
+        "dest_y[0]": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:295.9-295.19"
+          }
+        },
+        "dest_y[10]": {
+          "hide_name": 0,
+          "bits": [ 42 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:297.9-297.20"
+          }
+        },
+        "dest_y[11]": {
+          "hide_name": 0,
+          "bits": [ 43 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:299.9-299.20"
+          }
+        },
+        "dest_y[12]": {
+          "hide_name": 0,
+          "bits": [ 44 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:301.9-301.20"
+          }
+        },
+        "dest_y[13]": {
+          "hide_name": 0,
+          "bits": [ 45 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:303.9-303.20"
+          }
+        },
+        "dest_y[14]": {
+          "hide_name": 0,
+          "bits": [ 46 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:305.9-305.20"
+          }
+        },
+        "dest_y[15]": {
+          "hide_name": 0,
+          "bits": [ 47 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:307.9-307.20"
+          }
+        },
+        "dest_y[16]": {
+          "hide_name": 0,
+          "bits": [ 48 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:309.9-309.20"
+          }
+        },
+        "dest_y[17]": {
+          "hide_name": 0,
+          "bits": [ 49 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:311.9-311.20"
+          }
+        },
+        "dest_y[18]": {
+          "hide_name": 0,
+          "bits": [ 50 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:313.9-313.20"
+          }
+        },
+        "dest_y[19]": {
+          "hide_name": 0,
+          "bits": [ 51 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:315.9-315.20"
+          }
+        },
+        "dest_y[1]": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:317.9-317.19"
+          }
+        },
+        "dest_y[20]": {
+          "hide_name": 0,
+          "bits": [ 52 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:319.9-319.20"
+          }
+        },
+        "dest_y[21]": {
+          "hide_name": 0,
+          "bits": [ 53 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:321.9-321.20"
+          }
+        },
+        "dest_y[22]": {
+          "hide_name": 0,
+          "bits": [ 54 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:323.9-323.20"
+          }
+        },
+        "dest_y[23]": {
+          "hide_name": 0,
+          "bits": [ 55 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:325.9-325.20"
+          }
+        },
+        "dest_y[24]": {
+          "hide_name": 0,
+          "bits": [ 56 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:327.9-327.20"
+          }
+        },
+        "dest_y[25]": {
+          "hide_name": 0,
+          "bits": [ 57 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:329.9-329.20"
+          }
+        },
+        "dest_y[26]": {
+          "hide_name": 0,
+          "bits": [ 58 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:331.9-331.20"
+          }
+        },
+        "dest_y[27]": {
+          "hide_name": 0,
+          "bits": [ 59 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:333.9-333.20"
+          }
+        },
+        "dest_y[28]": {
+          "hide_name": 0,
+          "bits": [ 60 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:335.9-335.20"
+          }
+        },
+        "dest_y[29]": {
+          "hide_name": 0,
+          "bits": [ 61 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:337.9-337.20"
+          }
+        },
+        "dest_y[2]": {
+          "hide_name": 0,
+          "bits": [ 34 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:339.9-339.19"
+          }
+        },
+        "dest_y[3]": {
+          "hide_name": 0,
+          "bits": [ 35 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:341.9-341.19"
+          }
+        },
+        "dest_y[4]": {
+          "hide_name": 0,
+          "bits": [ 36 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:343.9-343.19"
+          }
+        },
+        "dest_y[5]": {
+          "hide_name": 0,
+          "bits": [ 37 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:345.9-345.19"
+          }
+        },
+        "dest_y[6]": {
+          "hide_name": 0,
+          "bits": [ 38 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:347.9-347.19"
+          }
+        },
+        "dest_y[7]": {
+          "hide_name": 0,
+          "bits": [ 39 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:349.9-349.19"
+          }
+        },
+        "dest_y[8]": {
+          "hide_name": 0,
+          "bits": [ 40 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:351.9-351.19"
+          }
+        },
+        "dest_y[9]": {
+          "hide_name": 0,
+          "bits": [ 41 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:353.9-353.19"
+          }
+        },
+        "outport[0]": {
+          "hide_name": 0,
+          "bits": [ 62 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:355.10-355.21"
+          }
+        },
+        "outport[10]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:357.10-357.22"
+          }
+        },
+        "outport[11]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:359.10-359.22"
+          }
+        },
+        "outport[12]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:361.10-361.22"
+          }
+        },
+        "outport[13]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:363.10-363.22"
+          }
+        },
+        "outport[14]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:365.10-365.22"
+          }
+        },
+        "outport[15]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:367.10-367.22"
+          }
+        },
+        "outport[16]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:369.10-369.22"
+          }
+        },
+        "outport[17]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:371.10-371.22"
+          }
+        },
+        "outport[18]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:373.10-373.22"
+          }
+        },
+        "outport[19]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:375.10-375.22"
+          }
+        },
+        "outport[1]": {
+          "hide_name": 0,
+          "bits": [ 63 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:377.10-377.21"
+          }
+        },
+        "outport[20]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:379.10-379.22"
+          }
+        },
+        "outport[21]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:381.10-381.22"
+          }
+        },
+        "outport[22]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:383.10-383.22"
+          }
+        },
+        "outport[23]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:385.10-385.22"
+          }
+        },
+        "outport[24]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:387.10-387.22"
+          }
+        },
+        "outport[25]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:389.10-389.22"
+          }
+        },
+        "outport[26]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:391.10-391.22"
+          }
+        },
+        "outport[27]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:393.10-393.22"
+          }
+        },
+        "outport[28]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:395.10-395.22"
+          }
+        },
+        "outport[29]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:397.10-397.22"
+          }
+        },
+        "outport[2]": {
+          "hide_name": 0,
+          "bits": [ 64 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:399.10-399.21"
+          }
+        },
+        "outport[3]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:401.10-401.21"
+          }
+        },
+        "outport[4]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:403.10-403.21"
+          }
+        },
+        "outport[5]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:405.10-405.21"
+          }
+        },
+        "outport[6]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:407.10-407.21"
+          }
+        },
+        "outport[7]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:409.10-409.21"
+          }
+        },
+        "outport[8]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:411.10-411.21"
+          }
+        },
+        "outport[9]": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/verilog/router_normalized.v:413.10-413.21"
+          }
+        }
+      }
+    }
+  }
+}

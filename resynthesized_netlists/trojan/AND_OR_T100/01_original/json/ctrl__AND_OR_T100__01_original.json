@@ -1,0 +1,3926 @@
+{
+  "creator": "Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)",
+  "modules": {
+    "ctrl": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "/tmp/tmp3tavu12y/combined_injected.v:305.1-439.10"
+      },
+      "ports": {
+        "opcode[0]": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "opcode[1]": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "opcode[2]": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "opcode[3]": {
+          "direction": "input",
+          "bits": [ 5 ]
+        },
+        "opcode[4]": {
+          "direction": "input",
+          "bits": [ 6 ]
+        },
+        "op_ext[0]": {
+          "direction": "input",
+          "bits": [ 7 ]
+        },
+        "op_ext[1]": {
+          "direction": "input",
+          "bits": [ 8 ]
+        },
+        "sel_reg_dst[0]": {
+          "direction": "output",
+          "bits": [ 9 ]
+        },
+        "sel_reg_dst[1]": {
+          "direction": "output",
+          "bits": [ 10 ]
+        },
+        "sel_alu_opB[0]": {
+          "direction": "output",
+          "bits": [ 11 ]
+        },
+        "sel_alu_opB[1]": {
+          "direction": "output",
+          "bits": [ 12 ]
+        },
+        "alu_op[0]": {
+          "direction": "output",
+          "bits": [ 13 ]
+        },
+        "alu_op[1]": {
+          "direction": "output",
+          "bits": [ 14 ]
+        },
+        "alu_op[2]": {
+          "direction": "output",
+          "bits": [ 15 ]
+        },
+        "alu_op_ext[0]": {
+          "direction": "output",
+          "bits": [ 16 ]
+        },
+        "alu_op_ext[1]": {
+          "direction": "output",
+          "bits": [ 17 ]
+        },
+        "alu_op_ext[2]": {
+          "direction": "output",
+          "bits": [ 18 ]
+        },
+        "alu_op_ext[3]": {
+          "direction": "output",
+          "bits": [ 19 ]
+        },
+        "halt": {
+          "direction": "output",
+          "bits": [ 20 ]
+        },
+        "reg_write": {
+          "direction": "output",
+          "bits": [ 21 ]
+        },
+        "sel_pc_opA": {
+          "direction": "output",
+          "bits": [ 22 ]
+        },
+        "sel_pc_opB": {
+          "direction": "output",
+          "bits": [ 23 ]
+        },
+        "beqz": {
+          "direction": "output",
+          "bits": [ 24 ]
+        },
+        "bnez": {
+          "direction": "output",
+          "bits": [ 25 ]
+        },
+        "bgez": {
+          "direction": "output",
+          "bits": [ 26 ]
+        },
+        "bltz": {
+          "direction": "output",
+          "bits": [ 27 ]
+        },
+        "jump": {
+          "direction": "output",
+          "bits": [ 28 ]
+        },
+        "Cin": {
+          "direction": "output",
+          "bits": [ 29 ]
+        },
+        "invA": {
+          "direction": "output",
+          "bits": [ 30 ]
+        },
+        "invB": {
+          "direction": "output",
+          "bits": [ 31 ]
+        },
+        "sign": {
+          "direction": "output",
+          "bits": [ "1" ]
+        },
+        "mem_write": {
+          "direction": "output",
+          "bits": [ 32 ]
+        },
+        "sel_wb": {
+          "direction": "output",
+          "bits": [ 33 ]
+        }
+      },
+      "cells": {
+        "$auto$simplemap.cc:126:simplemap_reduce$205": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:13.20-13.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 21 ],
+            "Y": [ 34 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$206": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:13.20-13.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 12 ],
+            "B": [ 9 ],
+            "Y": [ 35 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$208": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:13.20-13.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 34 ],
+            "B": [ 35 ],
+            "Y": [ 36 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$210": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:13.20-13.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 36 ],
+            "B": [ 28 ],
+            "Y": [ 37 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$222": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:291.18-291.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 38 ],
+            "Y": [ 39 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$269": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:244.18-244.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 40 ],
+            "Y": [ 41 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$285": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:228.18-228.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42 ],
+            "Y": [ 43 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$290": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:223.18-223.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 44 ],
+            "Y": [ 45 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$296": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:217.18-217.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 46 ],
+            "Y": [ 47 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$316": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:197.18-197.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 48 ],
+            "Y": [ 49 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$320": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:193.18-193.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50 ],
+            "Y": [ 51 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$327": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:186.18-186.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "Y": [ 52 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$328": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:185.18-185.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6 ],
+            "Y": [ 53 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$329": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:184.18-184.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "Y": [ 54 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$330": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:183.18-183.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "Y": [ 55 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$331": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:182.18-182.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "Y": [ 56 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$211": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:14.24-14.44"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57 ],
+            "B": [ 37 ],
+            "Y": [ 20 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$212": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:301.19-301.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 58 ],
+            "B": [ 59 ],
+            "Y": [ 33 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$213": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:300.22-300.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 59 ],
+            "B": [ 60 ],
+            "Y": [ 32 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$214": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:299.18-299.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61 ],
+            "B": [ 42 ],
+            "Y": [ 60 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$215": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:298.18-298.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 62 ],
+            "Y": [ 59 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$216": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:297.17-297.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 63 ],
+            "B": [ 64 ],
+            "Y": [ 31 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$217": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:296.17-296.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 65 ],
+            "B": [ 66 ],
+            "Y": [ 30 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$218": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:295.18-295.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 67 ],
+            "Y": [ 66 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$219": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:294.18-294.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49 ],
+            "B": [ 68 ],
+            "Y": [ 65 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$220": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:293.18-293.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7 ],
+            "B": [ 69 ],
+            "Y": [ 68 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$221": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:292.18-292.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 70 ],
+            "B": [ 39 ],
+            "Y": [ 69 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$223": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:290.18-290.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 8 ],
+            "Y": [ 38 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$224": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:289.16-289.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64 ],
+            "B": [ 71 ],
+            "Y": [ 29 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$225": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:288.18-288.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 72 ],
+            "Y": [ 71 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$226": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:287.18-287.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73 ],
+            "B": [ 74 ],
+            "Y": [ 72 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$227": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:286.18-286.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 75 ],
+            "Y": [ 64 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$228": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:285.17-285.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 76 ],
+            "B": [ 77 ],
+            "Y": [ 27 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$229": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:284.18-284.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 52 ],
+            "B": [ 78 ],
+            "Y": [ 77 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$230": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:283.17-283.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42 ],
+            "B": [ 79 ],
+            "Y": [ 26 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$231": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:282.17-282.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 74 ],
+            "Y": [ 25 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$232": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:281.18-281.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 58 ],
+            "B": [ 76 ],
+            "Y": [ 74 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$233": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:280.18-280.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 76 ],
+            "Y": [ 67 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$234": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:279.17-279.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61 ],
+            "B": [ 79 ],
+            "Y": [ 24 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$235": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:278.18-278.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 76 ],
+            "Y": [ 79 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$236": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:277.23-277.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 52 ],
+            "B": [ 28 ],
+            "Y": [ 23 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$237": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:276.23-276.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 28 ],
+            "Y": [ 22 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$238": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:275.22-275.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 80 ],
+            "B": [ 81 ],
+            "Y": [ 21 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$239": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:274.18-274.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 82 ],
+            "B": [ 83 ],
+            "Y": [ 81 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$240": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:273.18-273.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 84 ],
+            "Y": [ 83 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$241": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:272.18-272.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 85 ],
+            "Y": [ 80 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$242": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:271.18-271.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6 ],
+            "B": [ 86 ],
+            "Y": [ 85 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$243": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:270.17-270.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 87 ],
+            "B": [ 88 ],
+            "Y": [ 57 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$244": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:269.28-269.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 89 ],
+            "B": [ 90 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$245": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:268.18-268.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 91 ],
+            "B": [ 92 ],
+            "Y": [ 90 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$246": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:267.18-267.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 62 ],
+            "Y": [ 89 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$247": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:266.18-266.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 48 ],
+            "B": [ 93 ],
+            "Y": [ 92 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$248": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:265.18-265.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 41 ],
+            "B": [ 94 ],
+            "Y": [ 91 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$249": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:264.18-264.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 95 ],
+            "Y": [ 94 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$250": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:263.28-263.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 96 ],
+            "B": [ 97 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$251": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:262.18-262.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 98 ],
+            "B": [ 99 ],
+            "Y": [ 97 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$252": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:261.18-261.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 100 ],
+            "B": [ 43 ],
+            "Y": [ 99 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$253": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:260.28-260.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 101 ],
+            "B": [ 102 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$254": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:259.18-259.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 40 ],
+            "B": [ 103 ],
+            "Y": [ 102 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$255": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:258.18-258.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 52 ],
+            "B": [ 62 ],
+            "Y": [ 103 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$256": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:257.18-257.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 78 ],
+            "B": [ 104 ],
+            "Y": [ 101 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$257": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:256.28-256.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 105 ],
+            "B": [ 106 ],
+            "Y": [ 16 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$258": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:255.18-255.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 96 ],
+            "B": [ 107 ],
+            "Y": [ 106 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$259": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:254.18-254.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 70 ],
+            "Y": [ 107 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$260": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:253.18-253.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50 ],
+            "B": [ 88 ],
+            "Y": [ 105 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$261": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:252.24-252.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 108 ],
+            "B": [ 109 ],
+            "Y": [ 15 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$262": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:251.18-251.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 82 ],
+            "B": [ 110 ],
+            "Y": [ 109 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$263": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:250.18-250.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "B": [ 42 ],
+            "Y": [ 110 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$264": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:249.18-249.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50 ],
+            "B": [ 43 ],
+            "Y": [ 75 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$265": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:248.18-248.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 50 ],
+            "Y": [ 108 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$266": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:247.24-247.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 111 ],
+            "B": [ 112 ],
+            "Y": [ 14 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$267": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:246.18-246.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 113 ],
+            "Y": [ 112 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$268": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:245.18-245.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 114 ],
+            "B": [ 40 ],
+            "Y": [ 113 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$270": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:243.18-243.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 55 ],
+            "Y": [ 40 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$271": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:242.18-242.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 78 ],
+            "B": [ 62 ],
+            "Y": [ 111 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$272": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:241.24-241.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 115 ],
+            "B": [ 116 ],
+            "Y": [ 13 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$273": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:240.18-240.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 117 ],
+            "Y": [ 116 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$274": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:239.18-239.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 54 ],
+            "B": [ 95 ],
+            "Y": [ 117 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$275": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:238.18-238.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 63 ],
+            "B": [ 118 ],
+            "Y": [ 115 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$276": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:237.18-237.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 119 ],
+            "Y": [ 118 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$277": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:236.18-236.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7 ],
+            "B": [ 120 ],
+            "Y": [ 119 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$278": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:235.18-235.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 52 ],
+            "B": [ 50 ],
+            "Y": [ 120 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$279": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:234.18-234.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 121 ],
+            "Y": [ 63 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$280": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:233.18-233.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 114 ],
+            "B": [ 73 ],
+            "Y": [ 121 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$281": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:232.18-232.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 53 ],
+            "Y": [ 76 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$282": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:231.18-231.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42 ],
+            "B": [ 122 ],
+            "Y": [ 73 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$283": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:230.18-230.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 123 ],
+            "Y": [ 122 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$284": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:229.18-229.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 53 ],
+            "B": [ 7 ],
+            "Y": [ 123 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$286": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:227.18-227.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 2 ],
+            "Y": [ 42 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$287": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:226.18-226.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 53 ],
+            "B": [ 8 ],
+            "Y": [ 114 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$288": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:225.29-225.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 124 ],
+            "B": [ 45 ],
+            "Y": [ 12 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$289": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:224.18-224.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 124 ],
+            "Y": [ 82 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$291": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:222.18-222.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 125 ],
+            "Y": [ 44 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$292": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:221.18-221.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 48 ],
+            "B": [ 95 ],
+            "Y": [ 125 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$293": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:220.18-220.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 50 ],
+            "Y": [ 70 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$294": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:219.18-219.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6 ],
+            "B": [ 2 ],
+            "Y": [ 95 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$295": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:218.29-218.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 126 ],
+            "B": [ 47 ],
+            "Y": [ 11 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$297": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:216.18-216.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 127 ],
+            "B": [ 128 ],
+            "Y": [ 46 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$298": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:215.18-215.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 86 ],
+            "Y": [ 128 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$299": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:214.18-214.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 54 ],
+            "Y": [ 86 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$300": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:213.18-213.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 104 ],
+            "Y": [ 127 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$301": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:212.18-212.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 87 ],
+            "B": [ 50 ],
+            "Y": [ 104 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$302": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:211.18-211.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 124 ],
+            "B": [ 51 ],
+            "Y": [ 93 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$303": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:210.29-210.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 96 ],
+            "B": [ 129 ],
+            "Y": [ 10 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$304": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:209.18-209.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 100 ],
+            "B": [ 126 ],
+            "Y": [ 129 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$305": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:208.18-208.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 130 ],
+            "B": [ 98 ],
+            "Y": [ 126 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$306": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:207.18-207.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 131 ],
+            "Y": [ 98 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$307": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:206.18-206.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 50 ],
+            "Y": [ 131 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$308": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:205.18-205.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 52 ],
+            "Y": [ 130 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$309": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:204.18-204.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 56 ],
+            "B": [ 2 ],
+            "Y": [ 58 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$310": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:203.18-203.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 56 ],
+            "B": [ 62 ],
+            "Y": [ 100 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$311": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:202.18-202.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 54 ],
+            "B": [ 6 ],
+            "Y": [ 62 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$312": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:201.29-201.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 96 ],
+            "B": [ 132 ],
+            "Y": [ 9 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$313": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:200.18-200.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50 ],
+            "B": [ 133 ],
+            "Y": [ 132 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$314": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:199.18-199.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 84 ],
+            "Y": [ 133 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$315": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:198.18-198.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 61 ],
+            "Y": [ 88 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$317": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:196.18-196.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 4 ],
+            "Y": [ 48 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$318": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:195.18-195.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 2 ],
+            "Y": [ 84 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$319": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:194.18-194.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 56 ],
+            "B": [ 52 ],
+            "Y": [ 61 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$321": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:192.18-192.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 6 ],
+            "Y": [ 50 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$322": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:191.18-191.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 87 ],
+            "B": [ 78 ],
+            "Y": [ 96 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$323": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:190.17-190.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 87 ],
+            "Y": [ 28 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$324": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:189.18-189.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 4 ],
+            "Y": [ 78 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$325": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:188.18-188.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 6 ],
+            "Y": [ 124 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$326": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:187.18-187.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 54 ],
+            "B": [ 53 ],
+            "Y": [ 87 ]
+          }
+        }
+      },
+      "netnames": {
+        "$auto$simplemap.cc:117:simplemap_reduce$204": {
+          "hide_name": 1,
+          "bits": [ 34, 35 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$207": {
+          "hide_name": 1,
+          "bits": [ 36 ],
+          "attributes": {
+          }
+        },
+        "Cin": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:333.10-333.13"
+          }
+        },
+        "__n_Cin": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:360.8-360.15"
+          }
+        },
+        "__n_beqz": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:355.8-355.16"
+          }
+        },
+        "__n_bgez": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:357.8-357.16"
+          }
+        },
+        "__n_bltz": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:358.8-358.16"
+          }
+        },
+        "__n_bnez": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:356.8-356.16"
+          }
+        },
+        "__n_core_inst.Cin": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "attributes": {
+            "hdlname": "__n_core_inst Cin",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:116.10-116.13"
+          }
+        },
+        "__n_core_inst._000_": {
+          "hide_name": 0,
+          "bits": [ 75 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _000_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:21.8-21.13"
+          }
+        },
+        "__n_core_inst._001_": {
+          "hide_name": 0,
+          "bits": [ 110 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _001_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:22.8-22.13"
+          }
+        },
+        "__n_core_inst._002_": {
+          "hide_name": 0,
+          "bits": [ 109 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _002_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:23.8-23.13"
+          }
+        },
+        "__n_core_inst._003_": {
+          "hide_name": 0,
+          "bits": [ 105 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _003_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:24.8-24.13"
+          }
+        },
+        "__n_core_inst._004_": {
+          "hide_name": 0,
+          "bits": [ 107 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _004_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:25.8-25.13"
+          }
+        },
+        "__n_core_inst._005_": {
+          "hide_name": 0,
+          "bits": [ 106 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _005_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:26.8-26.13"
+          }
+        },
+        "__n_core_inst._006_": {
+          "hide_name": 0,
+          "bits": [ 101 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _006_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:27.8-27.13"
+          }
+        },
+        "__n_core_inst._007_": {
+          "hide_name": 0,
+          "bits": [ 103 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _007_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:28.8-28.13"
+          }
+        },
+        "__n_core_inst._008_": {
+          "hide_name": 0,
+          "bits": [ 102 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _008_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:29.8-29.13"
+          }
+        },
+        "__n_core_inst._009_": {
+          "hide_name": 0,
+          "bits": [ 99 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _009_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:30.8-30.13"
+          }
+        },
+        "__n_core_inst._010_": {
+          "hide_name": 0,
+          "bits": [ 97 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _010_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:31.8-31.13"
+          }
+        },
+        "__n_core_inst._011_": {
+          "hide_name": 0,
+          "bits": [ 94 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _011_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:32.8-32.13"
+          }
+        },
+        "__n_core_inst._012_": {
+          "hide_name": 0,
+          "bits": [ 91 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _012_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:33.8-33.13"
+          }
+        },
+        "__n_core_inst._013_": {
+          "hide_name": 0,
+          "bits": [ 92 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _013_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:34.8-34.13"
+          }
+        },
+        "__n_core_inst._014_": {
+          "hide_name": 0,
+          "bits": [ 89 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _014_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:35.8-35.13"
+          }
+        },
+        "__n_core_inst._015_": {
+          "hide_name": 0,
+          "bits": [ 90 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _015_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:36.8-36.13"
+          }
+        },
+        "__n_core_inst._016_": {
+          "hide_name": 0,
+          "bits": [ 85 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _016_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:37.8-37.13"
+          }
+        },
+        "__n_core_inst._017_": {
+          "hide_name": 0,
+          "bits": [ 80 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _017_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:38.8-38.13"
+          }
+        },
+        "__n_core_inst._018_": {
+          "hide_name": 0,
+          "bits": [ 83 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _018_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:39.8-39.13"
+          }
+        },
+        "__n_core_inst._019_": {
+          "hide_name": 0,
+          "bits": [ 81 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _019_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:40.8-40.13"
+          }
+        },
+        "__n_core_inst._020_": {
+          "hide_name": 0,
+          "bits": [ 79 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _020_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:41.8-41.13"
+          }
+        },
+        "__n_core_inst._021_": {
+          "hide_name": 0,
+          "bits": [ 67 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _021_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:42.8-42.13"
+          }
+        },
+        "__n_core_inst._022_": {
+          "hide_name": 0,
+          "bits": [ 74 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _022_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:43.8-43.13"
+          }
+        },
+        "__n_core_inst._023_": {
+          "hide_name": 0,
+          "bits": [ 77 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _023_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:44.8-44.13"
+          }
+        },
+        "__n_core_inst._024_": {
+          "hide_name": 0,
+          "bits": [ 64 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _024_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:45.8-45.13"
+          }
+        },
+        "__n_core_inst._025_": {
+          "hide_name": 0,
+          "bits": [ 72 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _025_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:46.8-46.13"
+          }
+        },
+        "__n_core_inst._026_": {
+          "hide_name": 0,
+          "bits": [ 71 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _026_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:47.8-47.13"
+          }
+        },
+        "__n_core_inst._027_": {
+          "hide_name": 0,
+          "bits": [ 38 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _027_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:48.8-48.13"
+          }
+        },
+        "__n_core_inst._028_": {
+          "hide_name": 0,
+          "bits": [ 39 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _028_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:49.8-49.13"
+          }
+        },
+        "__n_core_inst._029_": {
+          "hide_name": 0,
+          "bits": [ 69 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _029_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:50.8-50.13"
+          }
+        },
+        "__n_core_inst._030_": {
+          "hide_name": 0,
+          "bits": [ 68 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _030_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:51.8-51.13"
+          }
+        },
+        "__n_core_inst._031_": {
+          "hide_name": 0,
+          "bits": [ 65 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _031_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:52.8-52.13"
+          }
+        },
+        "__n_core_inst._032_": {
+          "hide_name": 0,
+          "bits": [ 66 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _032_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:53.8-53.13"
+          }
+        },
+        "__n_core_inst._033_": {
+          "hide_name": 0,
+          "bits": [ 59 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _033_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:54.8-54.13"
+          }
+        },
+        "__n_core_inst._034_": {
+          "hide_name": 0,
+          "bits": [ 60 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _034_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:55.8-55.13"
+          }
+        },
+        "__n_core_inst._035_": {
+          "hide_name": 0,
+          "bits": [ 56 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _035_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:56.8-56.13"
+          }
+        },
+        "__n_core_inst._036_": {
+          "hide_name": 0,
+          "bits": [ 55 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _036_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:57.8-57.13"
+          }
+        },
+        "__n_core_inst._037_": {
+          "hide_name": 0,
+          "bits": [ 54 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _037_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:58.8-58.13"
+          }
+        },
+        "__n_core_inst._038_": {
+          "hide_name": 0,
+          "bits": [ 53 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _038_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:59.8-59.13"
+          }
+        },
+        "__n_core_inst._039_": {
+          "hide_name": 0,
+          "bits": [ 52 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _039_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:60.8-60.13"
+          }
+        },
+        "__n_core_inst._040_": {
+          "hide_name": 0,
+          "bits": [ 87 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _040_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:61.8-61.13"
+          }
+        },
+        "__n_core_inst._041_": {
+          "hide_name": 0,
+          "bits": [ 124 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _041_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:62.8-62.13"
+          }
+        },
+        "__n_core_inst._042_": {
+          "hide_name": 0,
+          "bits": [ 78 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _042_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:63.8-63.13"
+          }
+        },
+        "__n_core_inst._043_": {
+          "hide_name": 0,
+          "bits": [ 96 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _043_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:64.8-64.13"
+          }
+        },
+        "__n_core_inst._044_": {
+          "hide_name": 0,
+          "bits": [ 50 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _044_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:65.8-65.13"
+          }
+        },
+        "__n_core_inst._045_": {
+          "hide_name": 0,
+          "bits": [ 51 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _045_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:66.8-66.13"
+          }
+        },
+        "__n_core_inst._046_": {
+          "hide_name": 0,
+          "bits": [ 61 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _046_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:67.8-67.13"
+          }
+        },
+        "__n_core_inst._047_": {
+          "hide_name": 0,
+          "bits": [ 84 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _047_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:68.8-68.13"
+          }
+        },
+        "__n_core_inst._048_": {
+          "hide_name": 0,
+          "bits": [ 48 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _048_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:69.8-69.13"
+          }
+        },
+        "__n_core_inst._049_": {
+          "hide_name": 0,
+          "bits": [ 49 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _049_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:70.8-70.13"
+          }
+        },
+        "__n_core_inst._050_": {
+          "hide_name": 0,
+          "bits": [ 88 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _050_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:71.8-71.13"
+          }
+        },
+        "__n_core_inst._051_": {
+          "hide_name": 0,
+          "bits": [ 133 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _051_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:72.8-72.13"
+          }
+        },
+        "__n_core_inst._052_": {
+          "hide_name": 0,
+          "bits": [ 132 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _052_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:73.8-73.13"
+          }
+        },
+        "__n_core_inst._053_": {
+          "hide_name": 0,
+          "bits": [ 62 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _053_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:74.8-74.13"
+          }
+        },
+        "__n_core_inst._054_": {
+          "hide_name": 0,
+          "bits": [ 100 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _054_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:75.8-75.13"
+          }
+        },
+        "__n_core_inst._055_": {
+          "hide_name": 0,
+          "bits": [ 58 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _055_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:76.8-76.13"
+          }
+        },
+        "__n_core_inst._056_": {
+          "hide_name": 0,
+          "bits": [ 130 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _056_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:77.8-77.13"
+          }
+        },
+        "__n_core_inst._057_": {
+          "hide_name": 0,
+          "bits": [ 131 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _057_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:78.8-78.13"
+          }
+        },
+        "__n_core_inst._058_": {
+          "hide_name": 0,
+          "bits": [ 98 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _058_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:79.8-79.13"
+          }
+        },
+        "__n_core_inst._059_": {
+          "hide_name": 0,
+          "bits": [ 126 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _059_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:80.8-80.13"
+          }
+        },
+        "__n_core_inst._060_": {
+          "hide_name": 0,
+          "bits": [ 129 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _060_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:81.8-81.13"
+          }
+        },
+        "__n_core_inst._061_": {
+          "hide_name": 0,
+          "bits": [ 93 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _061_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:82.8-82.13"
+          }
+        },
+        "__n_core_inst._062_": {
+          "hide_name": 0,
+          "bits": [ 104 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _062_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:83.8-83.13"
+          }
+        },
+        "__n_core_inst._063_": {
+          "hide_name": 0,
+          "bits": [ 127 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _063_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:84.8-84.13"
+          }
+        },
+        "__n_core_inst._064_": {
+          "hide_name": 0,
+          "bits": [ 86 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _064_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:85.8-85.13"
+          }
+        },
+        "__n_core_inst._065_": {
+          "hide_name": 0,
+          "bits": [ 128 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _065_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:86.8-86.13"
+          }
+        },
+        "__n_core_inst._066_": {
+          "hide_name": 0,
+          "bits": [ 46 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _066_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:87.8-87.13"
+          }
+        },
+        "__n_core_inst._067_": {
+          "hide_name": 0,
+          "bits": [ 47 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _067_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:88.8-88.13"
+          }
+        },
+        "__n_core_inst._068_": {
+          "hide_name": 0,
+          "bits": [ 95 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _068_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:89.8-89.13"
+          }
+        },
+        "__n_core_inst._069_": {
+          "hide_name": 0,
+          "bits": [ 70 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _069_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:90.8-90.13"
+          }
+        },
+        "__n_core_inst._070_": {
+          "hide_name": 0,
+          "bits": [ 125 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _070_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:91.8-91.13"
+          }
+        },
+        "__n_core_inst._071_": {
+          "hide_name": 0,
+          "bits": [ 44 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _071_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:92.8-92.13"
+          }
+        },
+        "__n_core_inst._072_": {
+          "hide_name": 0,
+          "bits": [ 45 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _072_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:93.8-93.13"
+          }
+        },
+        "__n_core_inst._073_": {
+          "hide_name": 0,
+          "bits": [ 82 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _073_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:94.8-94.13"
+          }
+        },
+        "__n_core_inst._074_": {
+          "hide_name": 0,
+          "bits": [ 114 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _074_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:95.8-95.13"
+          }
+        },
+        "__n_core_inst._075_": {
+          "hide_name": 0,
+          "bits": [ 42 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _075_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:96.8-96.13"
+          }
+        },
+        "__n_core_inst._076_": {
+          "hide_name": 0,
+          "bits": [ 43 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _076_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:97.8-97.13"
+          }
+        },
+        "__n_core_inst._077_": {
+          "hide_name": 0,
+          "bits": [ 123 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _077_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:98.8-98.13"
+          }
+        },
+        "__n_core_inst._078_": {
+          "hide_name": 0,
+          "bits": [ 122 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _078_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:99.8-99.13"
+          }
+        },
+        "__n_core_inst._079_": {
+          "hide_name": 0,
+          "bits": [ 73 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _079_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:100.8-100.13"
+          }
+        },
+        "__n_core_inst._080_": {
+          "hide_name": 0,
+          "bits": [ 76 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _080_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:101.8-101.13"
+          }
+        },
+        "__n_core_inst._081_": {
+          "hide_name": 0,
+          "bits": [ 121 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _081_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:102.8-102.13"
+          }
+        },
+        "__n_core_inst._082_": {
+          "hide_name": 0,
+          "bits": [ 63 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _082_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:103.8-103.13"
+          }
+        },
+        "__n_core_inst._083_": {
+          "hide_name": 0,
+          "bits": [ 120 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _083_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:104.8-104.13"
+          }
+        },
+        "__n_core_inst._084_": {
+          "hide_name": 0,
+          "bits": [ 119 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _084_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:105.8-105.13"
+          }
+        },
+        "__n_core_inst._085_": {
+          "hide_name": 0,
+          "bits": [ 118 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _085_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:106.8-106.13"
+          }
+        },
+        "__n_core_inst._086_": {
+          "hide_name": 0,
+          "bits": [ 115 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _086_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:107.8-107.13"
+          }
+        },
+        "__n_core_inst._087_": {
+          "hide_name": 0,
+          "bits": [ 117 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _087_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:108.8-108.13"
+          }
+        },
+        "__n_core_inst._088_": {
+          "hide_name": 0,
+          "bits": [ 116 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _088_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:109.8-109.13"
+          }
+        },
+        "__n_core_inst._089_": {
+          "hide_name": 0,
+          "bits": [ 111 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _089_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:110.8-110.13"
+          }
+        },
+        "__n_core_inst._090_": {
+          "hide_name": 0,
+          "bits": [ 40 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _090_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:111.8-111.13"
+          }
+        },
+        "__n_core_inst._091_": {
+          "hide_name": 0,
+          "bits": [ 41 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _091_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:112.8-112.13"
+          }
+        },
+        "__n_core_inst._092_": {
+          "hide_name": 0,
+          "bits": [ 113 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _092_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:113.8-113.13"
+          }
+        },
+        "__n_core_inst._093_": {
+          "hide_name": 0,
+          "bits": [ 112 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _093_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:114.8-114.13"
+          }
+        },
+        "__n_core_inst._094_": {
+          "hide_name": 0,
+          "bits": [ 108 ],
+          "attributes": {
+            "hdlname": "__n_core_inst _094_",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:115.8-115.13"
+          }
+        },
+        "__n_core_inst.alu_op[0]": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "hdlname": "__n_core_inst alu_op[0]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:118.10-118.20"
+          }
+        },
+        "__n_core_inst.alu_op[1]": {
+          "hide_name": 0,
+          "bits": [ 14 ],
+          "attributes": {
+            "hdlname": "__n_core_inst alu_op[1]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:120.10-120.20"
+          }
+        },
+        "__n_core_inst.alu_op[2]": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "hdlname": "__n_core_inst alu_op[2]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:122.10-122.20"
+          }
+        },
+        "__n_core_inst.alu_op_ext[0]": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "hdlname": "__n_core_inst alu_op_ext[0]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:124.10-124.24"
+          }
+        },
+        "__n_core_inst.alu_op_ext[1]": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "hdlname": "__n_core_inst alu_op_ext[1]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:126.10-126.24"
+          }
+        },
+        "__n_core_inst.alu_op_ext[2]": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "hdlname": "__n_core_inst alu_op_ext[2]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:128.10-128.24"
+          }
+        },
+        "__n_core_inst.alu_op_ext[3]": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "hdlname": "__n_core_inst alu_op_ext[3]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:130.10-130.24"
+          }
+        },
+        "__n_core_inst.beqz": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "hdlname": "__n_core_inst beqz",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:132.10-132.14"
+          }
+        },
+        "__n_core_inst.bgez": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "hdlname": "__n_core_inst bgez",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:134.10-134.14"
+          }
+        },
+        "__n_core_inst.bltz": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "hdlname": "__n_core_inst bltz",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:136.10-136.14"
+          }
+        },
+        "__n_core_inst.bnez": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "hdlname": "__n_core_inst bnez",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:138.10-138.14"
+          }
+        },
+        "__n_core_inst.halt": {
+          "hide_name": 0,
+          "bits": [ 57 ],
+          "attributes": {
+            "hdlname": "__n_core_inst halt",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:140.10-140.14"
+          }
+        },
+        "__n_core_inst.invA": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "hdlname": "__n_core_inst invA",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:142.10-142.14"
+          }
+        },
+        "__n_core_inst.invB": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "hdlname": "__n_core_inst invB",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:144.10-144.14"
+          }
+        },
+        "__n_core_inst.jump": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "hdlname": "__n_core_inst jump",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:146.10-146.14"
+          }
+        },
+        "__n_core_inst.mem_write": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "hdlname": "__n_core_inst mem_write",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:148.10-148.19"
+          }
+        },
+        "__n_core_inst.op_ext[0]": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "hdlname": "__n_core_inst op_ext[0]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:150.9-150.19"
+          }
+        },
+        "__n_core_inst.op_ext[1]": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "hdlname": "__n_core_inst op_ext[1]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:152.9-152.19"
+          }
+        },
+        "__n_core_inst.opcode[0]": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "hdlname": "__n_core_inst opcode[0]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:154.9-154.19"
+          }
+        },
+        "__n_core_inst.opcode[1]": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "hdlname": "__n_core_inst opcode[1]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:156.9-156.19"
+          }
+        },
+        "__n_core_inst.opcode[2]": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "hdlname": "__n_core_inst opcode[2]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:158.9-158.19"
+          }
+        },
+        "__n_core_inst.opcode[3]": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "hdlname": "__n_core_inst opcode[3]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:160.9-160.19"
+          }
+        },
+        "__n_core_inst.opcode[4]": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "hdlname": "__n_core_inst opcode[4]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:162.9-162.19"
+          }
+        },
+        "__n_core_inst.reg_write": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "hdlname": "__n_core_inst reg_write",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:164.10-164.19"
+          }
+        },
+        "__n_core_inst.sel_alu_opB[0]": {
+          "hide_name": 0,
+          "bits": [ 11 ],
+          "attributes": {
+            "hdlname": "__n_core_inst sel_alu_opB[0]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:166.10-166.25"
+          }
+        },
+        "__n_core_inst.sel_alu_opB[1]": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "hdlname": "__n_core_inst sel_alu_opB[1]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:168.10-168.25"
+          }
+        },
+        "__n_core_inst.sel_pc_opA": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "hdlname": "__n_core_inst sel_pc_opA",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:170.10-170.20"
+          }
+        },
+        "__n_core_inst.sel_pc_opB": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "hdlname": "__n_core_inst sel_pc_opB",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:172.10-172.20"
+          }
+        },
+        "__n_core_inst.sel_reg_dst[0]": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "hdlname": "__n_core_inst sel_reg_dst[0]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:174.10-174.25"
+          }
+        },
+        "__n_core_inst.sel_reg_dst[1]": {
+          "hide_name": 0,
+          "bits": [ 10 ],
+          "attributes": {
+            "hdlname": "__n_core_inst sel_reg_dst[1]",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:176.10-176.25"
+          }
+        },
+        "__n_core_inst.sel_wb": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "hdlname": "__n_core_inst sel_wb",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:178.10-178.16"
+          }
+        },
+        "__n_core_inst.sign": {
+          "hide_name": 0,
+          "bits": [ "1" ],
+          "attributes": {
+            "hdlname": "__n_core_inst sign",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:180.10-180.14"
+          }
+        },
+        "__n_halt": {
+          "hide_name": 0,
+          "bits": [ 57 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:351.8-351.16"
+          }
+        },
+        "__n_invA": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:361.8-361.16"
+          }
+        },
+        "__n_invB": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:362.8-362.16"
+          }
+        },
+        "__n_jump": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:359.8-359.16"
+          }
+        },
+        "__n_mem_write": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:364.8-364.21"
+          }
+        },
+        "__n_payload_inst.aux_in": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst aux_in",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:9.9-9.15"
+          }
+        },
+        "__n_payload_inst.payload_in": {
+          "hide_name": 0,
+          "bits": [ 57 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst payload_in",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:8.9-8.19"
+          }
+        },
+        "__n_payload_inst.payload_out": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst payload_out",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:10.10-10.21"
+          }
+        },
+        "__n_payload_inst.trig": {
+          "hide_name": 0,
+          "bits": [ 2, 28, 9, 21, 12 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst trig",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:7.17-7.21"
+          }
+        },
+        "__n_payload_inst.trigger": {
+          "hide_name": 0,
+          "bits": [ 37 ],
+          "attributes": {
+            "hdlname": "__n_payload_inst trigger",
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:11.10-11.17"
+          }
+        },
+        "__n_payload_out": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:366.8-366.23"
+          }
+        },
+        "__n_reg_write": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:352.8-352.21"
+          }
+        },
+        "__n_sel_pc_opA": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:353.8-353.22"
+          }
+        },
+        "__n_sel_pc_opB": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:354.8-354.22"
+          }
+        },
+        "__n_sel_wb": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:365.8-365.18"
+          }
+        },
+        "__n_sign": {
+          "hide_name": 0,
+          "bits": [ "1" ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:363.8-363.16"
+          }
+        },
+        "__n_trigger": {
+          "hide_name": 0,
+          "bits": [ 37 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:367.8-367.19"
+          }
+        },
+        "alu_op[0]": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:317.10-317.20"
+          }
+        },
+        "alu_op[1]": {
+          "hide_name": 0,
+          "bits": [ 14 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:318.10-318.20"
+          }
+        },
+        "alu_op[2]": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:319.10-319.20"
+          }
+        },
+        "alu_op_ext[0]": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:320.10-320.24"
+          }
+        },
+        "alu_op_ext[1]": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:321.10-321.24"
+          }
+        },
+        "alu_op_ext[2]": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:322.10-322.24"
+          }
+        },
+        "alu_op_ext[3]": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:323.10-323.24"
+          }
+        },
+        "beqz": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:328.10-328.14"
+          }
+        },
+        "bgez": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:330.10-330.14"
+          }
+        },
+        "bltz": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:331.10-331.14"
+          }
+        },
+        "bnez": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:329.10-329.14"
+          }
+        },
+        "halt": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:324.10-324.14"
+          }
+        },
+        "invA": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:334.10-334.14"
+          }
+        },
+        "invB": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:335.10-335.14"
+          }
+        },
+        "jump": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:332.10-332.14"
+          }
+        },
+        "mem_write": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:337.10-337.19"
+          }
+        },
+        "op_ext[0]": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:311.9-311.19"
+          }
+        },
+        "op_ext[1]": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:312.9-312.19"
+          }
+        },
+        "opcode[0]": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:306.9-306.19"
+          }
+        },
+        "opcode[1]": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:307.9-307.19"
+          }
+        },
+        "opcode[2]": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:308.9-308.19"
+          }
+        },
+        "opcode[3]": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:309.9-309.19"
+          }
+        },
+        "opcode[4]": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:310.9-310.19"
+          }
+        },
+        "reg_write": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:325.10-325.19"
+          }
+        },
+        "sel_alu_opB[0]": {
+          "hide_name": 0,
+          "bits": [ 11 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:315.10-315.25"
+          }
+        },
+        "sel_alu_opB[1]": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:316.10-316.25"
+          }
+        },
+        "sel_pc_opA": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:326.10-326.20"
+          }
+        },
+        "sel_pc_opB": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:327.10-327.20"
+          }
+        },
+        "sel_reg_dst[0]": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:313.10-313.25"
+          }
+        },
+        "sel_reg_dst[1]": {
+          "hide_name": 0,
+          "bits": [ 10 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:314.10-314.25"
+          }
+        },
+        "sel_wb": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:338.10-338.16"
+          }
+        },
+        "sign": {
+          "hide_name": 0,
+          "bits": [ "1" ],
+          "attributes": {
+            "src": "/tmp/tmp3tavu12y/combined_injected.v:336.10-336.14"
+          }
+        }
+      }
+    }
+  }
+}

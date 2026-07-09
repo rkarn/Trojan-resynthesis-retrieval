@@ -1,0 +1,3900 @@
+{
+  "creator": "Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)",
+  "modules": {
+    "ctrl": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:3.1-425.10"
+      },
+      "ports": {
+        "opcode[0]": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "opcode[1]": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "opcode[2]": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "opcode[3]": {
+          "direction": "input",
+          "bits": [ 5 ]
+        },
+        "opcode[4]": {
+          "direction": "input",
+          "bits": [ 6 ]
+        },
+        "op_ext[0]": {
+          "direction": "input",
+          "bits": [ 7 ]
+        },
+        "op_ext[1]": {
+          "direction": "input",
+          "bits": [ 8 ]
+        },
+        "sel_reg_dst[0]": {
+          "direction": "output",
+          "bits": [ 9 ]
+        },
+        "sel_reg_dst[1]": {
+          "direction": "output",
+          "bits": [ 10 ]
+        },
+        "sel_alu_opB[0]": {
+          "direction": "output",
+          "bits": [ 11 ]
+        },
+        "sel_alu_opB[1]": {
+          "direction": "output",
+          "bits": [ 12 ]
+        },
+        "alu_op[0]": {
+          "direction": "output",
+          "bits": [ 13 ]
+        },
+        "alu_op[1]": {
+          "direction": "output",
+          "bits": [ 14 ]
+        },
+        "alu_op[2]": {
+          "direction": "output",
+          "bits": [ 15 ]
+        },
+        "alu_op_ext[0]": {
+          "direction": "output",
+          "bits": [ 16 ]
+        },
+        "alu_op_ext[1]": {
+          "direction": "output",
+          "bits": [ 17 ]
+        },
+        "alu_op_ext[2]": {
+          "direction": "output",
+          "bits": [ 18 ]
+        },
+        "alu_op_ext[3]": {
+          "direction": "output",
+          "bits": [ 19 ]
+        },
+        "halt": {
+          "direction": "output",
+          "bits": [ 20 ]
+        },
+        "reg_write": {
+          "direction": "output",
+          "bits": [ 21 ]
+        },
+        "sel_pc_opA": {
+          "direction": "output",
+          "bits": [ 22 ]
+        },
+        "sel_pc_opB": {
+          "direction": "output",
+          "bits": [ 23 ]
+        },
+        "beqz": {
+          "direction": "output",
+          "bits": [ 24 ]
+        },
+        "bnez": {
+          "direction": "output",
+          "bits": [ 25 ]
+        },
+        "bgez": {
+          "direction": "output",
+          "bits": [ 26 ]
+        },
+        "bltz": {
+          "direction": "output",
+          "bits": [ 27 ]
+        },
+        "jump": {
+          "direction": "output",
+          "bits": [ 28 ]
+        },
+        "Cin": {
+          "direction": "output",
+          "bits": [ 29 ]
+        },
+        "invA": {
+          "direction": "output",
+          "bits": [ 30 ]
+        },
+        "invB": {
+          "direction": "output",
+          "bits": [ 31 ]
+        },
+        "sign": {
+          "direction": "output",
+          "bits": [ "1" ]
+        },
+        "mem_write": {
+          "direction": "output",
+          "bits": [ 32 ]
+        },
+        "sel_wb": {
+          "direction": "output",
+          "bits": [ 33 ]
+        }
+      },
+      "cells": {
+        "$abc$356$auto$blifparse.cc:535:parse_blif$357": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 5 ],
+            "Y": [ 34 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$358": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3 ],
+            "Y": [ 35 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$359": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 34, 35 ],
+            "Y": [ 36 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$360": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 36 ],
+            "Y": [ 37 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$361": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 7 ],
+            "Y": [ 38 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$362": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 38 ],
+            "Y": [ 39 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$363": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 35, 39 ],
+            "Y": [ 40 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$364": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3 ],
+            "Y": [ 41 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$365": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 5 ],
+            "Y": [ 42 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$366": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 41, 42 ],
+            "Y": [ 43 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$367": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 40, 43 ],
+            "Y": [ 44 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$368": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 44 ],
+            "Y": [ 45 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$369": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 37, 45 ],
+            "Y": [ 29 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$370": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 5 ],
+            "Y": [ 46 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$371": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 3 ],
+            "Y": [ 47 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$372": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 47 ],
+            "Y": [ 48 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$373": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 46, 48 ],
+            "Y": [ 20 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$374": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 5 ],
+            "Y": [ 49 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$375": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 49 ],
+            "Y": [ 50 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$376": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 41, 50 ],
+            "Y": [ 33 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$377": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 46 ],
+            "Y": [ 28 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$378": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 3 ],
+            "Y": [ 51 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$379": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 34, 46 ],
+            "Y": [ 52 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$380": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51, 52 ],
+            "Y": [ 53 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$381": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 3 ],
+            "Y": [ 54 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$382": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 49 ],
+            "Y": [ 55 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$383": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 54, 55 ],
+            "Y": [ 56 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$384": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1110",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 53, 56 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$385": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 35, 47 ],
+            "Y": [ 57 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$386": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50, 57 ],
+            "Y": [ 32 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$387": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 3 ],
+            "Y": [ 58 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$388": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 6 ],
+            "Y": [ 59 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$389": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 58, 59 ],
+            "Y": [ 60 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$390": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 60 ],
+            "Y": [ 61 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$391": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 46, 61 ],
+            "Y": [ 12 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$392": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 28 ],
+            "Y": [ 23 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$393": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 28 ],
+            "Y": [ 62 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$394": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 29, 20 ],
+            "Y": [ 63 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$395": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 33, 28 ],
+            "Y": [ 64 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$396": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 63, 64 ],
+            "Y": [ 65 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$397": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 17, 32 ],
+            "Y": [ 66 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$398": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3, 12 ],
+            "Y": [ 67 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$399": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 66, 67 ],
+            "Y": [ 68 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$400": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 65, 68 ],
+            "Y": [ 69 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$401": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 12 ],
+            "Y": [ 70 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$402": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 32, 12 ],
+            "Y": [ 71 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$403": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 70, 71 ],
+            "Y": [ 72 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$404": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3, 17 ],
+            "Y": [ 73 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$405": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3, 17 ],
+            "Y": [ 74 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$406": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74 ],
+            "Y": [ 75 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$407": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 72, 75 ],
+            "Y": [ 76 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$408": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 72, 75 ],
+            "Y": [ 77 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$409": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 76, 77 ],
+            "Y": [ 78 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$410": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 20, 28 ],
+            "Y": [ 79 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$411": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 20, 28 ],
+            "Y": [ 80 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$412": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 79, 80 ],
+            "Y": [ 81 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$413": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 29, 33 ],
+            "Y": [ 82 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$414": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 29, 33 ],
+            "Y": [ 83 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$415": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 82, 83 ],
+            "Y": [ 84 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$416": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 81, 84 ],
+            "Y": [ 85 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$417": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 81, 84 ],
+            "Y": [ 86 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$418": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 85, 86 ],
+            "Y": [ 87 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$419": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 78, 87 ],
+            "Y": [ 88 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$420": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 78, 87 ],
+            "Y": [ 89 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$421": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 88, 89 ],
+            "Y": [ 90 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$422": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 23, 90 ],
+            "Y": [ 91 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$423": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 69, 91 ],
+            "Y": [ 92 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$424": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 23, 92 ],
+            "Y": [ 93 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$425": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 62, 93 ],
+            "Y": [ 94 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$426": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 62, 93 ],
+            "Y": [ 95 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$427": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1110",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 94, 95 ],
+            "Y": [ 22 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$428": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 8 ],
+            "Y": [ 96 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$429": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 40, 96 ],
+            "Y": [ 97 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$430": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 97 ],
+            "Y": [ 98 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$431": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 37, 98 ],
+            "Y": [ 31 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$432": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 34 ],
+            "Y": [ 99 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$433": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 8 ],
+            "Y": [ 100 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$434": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 99, 100 ],
+            "Y": [ 101 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$435": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7, 101 ],
+            "Y": [ 102 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$436": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 58, 102 ],
+            "Y": [ 103 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$437": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 42 ],
+            "Y": [ 104 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$438": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3, 104 ],
+            "Y": [ 105 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$439": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 103, 105 ],
+            "Y": [ 30 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$440": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 51 ],
+            "Y": [ 106 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$441": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42, 106 ],
+            "Y": [ 27 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$442": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 42 ],
+            "Y": [ 107 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$443": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 35, 107 ],
+            "Y": [ 26 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$444": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 43 ],
+            "Y": [ 25 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$445": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 47, 107 ],
+            "Y": [ 24 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$446": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 3 ],
+            "Y": [ 108 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$447": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 108 ],
+            "Y": [ 109 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$448": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 109 ],
+            "Y": [ 110 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$449": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 46 ],
+            "Y": [ 111 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$450": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 47 ],
+            "Y": [ 112 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$451": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 111, 112 ],
+            "Y": [ 113 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$452": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1110",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 110, 113 ],
+            "Y": [ 21 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$453": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 49 ],
+            "Y": [ 114 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$454": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 59 ],
+            "Y": [ 115 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$455": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 54, 115 ],
+            "Y": [ 116 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$456": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 52, 58 ],
+            "Y": [ 117 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$457": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 116, 117 ],
+            "Y": [ 118 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$458": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 114, 118 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$459": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 46, 51 ],
+            "Y": [ 119 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$460": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3, 34 ],
+            "Y": [ 120 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$461": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 120 ],
+            "Y": [ 121 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$462": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3, 49 ],
+            "Y": [ 122 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$463": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 35, 122 ],
+            "Y": [ 123 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$464": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 121, 123 ],
+            "Y": [ 124 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$465": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1110",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 124 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$466": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 34, 48 ],
+            "Y": [ 125 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$467": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 99 ],
+            "Y": [ 126 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$468": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 126 ],
+            "Y": [ 127 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$469": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1011",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 125, 127 ],
+            "Y": [ 16 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$470": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 34 ],
+            "Y": [ 128 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$471": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 36, 111 ],
+            "Y": [ 129 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$472": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1110",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 128, 129 ],
+            "Y": [ 15 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$473": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49, 51 ],
+            "Y": [ 130 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$474": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 54, 96 ],
+            "Y": [ 131 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$475": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 131 ],
+            "Y": [ 132 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$476": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1110",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 130, 132 ],
+            "Y": [ 14 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$477": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 34 ],
+            "Y": [ 133 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$478": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7, 133 ],
+            "Y": [ 134 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$479": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3, 134 ],
+            "Y": [ 135 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$480": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 98, 135 ],
+            "Y": [ 136 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$481": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 59 ],
+            "Y": [ 137 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$482": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4, 137 ],
+            "Y": [ 138 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$483": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 136, 138 ],
+            "Y": [ 13 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$484": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 41, 121 ],
+            "Y": [ 139 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$485": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3, 52 ],
+            "Y": [ 140 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$486": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2, 108 ],
+            "Y": [ 141 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$487": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0001",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 140, 141 ],
+            "Y": [ 142 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$488": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1000",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 139, 142 ],
+            "Y": [ 11 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$489": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 122, 139 ],
+            "Y": [ 143 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$490": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1110",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 143 ],
+            "Y": [ 10 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$491": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "0010",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 34, 48 ],
+            "Y": [ 144 ]
+          }
+        },
+        "$abc$356$auto$blifparse.cc:535:parse_blif$492": {
+          "hide_name": 1,
+          "type": "$lut",
+          "parameters": {
+            "LUT": "1110",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 144 ],
+            "Y": [ 9 ]
+          }
+        }
+      },
+      "netnames": {
+        "$abc$356$new_n100": {
+          "hide_name": 1,
+          "bits": [ 93 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n101": {
+          "hide_name": 1,
+          "bits": [ 94 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n102": {
+          "hide_name": 1,
+          "bits": [ 95 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n104": {
+          "hide_name": 1,
+          "bits": [ 96 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n105": {
+          "hide_name": 1,
+          "bits": [ 97 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n106": {
+          "hide_name": 1,
+          "bits": [ 98 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n108": {
+          "hide_name": 1,
+          "bits": [ 99 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n109": {
+          "hide_name": 1,
+          "bits": [ 100 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n110": {
+          "hide_name": 1,
+          "bits": [ 101 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n111": {
+          "hide_name": 1,
+          "bits": [ 102 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n112": {
+          "hide_name": 1,
+          "bits": [ 103 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n113": {
+          "hide_name": 1,
+          "bits": [ 104 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n114": {
+          "hide_name": 1,
+          "bits": [ 105 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n116": {
+          "hide_name": 1,
+          "bits": [ 106 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n118": {
+          "hide_name": 1,
+          "bits": [ 107 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n122": {
+          "hide_name": 1,
+          "bits": [ 108 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n123": {
+          "hide_name": 1,
+          "bits": [ 109 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n124": {
+          "hide_name": 1,
+          "bits": [ 110 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n125": {
+          "hide_name": 1,
+          "bits": [ 111 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n126": {
+          "hide_name": 1,
+          "bits": [ 112 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n127": {
+          "hide_name": 1,
+          "bits": [ 113 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n129": {
+          "hide_name": 1,
+          "bits": [ 114 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n130": {
+          "hide_name": 1,
+          "bits": [ 115 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n131": {
+          "hide_name": 1,
+          "bits": [ 116 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n132": {
+          "hide_name": 1,
+          "bits": [ 117 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n133": {
+          "hide_name": 1,
+          "bits": [ 118 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n135": {
+          "hide_name": 1,
+          "bits": [ 119 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n136": {
+          "hide_name": 1,
+          "bits": [ 120 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n137": {
+          "hide_name": 1,
+          "bits": [ 121 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n138": {
+          "hide_name": 1,
+          "bits": [ 122 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n139": {
+          "hide_name": 1,
+          "bits": [ 123 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n140": {
+          "hide_name": 1,
+          "bits": [ 124 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n142": {
+          "hide_name": 1,
+          "bits": [ 125 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n143": {
+          "hide_name": 1,
+          "bits": [ 126 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n144": {
+          "hide_name": 1,
+          "bits": [ 127 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n146": {
+          "hide_name": 1,
+          "bits": [ 128 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n147": {
+          "hide_name": 1,
+          "bits": [ 129 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n149": {
+          "hide_name": 1,
+          "bits": [ 130 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n150": {
+          "hide_name": 1,
+          "bits": [ 131 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n151": {
+          "hide_name": 1,
+          "bits": [ 132 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n153": {
+          "hide_name": 1,
+          "bits": [ 133 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n154": {
+          "hide_name": 1,
+          "bits": [ 134 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n155": {
+          "hide_name": 1,
+          "bits": [ 135 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n156": {
+          "hide_name": 1,
+          "bits": [ 136 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n157": {
+          "hide_name": 1,
+          "bits": [ 137 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n158": {
+          "hide_name": 1,
+          "bits": [ 138 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n160": {
+          "hide_name": 1,
+          "bits": [ 139 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n161": {
+          "hide_name": 1,
+          "bits": [ 140 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n162": {
+          "hide_name": 1,
+          "bits": [ 141 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n163": {
+          "hide_name": 1,
+          "bits": [ 142 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n165": {
+          "hide_name": 1,
+          "bits": [ 143 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n167": {
+          "hide_name": 1,
+          "bits": [ 144 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n33": {
+          "hide_name": 1,
+          "bits": [ 34 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n34": {
+          "hide_name": 1,
+          "bits": [ 35 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n35": {
+          "hide_name": 1,
+          "bits": [ 36 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n36": {
+          "hide_name": 1,
+          "bits": [ 37 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n37": {
+          "hide_name": 1,
+          "bits": [ 38 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n38": {
+          "hide_name": 1,
+          "bits": [ 39 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n39": {
+          "hide_name": 1,
+          "bits": [ 40 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n40": {
+          "hide_name": 1,
+          "bits": [ 41 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n41": {
+          "hide_name": 1,
+          "bits": [ 42 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n42": {
+          "hide_name": 1,
+          "bits": [ 43 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n43": {
+          "hide_name": 1,
+          "bits": [ 44 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n44": {
+          "hide_name": 1,
+          "bits": [ 45 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n46": {
+          "hide_name": 1,
+          "bits": [ 46 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n47": {
+          "hide_name": 1,
+          "bits": [ 47 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n48": {
+          "hide_name": 1,
+          "bits": [ 48 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n50": {
+          "hide_name": 1,
+          "bits": [ 49 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n51": {
+          "hide_name": 1,
+          "bits": [ 50 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n54": {
+          "hide_name": 1,
+          "bits": [ 51 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n55": {
+          "hide_name": 1,
+          "bits": [ 52 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n56": {
+          "hide_name": 1,
+          "bits": [ 53 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n57": {
+          "hide_name": 1,
+          "bits": [ 54 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n58": {
+          "hide_name": 1,
+          "bits": [ 55 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n59": {
+          "hide_name": 1,
+          "bits": [ 56 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n61": {
+          "hide_name": 1,
+          "bits": [ 57 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n63": {
+          "hide_name": 1,
+          "bits": [ 58 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n64": {
+          "hide_name": 1,
+          "bits": [ 59 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n65": {
+          "hide_name": 1,
+          "bits": [ 60 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n66": {
+          "hide_name": 1,
+          "bits": [ 61 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n69": {
+          "hide_name": 1,
+          "bits": [ 62 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n70": {
+          "hide_name": 1,
+          "bits": [ 63 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n71": {
+          "hide_name": 1,
+          "bits": [ 64 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n72": {
+          "hide_name": 1,
+          "bits": [ 65 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n73": {
+          "hide_name": 1,
+          "bits": [ 66 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n74": {
+          "hide_name": 1,
+          "bits": [ 67 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n75": {
+          "hide_name": 1,
+          "bits": [ 68 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n76": {
+          "hide_name": 1,
+          "bits": [ 69 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n77": {
+          "hide_name": 1,
+          "bits": [ 70 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n78": {
+          "hide_name": 1,
+          "bits": [ 71 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n79": {
+          "hide_name": 1,
+          "bits": [ 72 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n80": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n81": {
+          "hide_name": 1,
+          "bits": [ 74 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n82": {
+          "hide_name": 1,
+          "bits": [ 75 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n83": {
+          "hide_name": 1,
+          "bits": [ 76 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n84": {
+          "hide_name": 1,
+          "bits": [ 77 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n85": {
+          "hide_name": 1,
+          "bits": [ 78 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n86": {
+          "hide_name": 1,
+          "bits": [ 79 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n87": {
+          "hide_name": 1,
+          "bits": [ 80 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n88": {
+          "hide_name": 1,
+          "bits": [ 81 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n89": {
+          "hide_name": 1,
+          "bits": [ 82 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n90": {
+          "hide_name": 1,
+          "bits": [ 83 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n91": {
+          "hide_name": 1,
+          "bits": [ 84 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n92": {
+          "hide_name": 1,
+          "bits": [ 85 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n93": {
+          "hide_name": 1,
+          "bits": [ 86 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n94": {
+          "hide_name": 1,
+          "bits": [ 87 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n95": {
+          "hide_name": 1,
+          "bits": [ 88 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n96": {
+          "hide_name": 1,
+          "bits": [ 89 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n97": {
+          "hide_name": 1,
+          "bits": [ 90 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n98": {
+          "hide_name": 1,
+          "bits": [ 91 ],
+          "attributes": {
+          }
+        },
+        "$abc$356$new_n99": {
+          "hide_name": 1,
+          "bits": [ 92 ],
+          "attributes": {
+          }
+        },
+        "Cin": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:13.10-13.13"
+          }
+        },
+        "__n_Cin": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:15.8-15.15"
+          }
+        },
+        "__n_beqz": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:16.8-16.16"
+          }
+        },
+        "__n_bgez": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:17.8-17.16"
+          }
+        },
+        "__n_bltz": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:18.8-18.16"
+          }
+        },
+        "__n_bnez": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:19.8-19.16"
+          }
+        },
+        "__n_core_inst.Cin": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:20.8-20.26"
+          }
+        },
+        "__n_core_inst.alu_op[0]": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:116.8-116.32"
+          }
+        },
+        "__n_core_inst.alu_op[1]": {
+          "hide_name": 0,
+          "bits": [ 14 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:117.8-117.32"
+          }
+        },
+        "__n_core_inst.alu_op[2]": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:118.8-118.32"
+          }
+        },
+        "__n_core_inst.alu_op_ext[0]": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:119.8-119.36"
+          }
+        },
+        "__n_core_inst.alu_op_ext[1]": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:120.8-120.36"
+          }
+        },
+        "__n_core_inst.alu_op_ext[2]": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:121.8-121.36"
+          }
+        },
+        "__n_core_inst.alu_op_ext[3]": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:122.8-122.36"
+          }
+        },
+        "__n_core_inst.beqz": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:123.8-123.27"
+          }
+        },
+        "__n_core_inst.bgez": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:124.8-124.27"
+          }
+        },
+        "__n_core_inst.bltz": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:125.8-125.27"
+          }
+        },
+        "__n_core_inst.bnez": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:126.8-126.27"
+          }
+        },
+        "__n_core_inst.halt": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:127.8-127.27"
+          }
+        },
+        "__n_core_inst.invA": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:128.8-128.27"
+          }
+        },
+        "__n_core_inst.invB": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:129.8-129.27"
+          }
+        },
+        "__n_core_inst.jump": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:130.8-130.27"
+          }
+        },
+        "__n_core_inst.mem_write": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:131.8-131.32"
+          }
+        },
+        "__n_core_inst.op_ext[0]": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:132.8-132.32"
+          }
+        },
+        "__n_core_inst.op_ext[1]": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:133.8-133.32"
+          }
+        },
+        "__n_core_inst.opcode[0]": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:134.8-134.32"
+          }
+        },
+        "__n_core_inst.opcode[1]": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:135.8-135.32"
+          }
+        },
+        "__n_core_inst.opcode[2]": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:136.8-136.32"
+          }
+        },
+        "__n_core_inst.opcode[3]": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:137.8-137.32"
+          }
+        },
+        "__n_core_inst.opcode[4]": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:138.8-138.32"
+          }
+        },
+        "__n_core_inst.reg_write": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:139.8-139.32"
+          }
+        },
+        "__n_core_inst.sel_alu_opB[0]": {
+          "hide_name": 0,
+          "bits": [ 11 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:140.8-140.37"
+          }
+        },
+        "__n_core_inst.sel_alu_opB[1]": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:141.8-141.37"
+          }
+        },
+        "__n_core_inst.sel_pc_opB": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:143.8-143.33"
+          }
+        },
+        "__n_core_inst.sel_reg_dst[0]": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:144.8-144.37"
+          }
+        },
+        "__n_core_inst.sel_reg_dst[1]": {
+          "hide_name": 0,
+          "bits": [ 10 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:145.8-145.37"
+          }
+        },
+        "__n_core_inst.sel_wb": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:146.8-146.29"
+          }
+        },
+        "__n_core_inst.sign": {
+          "hide_name": 0,
+          "bits": [ "1" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:147.8-147.27"
+          }
+        },
+        "__n_halt": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:148.8-148.16"
+          }
+        },
+        "__n_invA": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:149.8-149.16"
+          }
+        },
+        "__n_invB": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:150.8-150.16"
+          }
+        },
+        "__n_jump": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:151.8-151.16"
+          }
+        },
+        "__n_mem_write": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:152.8-152.21"
+          }
+        },
+        "__n_payload_inst.aux_in": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:153.8-153.32"
+          }
+        },
+        "__n_payload_inst.payload_out": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:158.8-158.37"
+          }
+        },
+        "__n_payload_inst.trig[0]": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:159.14-159.36"
+          }
+        },
+        "__n_payload_inst.trig[1]": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "offset": 1,
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:159.14-159.36"
+          }
+        },
+        "__n_payload_inst.trig[2]": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "offset": 2,
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:159.14-159.36"
+          }
+        },
+        "__n_payload_inst.trig[3]": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "offset": 3,
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:159.14-159.36"
+          }
+        },
+        "__n_payload_inst.trig[4]": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "offset": 4,
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:159.14-159.36"
+          }
+        },
+        "__n_payload_inst.trig[5]": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "offset": 5,
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:159.14-159.36"
+          }
+        },
+        "__n_payload_inst.trig[6]": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "offset": 6,
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:159.14-159.36"
+          }
+        },
+        "__n_payload_inst.trig[7]": {
+          "hide_name": 0,
+          "bits": [ 29 ],
+          "offset": 7,
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:159.14-159.36"
+          }
+        },
+        "__n_payload_out": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:161.8-161.23"
+          }
+        },
+        "__n_reg_write": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:162.8-162.21"
+          }
+        },
+        "__n_sel_pc_opB": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:164.8-164.22"
+          }
+        },
+        "__n_sel_wb": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:165.8-165.18"
+          }
+        },
+        "__n_sign": {
+          "hide_name": 0,
+          "bits": [ "1" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:166.8-166.16"
+          }
+        },
+        "alu_op[0]": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:168.10-168.20"
+          }
+        },
+        "alu_op[1]": {
+          "hide_name": 0,
+          "bits": [ 14 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:170.10-170.20"
+          }
+        },
+        "alu_op[2]": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:172.10-172.20"
+          }
+        },
+        "alu_op_ext[0]": {
+          "hide_name": 0,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:174.10-174.24"
+          }
+        },
+        "alu_op_ext[1]": {
+          "hide_name": 0,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:176.10-176.24"
+          }
+        },
+        "alu_op_ext[2]": {
+          "hide_name": 0,
+          "bits": [ 18 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:178.10-178.24"
+          }
+        },
+        "alu_op_ext[3]": {
+          "hide_name": 0,
+          "bits": [ 19 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:180.10-180.24"
+          }
+        },
+        "beqz": {
+          "hide_name": 0,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:182.10-182.14"
+          }
+        },
+        "bgez": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:184.10-184.14"
+          }
+        },
+        "bltz": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:186.10-186.14"
+          }
+        },
+        "bnez": {
+          "hide_name": 0,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:188.10-188.14"
+          }
+        },
+        "halt": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:190.10-190.14"
+          }
+        },
+        "invA": {
+          "hide_name": 0,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:192.10-192.14"
+          }
+        },
+        "invB": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:194.10-194.14"
+          }
+        },
+        "jump": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:196.10-196.14"
+          }
+        },
+        "mem_write": {
+          "hide_name": 0,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:198.10-198.19"
+          }
+        },
+        "op_ext[0]": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:200.9-200.19"
+          }
+        },
+        "op_ext[1]": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:202.9-202.19"
+          }
+        },
+        "opcode[0]": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:204.9-204.19"
+          }
+        },
+        "opcode[1]": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:206.9-206.19"
+          }
+        },
+        "opcode[2]": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:208.9-208.19"
+          }
+        },
+        "opcode[3]": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:210.9-210.19"
+          }
+        },
+        "opcode[4]": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:212.9-212.19"
+          }
+        },
+        "reg_write": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:214.10-214.19"
+          }
+        },
+        "sel_alu_opB[0]": {
+          "hide_name": 0,
+          "bits": [ 11 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:216.10-216.25"
+          }
+        },
+        "sel_alu_opB[1]": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:218.10-218.25"
+          }
+        },
+        "sel_pc_opA": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:220.10-220.20"
+          }
+        },
+        "sel_pc_opB": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:222.10-222.20"
+          }
+        },
+        "sel_reg_dst[0]": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:224.10-224.25"
+          }
+        },
+        "sel_reg_dst[1]": {
+          "hide_name": 0,
+          "bits": [ 10 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:226.10-226.25"
+          }
+        },
+        "sel_wb": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:228.10-228.16"
+          }
+        },
+        "sign": {
+          "hide_name": 0,
+          "bits": [ "1" ],
+          "attributes": {
+            "src": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/BASICRSA_T100/verilog/ctrl__BASICRSA_T100.v:230.10-230.14"
+          }
+        }
+      }
+    }
+  }
+}

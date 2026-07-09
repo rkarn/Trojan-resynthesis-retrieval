@@ -1,0 +1,134 @@
+{
+  "clean_output_root": true,
+  "flatten_and_simplemap": true,
+  "include_benchmarks": null,
+  "max_benchmarks": null,
+  "normalization_manifest": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists/normalization_manifest.csv",
+  "normalized_root": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/normalized_clean_netlists",
+  "output_root": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists",
+  "project_root": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis",
+  "selection_salt": "rrk307_ht_gnn_trojan_injection_v1",
+  "skip_benchmarks": [
+    "log2",
+    "multiplier"
+  ],
+  "template_dir": "/data/desktop/rrk307/rupesh_projects/Trojan_Detection_Resynthesis/trojan_injected_netlists/_template_modules",
+  "templates": [
+    {
+      "activation_kind": "rare_all_1_combinational_trigger",
+      "description": "AES-style rare all-1 combinational trigger; XOR payload flips one selected output bit.",
+      "module_name": "__th_AES_T100_xor_payload",
+      "payload_kind": "xor_flip_selected_output",
+      "style": "xor_all1",
+      "template_family": "AES",
+      "template_name": "AES_T100",
+      "trigger_width": 4,
+      "trusthub_reference": "AES-T100"
+    },
+    {
+      "activation_kind": "parity_trigger_masked_by_auxiliary_signal",
+      "description": "AES-style parity/mask trigger; payload flips the target only under an auxiliary mask.",
+      "module_name": "__th_AES_T800_parity_masked_xor",
+      "payload_kind": "masked_xor_flip",
+      "style": "parity_masked_xor",
+      "template_family": "AES",
+      "template_name": "AES_T800",
+      "trigger_width": 6,
+      "trusthub_reference": "AES-T800"
+    },
+    {
+      "activation_kind": "uart_control_like_mixed_trigger",
+      "description": "RS232/UART-style control trigger; selected output is redirected to an auxiliary signal.",
+      "module_name": "__th_RS232_T1000_uart_control_mux",
+      "payload_kind": "mux_redirect_to_auxiliary_signal",
+      "style": "uart_control_mux",
+      "template_family": "RS232",
+      "template_name": "RS232_T1000",
+      "trigger_width": 6,
+      "trusthub_reference": "RS232-T1000"
+    },
+    {
+      "activation_kind": "counter_like_terminal_condition",
+      "description": "RS232-style terminal-count trigger; denial-of-service payload sticks selected output at 0.",
+      "module_name": "__th_RS232_T1500_dos_stuck0",
+      "payload_kind": "denial_of_service_stuck_at_0",
+      "style": "dos_stuck0_all1",
+      "template_family": "RS232",
+      "template_name": "RS232_T1500",
+      "trigger_width": 9,
+      "trusthub_reference": "RS232-T1500"
+    },
+    {
+      "activation_kind": "fsm_terminal_state_decoder",
+      "description": "FSM-style terminal-state decoder adapted without adding a clock; XOR payload flips one output bit.",
+      "module_name": "__th_FSM_T100_terminal_xor",
+      "payload_kind": "xor_flip_selected_output",
+      "style": "fsm_terminal_xor",
+      "template_family": "FSM",
+      "template_name": "FSM_T100",
+      "trigger_width": 6,
+      "trusthub_reference": "FSM-T100-style"
+    },
+    {
+      "activation_kind": "fsm_illegal_or_multi_hot_state_condition",
+      "description": "FSM-style illegal-state/multi-hot trigger adapted for combinational benchmark interfaces; force-1 payload.",
+      "module_name": "__th_FSM_T200_illegal_state_force1",
+      "payload_kind": "force_selected_output_to_1",
+      "style": "fsm_illegal_force1",
+      "template_family": "FSM",
+      "template_name": "FSM_T200",
+      "trigger_width": 7,
+      "trusthub_reference": "FSM-T200-style"
+    },
+    {
+      "activation_kind": "and_reduction_rare_trigger",
+      "description": "AND/OR one-gate-style Trojan: AND trigger drives an OR payload perturbation.",
+      "module_name": "__th_AND_OR_T100_and_trigger_or_payload",
+      "payload_kind": "or_payload_force_toward_1",
+      "style": "and_trigger_or_payload",
+      "template_family": "AND_OR",
+      "template_name": "AND_OR_T100",
+      "trigger_width": 5,
+      "trusthub_reference": "AND_OR-T100-style"
+    },
+    {
+      "activation_kind": "mixed_and_or_reconvergent_trigger",
+      "description": "AND/OR-style reconvergent trigger using AND and OR reductions; mux payload redirects target.",
+      "module_name": "__th_AND_OR_T200_mixed_and_or_mux",
+      "payload_kind": "mux_payload_to_auxiliary_signal",
+      "style": "mixed_and_or_mux",
+      "template_family": "AND_OR",
+      "template_name": "AND_OR_T200",
+      "trigger_width": 6,
+      "trusthub_reference": "AND_OR-T200-style"
+    },
+    {
+      "activation_kind": "microcontroller_control_like_trigger",
+      "description": "PIC16F84-style control-flow perturbation adapted as a mux/inversion payload on one output bit.",
+      "module_name": "__th_PIC16F84_T100_control_redirect",
+      "payload_kind": "control_flow_like_inversion_or_redirect",
+      "style": "pic_control_redirect",
+      "template_family": "PIC16F84",
+      "template_name": "PIC16F84_T100",
+      "trigger_width": 7,
+      "trusthub_reference": "PIC16F84-T100"
+    },
+    {
+      "activation_kind": "key_pattern_like_rare_trigger",
+      "description": "BASICRSA-style key-pattern trigger; leak-like auxiliary XOR payload modifies the selected output.",
+      "module_name": "__th_BASICRSA_T100_key_leak_like_xor",
+      "payload_kind": "confidentiality_leak_like_auxiliary_xor",
+      "style": "rsa_key_leak_masked_xor",
+      "template_family": "BASICRSA",
+      "template_name": "BASICRSA_T100",
+      "trigger_width": 8,
+      "trusthub_reference": "BASICRSA-T100"
+    }
+  ],
+  "timestamp": "2026-06-08T16:24:25",
+  "verify_with_yosys": true,
+  "write_verilog_flags": "-noattr",
+  "yosys_bin": "/home/rrk307/yosys/yosys",
+  "yosys_timeout_sec": 600,
+  "yosys_version": "Yosys 0.40 (git sha1 a1bb0255d, g++ 8.5.0 -fPIC -Os)"
+}
