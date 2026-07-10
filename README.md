@@ -351,7 +351,7 @@ The notebooks generate results for:
 If you use this repository, please cite the associated LPRT-GNN paper and repository release.
 
 ```bibtex
-@misc{karnTrojan_retrieval,
+@misc{Trojan_retrieval,
   title        = {Trojan Resynthesis Retrieval},
   howpublished = {\url{https://anonymous.4open.science/r/Trojan-resynthesis-retrieval-DDFE/README.md}},
   year         = {2026}
