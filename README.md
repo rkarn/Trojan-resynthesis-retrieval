@@ -2,6 +2,8 @@
 
 This repository contains the source code and experimental artifacts for **LPRT-GNN**, a gate-level hardware Trojan detection and functional similarity retrieval framework. The pipeline starts from clean Verilog benchmark circuits, normalizes them, injects TrustHub-style Trojan templates, applies logic-preserving Yosys/ABC resynthesis transformations, converts the resulting netlists into graph datasets, and evaluates multiple GNN backbones under benchmark-held-out, resynthesis-held-out, and custom resynthesis-held-out protocols.
 
+## [Supplementary document](Supplementary_Document.pdf) have additional details to help understand the paper content. 
+
 ## Repository Structure
 
 ```text
