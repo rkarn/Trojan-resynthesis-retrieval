@@ -4,7 +4,7 @@ This repository contains the source code and experimental artifacts for **LPRT-G
 
 ## Supplementary Document
 
-The supplementary document provides additional details that help explain the paper and experimental setup:
+The [supplementary document](Supplementary_Document.pdf) provides additional details that help explain the paper and experimental setup.
 
 `Supplementary_Document.pdf`
 
