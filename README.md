@@ -404,7 +404,7 @@ If you use this repository, please cite the associated LPRT-GNN paper and reposi
 ```bibtex
 @misc{Trojan_retrieval,
   title        = {Trojan Resynthesis Retrieval},
-  howpublished = {\url{https://anonymous.4open.science/r/Trojan-resynthesis-retrieval-DDFE/README.md}},
+  howpublished = {\url{https://github.com/rkarn/Trojan-resynthesis-retrieval}},
   year         = {2026}
 }
 ```
